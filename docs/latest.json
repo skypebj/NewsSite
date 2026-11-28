@@ -1,6 +1,6 @@
 {
   "date": "20261128",
-  "total": 28,
+  "total": 37,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,214 +37,275 @@
   },
   "entries": [
     {
-      "title": "Everything to know about the 100th Macy’s Thanksgiving Day Parade",
-      "link": "https://www.nbcnews.com/news/us-news/macys-parade-2026-where-watch-time-thanksgiving-day-streaming-channel-rcna609932",
-      "summary": "",
-      "published": "",
-      "title_zh": "关于第 100 届梅西百货感恩节游行的所有信息"
-    },
-    {
-      "title": "Black Friday shoppers head to brick-and-mortar stores across the U.S.",
-      "link": "https://www.nbcnews.com/news/us-news/black-friday-shoppers-head-brick-mortar-stores-us-rcna611564",
-      "summary": "",
-      "published": "",
-      "title_zh": "黑色星期五购物者前往美国各地的实体店"
-    },
-    {
-      "title": "Luka Dončić is a scoring machine. The NBA has rarely seen anything like it.",
-      "link": "https://www.nbcnews.com/sports/nba/luka-doncc-scoring-machine-nba-rarely-seen-anything-rcna610109",
-      "summary": "",
-      "published": "",
-      "title_zh": "卢卡·东契奇是得分机器。NBA 很少有这样的事情发生。"
-    },
-    {
-      "title": "Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact",
-      "link": "https://www.nbcnews.com/world/pakistan/pakistan-turkey-pledge-support-saudi-arabia-houthi-attacks-defense-pac-rcna611628",
-      "summary": "",
-      "published": "",
-      "title_zh": "巴基斯坦和土耳其承诺根据防务协议支持沙特阿拉伯抵御胡塞武装袭击"
-    },
-    {
-      "title": "Zohran Mamdani has successful surgery for torn Achilles and will make full recovery, staff says",
-      "link": "https://www.nbcnews.com/news/us-news/zohran-mamdani-surgery-torn-achilles-successful-ll-make-full-recovery-rcna611501",
-      "summary": "",
-      "published": "",
-      "title_zh": "工作人员表示，佐兰·马姆达尼 (Zohran Mamdani) 的跟腱撕裂手术成功，将完全康复"
-    },
-    {
-      "title": "US strikes commercial vessel as Trump singles out underground Iranian complex",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "link": "",
-      "summary": "",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
       "published": "",
-      "title_zh": "特朗普点名伊朗地下设施，美国袭击商船"
+      "title_zh": "无国界医生表示，以色列对加沙医疗诊所的袭击造成两名工作人员死亡",
+      "summary_zh": "以色列军方表示，这次袭击的目标是“哈马斯恐怖分子”，世界卫生组织对此表示谴责。"
     },
     {
-      "title": "Macy’s Thanksgiving Day Parade cleared for Saturday morning after historic postponement",
+      "title": "Premier League: Brentford grab third at Man Utd, Leeds cruising against Coventry",
       "link": "",
-      "summary": "",
+      "summary": "Follow live text and radio coverage as Mauricio Pochettino seeks first win as Man Utd boss against Brentford and Leeds host Coventry.",
       "published": "",
-      "title_zh": "梅西百货感恩节游行在历史性推迟后于周六上午举行"
+      "title_zh": "英超联赛：布伦特福德在曼联获得第三名，利兹联对阵考文垂",
+      "summary_zh": "关注现场文字和广播报道，毛里西奥·波切蒂诺寻求作为曼联主帅对阵布伦特福德和利兹联主场考文垂的首场胜利。"
     },
     {
-      "title": "Older adults low in key vitamin stay awake longer during the night, data shows",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "link": "",
-      "summary": "",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
       "published": "",
-      "title_zh": "数据显示，关键维生素含量低的老年人在夜间保持清醒的时间更长"
+      "title_zh": "阿富汗爆炸造成10名学生死亡、100多人受伤",
+      "summary_zh": "阿富汗内政部发言人表示，爆炸是由于附近炸药库疏忽造成的。"
     },
     {
-      "title": "Former SEC head coach resigns from Group of 5 job after five-year stint",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "link": "",
-      "summary": "",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
       "published": "",
-      "title_zh": "前 SEC 主教练在任职五年后辞去五国集团职务"
+      "title_zh": "OpenAI 反诉苹果涉嫌窃取商业机密",
+      "summary_zh": "ChatGPT 制造商声称科技巨头苹果公司通过一名前雇员窃取了商业机密。"
     },
     {
-      "title": "Bronson Reed, one of WWE's rising stars in the ring, has died at the age of 38",
+      "title": "UK government confirms 'cyber attack' forced pension and benefits systems offline",
       "link": "",
-      "summary": "",
+      "summary": "\"We are working to understand the cause of an attempt to gain unauthorised access to our systems,\" the department says.",
       "published": "",
-      "title_zh": "WWE 擂台上冉冉升起的新星之一布朗森·里德 (Bronson Reed) 去世，享年 38 岁"
+      "title_zh": "英国政府确认“网络攻击”迫使养老金和福利系统离线",
+      "summary_zh": "该部门表示：“我们正在努力了解试图未经授权访问我们系统的原因。”"
     },
     {
-      "title": "Arch Manning, Longhorns hold off Texas A&M to punch ticket to SEC Championship Game",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "阿奇·曼宁 (Arch Manning) 和长角牛队 (Longhorns) 击败德州农工大学 (Texas A&M) 获得 SEC 冠军赛门票"
-    },
-    {
-      "title": "Trump's anonymous narco-reporting tool sends Mexican president into diplomatic protest",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普的匿名毒品举报工具引发墨西哥总统的外交抗议"
-    },
-    {
-      "title": "JOE MACHI:Marlon Humphrey controversy illustrates the ‘many problems of wokeness’",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "乔·马奇：马龙·汉弗莱的争议说明了“觉醒的许多问题”"
-    },
-    {
-      "title": "Former NFL star who blocked for Walter Payton, helped disadvantaged youth, dead at 73",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "为沃尔特·佩顿 (Walter Payton) 盖帽、帮助弱势青少年的前 NFL 球星去世，享年 73 岁"
-    },
-    {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "link": "",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "published": "",
-      "title_zh": "西班牙首相和竞争对手在最后投票中集结支持者",
-      "summary_zh": "总理佩德罗·桑切斯想要反抗民意调查，他的主要竞争对手指责他不说实话并“背叛”。"
-    },
-    {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "link": "",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "published": "",
-      "title_zh": "WWE称澳大利亚摔跤手布朗森·里德去世，享年38岁",
-      "summary_zh": "人们纷纷向这位 38 岁的澳大利亚人表示哀悼，他身后留下了怀孕的妻子、他们的女儿佩奇。"
-    },
-    {
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "link": "",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "published": "",
-      "title_zh": "业主告诉英国广播公司，土耳其官员“摧毁”了亲反对派电视频道",
-      "summary_zh": "Halk TV 总部上个月遭到突击搜查，这是针对批评政府的新闻来源的一系列镇压行动中的最新一起。"
-    },
-    {
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "link": "",
-      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-      "published": "",
-      "title_zh": "中国惊人崛起的背后，那些反抗的声音说他们正在被淹没",
-      "summary_zh": "中国巨大的影响力现在也体现在软实力上。批评者和持不同政见者表示，他们的声音被淹没了。"
-    },
-    {
-      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-      "link": "",
-      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-      "published": "",
-      "title_zh": "凯瑟琳的情感癌症纪录片剥去了僵硬的上唇",
-      "summary_zh": "威尔士王妃制作了一部纪录片《Heal》，用她自己的话描述了她的癌症经历。"
-    },
-    {
-      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport in 'tense' moment",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
       "link": "",
       "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
       "published": "",
-      "title_zh": "两架美国航空飞机在里根机场起飞前“紧张”时刻折断机翼",
+      "title_zh": "美国航空的两架飞机在里根机场起飞前折断机翼",
       "summary_zh": "目前没有人员受伤的报告，美国联邦航空局计划调查这起滑行期间发生的事件。"
     },
     {
-      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-      "link": "",
-      "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
-      "published": "",
-      "title_zh": "卡莉·雷·杰普森 (Carly Rae Jepsen) 的病毒式传播证明了粉丝们一直以来都知道的事实",
-      "summary_zh": "这位《Call Me Maybe》明星重返英国前 40 名，她的单曲《Run Away With Me》在《GTA VI》中得到提升。"
-    },
-    {
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
       "link": "",
       "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
       "published": "",
-      "title_zh": "尼日利亚“终极硬汉”成为网络迷因",
+      "title_zh": "尼日利亚演艺传奇人物，深受非洲及其他地区的喜爱",
       "summary_zh": "在成为尼日利亚电影界家喻户晓的人物之前，Edochie 曾从事广播事业。"
     },
     {
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "title": "GB miss out on Davis Cup final as Alcaraz stars for Spain",
       "link": "",
-      "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
+      "summary": "Great Britain are unable to give Leon Smith the perfect send-off as Davis Cup captain as Spain claim a 2-0 victory in the semi-finals.",
       "published": "",
-      "title_zh": "印度“塔玛莎女王”的粉丝为一场从未发生过的演出付费",
-      "summary_zh": "一部新的宝莱坞电影聚焦了舞者兼歌手维塔拜·纳拉扬冈卡 (Vithabai Narayangaonkar) 的非凡生活。"
+      "title_zh": "英国队错过戴维斯杯决赛，阿尔卡拉斯为西班牙队效力",
+      "summary_zh": "英国队未能以戴维斯杯队长身份为莱昂·史密斯提供完美的送行，而西班牙队在半决赛中以 2-0 获胜。"
     },
     {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
       "link": "",
-      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+      "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
       "published": "",
-      "title_zh": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》",
-      "summary_zh": "由于正式的 PC 版本可能还需要几个月的时间，粉丝们已经变得不耐烦了。"
+      "title_zh": "“毒贩”肯尼思·罗在法庭上向受害者家属道歉",
+      "summary_zh": "这名加拿大男子今年早些时候承认了 14 项协助和教唆自杀罪名，并表示他对自己的行为感到悔恨。"
     },
     {
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
+      "title": "Eight killed in Peruvian military helicopter crash",
       "link": "",
-      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
+      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
       "published": "",
-      "title_zh": "阿姆斯特丹机场行李内发现稀有海龟",
-      "summary_zh": "官员称，这些濒临灭绝的爬行动物被胶带绑住，以防止它们移动。"
+      "title_zh": "秘鲁军用直升机坠毁 八人丧生",
+      "summary_zh": "飞行员是在以贩毒闻名的偏远地区执行救援任务时坠机的唯一幸存者。"
     },
     {
-      "title": "New satellite data shows how fast some African cities are sinking",
+      "title": "Chicken Shop Date: The perfect end or a disappointing send-off?",
       "link": "",
-      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
+      "summary": "Amelia Dimoldenberg has called time on her hit YouTube series Chicken Shop Date after more than a decade.",
       "published": "",
-      "title_zh": "新的卫星数据显示一些非洲城市下沉的速度有多快",
-      "summary_zh": "一项新的研究显示，拉各斯和亚历山大等城市的下沉速度比之前想象的要快。"
+      "title_zh": "炸鸡店约会：完美的结局还是令人失望的送别？",
+      "summary_zh": "阿米莉亚·迪莫尔德伯格 (Amelia Dimoldenberg) 在她的热门 YouTube 系列《炸鸡店约会》十多年后宣布停播。"
     },
     {
-      "title": "Cricket Australia may not like sandpaper forum findings, says former England captain",
+      "title": "Nations Championship: England aim for back-to-back wins over New Zealand - radio & text",
       "link": "",
-      "summary": "Cricket Australia will not like what it finds from a forum into the sandpaper scandal, according to former England captain Michael Vaughan.",
+      "summary": "Follow live text updates and radio commentary as England face New Zealand for third place in the Nations Championship.",
       "published": "",
-      "title_zh": "前英格兰队长表示，澳大利亚板球协会可能不喜欢砂纸论坛的调查结果",
-      "summary_zh": "前英格兰队队长迈克尔·沃恩表示，澳大利亚板球协会不会喜欢砂纸丑闻论坛所发现的情况。"
+      "title_zh": "国家锦标赛：英格兰队目标是背靠背战胜新西兰 - 广播和短信",
+      "summary_zh": "关注实时文字更新和广播评论，英格兰队将迎战新西兰队，争夺国家锦标赛第三名。"
     },
     {
-      "title": "How a football team rebuilt after 19 players died in plane crash",
+      "title": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
       "link": "",
-      "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
+      "summary": "",
       "published": "",
-      "title_zh": "19名球员在空难中丧生后，一支足球队如何重建",
-      "summary_zh": "巴西足球队在一场飞机失事导致大部分球员和工作人员丧生后，如何在前往本应是他们一生中最重要的比赛的途中再次崛起。"
+      "title_zh": "律师警告称，ICE特工将面临六年监禁，否则可能打开起诉的“闸门”"
+    },
+    {
+      "title": "Declassified UFO trove shows what happened when US troops visited Skinwalker Ranch",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "解密的不明飞行物宝藏展示了美军访问皮行者牧场时发生的情况"
+    },
+    {
+      "title": "Former Packers teammates make it clear where they stand on Aaron Rodgers' bitter feud",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "前包装工队队友明确表达了他们对亚伦·罗杰斯的不和的立场"
+    },
+    {
+      "title": "Doctors uncover well-formed fetal skeleton inside boy suffering from stomach pain",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "医生在患有胃痛的男孩体内发现了形态良好的胎儿骨骼"
+    },
+    {
+      "title": "New university rankings dethrone Ivy League schools on campus climate, unrest",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新大学排名因校园气候和动荡而取代常春藤盟校"
+    },
+    {
+      "title": "Football coach fled into woods a year ago, leaving town in the dark as manhunt slogs on",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "一年前，足球教练逃入树林，在黑暗中离开小镇，搜捕行动仍在继续"
+    },
+    {
+      "title": "Trump takes $265B American chipmaking push to Southwestern state",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普将 265B 美元的美国芯片制造业务推向西南州"
+    },
+    {
+      "title": "Hollywood insiders warn the Oscars’ American identity is ‘out the window, it’s gone’",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "好莱坞内部人士警告奥斯卡奖的美国身份“已经消失，已经消失了”"
+    },
+    {
+      "title": "Americans drinking less than ever but one boozy trend is taking over the market",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美国人的饮酒量比以往任何时候都少，但一种酗酒趋势正在占领市场"
+    },
+    {
+      "title": "Cyber Weekend brings fresh round of new sales: The Amazon deals worth shopping",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "网络周末带来新一轮新销售：亚马逊优惠值得购物"
+    },
+    {
+      "title": "Cops' viral tweets of wild fan arrests at Texas-Texas A&M game leave fans stunned",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "警察在推特上发布了关于在德克萨斯州与德克萨斯农工大学比赛中逮捕疯狂球迷的推文，这让球迷们感到震惊"
+    },
+    {
+      "title": "Actor says Hollywood is seeing ‘mind-blowing’ shift as more celebrities embrace Christianity",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "演员表示，随着越来越多的名人皈依基督教，好莱坞正在经历“令人兴奋的”转变"
+    },
+    {
+      "title": "Children rushed to hospital after explosion near school kills at least 10, injures 110",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "学校附近发生爆炸，造成至少10人死亡、110人受伤，儿童被送往医院"
+    },
+    {
+      "title": "TSA agent spots strange detail on scanner, finds dangerous object inside Sharpie",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "TSA 特工在扫描仪上发现奇怪的细节，在 Sharpie 内发现危险物品"
+    },
+    {
+      "title": "New study sounds the alarm over hidden health effects of vaping, even without nicotine",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新研究对即使不含尼古丁的电子烟对健康的潜在影响敲响了警钟"
+    },
+    {
+      "title": "Mamdani eyes 2028 kingmaker role, but the real prize may lie beyond the White House",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "马姆达尼着眼于 2028 年担任拥王者角色，但真正的奖品可能不在白宫之外"
+    },
+    {
+      "title": "New Cyber Weekend deals just went live: Shop today’s actually good sales from Kindles to Shark vacuums",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新的网络周末优惠刚刚上线：今天购买从 Kindle 到 Shark 吸尘器等实际上销量不错的商品"
+    },
+    {
+      "title": "Mississippi high school phenom breaks state record with an absurd amount of touchdowns",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "密西西比州高中天才以荒谬的达阵次数打破州记录"
+    },
+    {
+      "title": "Emergency doctor reveals whether men truly suffer worse cold symptoms than women",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "急诊医生揭示男性是否真的比女性遭受更严重的感冒症状"
+    },
+    {
+      "title": "Macy’s 100th Thanksgiving Day Parade kicks off in NYC",
+      "link": "https://www.nbcnews.com/news/us-news/live-blog/macys-thanksgiving-day-parade-100-anniversary-live-updates-rcna610860",
+      "summary": "",
+      "published": "",
+      "title_zh": "梅西百货第 100 届感恩节大游行在纽约拉开帷幕"
+    },
+    {
+      "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a ‘friend’",
+      "link": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
+      "summary": "",
+      "published": "",
+      "title_zh": "泽伦斯基质疑特朗普将普京称为“朋友”的“奇怪”说法"
+    },
+    {
+      "title": "Semester of scandal: Colleges roiled with rape allegations, drugs and hazing",
+      "link": "https://www.nbcnews.com/news/us-news/semester-scandal-colleges-roiled-rape-allegations-drugs-hazing-rcna609869",
+      "summary": "",
+      "published": "",
+      "title_zh": "这个学期的丑闻：大学里充斥着强奸指控、毒品和欺凌行为"
+    },
+    {
+      "title": "A toxic detonation in Iowa, and a Founding Father impersonator gets arrested: The news quiz",
+      "link": "https://www.nbcnews.com/news/news-quiz/iowa-detonation-founding-father-arrest-news-quiz-rcna611282",
+      "summary": "",
+      "published": "",
+      "title_zh": "爱荷华州发生有毒爆炸，一名开国元勋模仿者被捕：新闻测验"
+    },
+    {
+      "title": "How a school visit fueled outrage over Israel’s intensifying campaign in southern Lebanon",
+      "link": "https://www.nbcnews.com/world/middle-east/school-visit-fueled-outrage-israels-intensifying-campaign-southern-leb-rcna610827",
+      "summary": "",
+      "published": "",
+      "title_zh": "一次学校访问如何激起了人们对以色列在黎巴嫩南部加强行动的愤怒"
+    },
+    {
+      "title": "Deshaun Watson has the Browns thinking playoffs. But how do Cleveland fans feel?",
+      "link": "https://www.nbcnews.com/sports/nfl/deshaun-watson-browns-thinking-playoffs-cleveland-fans-feel-rcna606141",
+      "summary": "",
+      "published": "",
+      "title_zh": "德肖恩·沃森让布朗队思考季后赛。但克利夫兰球迷感觉如何？"
     }
   ]
 }
