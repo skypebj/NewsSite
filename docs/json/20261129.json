@@ -1,0 +1,264 @@
+{
+  "date": "20261129",
+  "total": 30,
+  "sources": {
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "published": "",
+      "title_zh": "缅甸军事袭击婚礼场地和学校造成数十人死亡",
+      "summary_zh": "最近几天，缅甸军政府的空袭已导致该东南亚国家数十名平民死亡。"
+    },
+    {
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "link": "",
+      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "published": "",
+      "title_zh": "观看：航班因地震而中止在洛杉矶国际机场降落",
+      "summary_zh": "视频捕捉到了 5.0 级地震迫使达美航空一架航班中止着陆的瞬间。"
+    },
+    {
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "link": "",
+      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "published": "",
+      "title_zh": "适合降级的防守——波切蒂诺没有曼联蜜月",
+      "summary_zh": "毛里西奥·波切蒂诺作为曼联主帅经历了噩梦般的开局，在三场比赛中丢了 10 个进球。俱乐部有摆脱困境的出路吗？"
+    },
+    {
+      "title": "Argentina fails to stop Falkland Islands oil drilling project",
+      "link": "",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "published": "",
+      "title_zh": "阿根廷未能阻止福克兰群岛石油钻探项目",
+      "summary_zh": "英国和以色列公司之间的一家合资企业即将开始勘探石油和天然气，但阿根廷试图阻止它作为其主权主张的一部分。"
+    },
+    {
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "link": "",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "published": "",
+      "title_zh": "“他们只是继续杀人”：前总统谋杀案审判重新开启暴力毒品战争的记忆",
+      "summary_zh": "它向罗德里戈·杜特尔特反毒运动的数千名受害者提供了自杀戮开始以来一直否认的责任。"
+    },
+    {
+      "title": "UK government confirms cyber attack forced it to take pension and benefits systems offline",
+      "link": "",
+      "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+      "published": "",
+      "title_zh": "英国政府证实网络攻击迫使其养老金和福利系统离线",
+      "summary_zh": "工作和养老金大臣帕特·麦克法登表示，服务将尽快恢复，但无法确认具体时间。"
+    },
+    {
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "link": "",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "published": "",
+      "title_zh": "梅西百货感恩节大游行历史性推迟100周年后回归",
+      "summary_zh": "由于天气原因推迟后，游行队伍在巨型气球、游行乐队和名人表演者的陪伴下穿过纽约市。"
+    },
+    {
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "link": "",
+      "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+      "published": "",
+      "title_zh": "肯尼亚冉冉升起的政治新星能否将人气转化为总统竞选？",
+      "summary_zh": "这位 44 岁的政治家因对威廉·鲁托总统的激烈批评而赢得了年轻的追随者。"
+    },
+    {
+      "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+      "link": "",
+      "summary": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+      "published": "",
+      "title_zh": "2026 年圣诞菜单大变身：从挑剔的口味到开心果提拉米苏",
+      "summary_zh": "Vol-au vents 卷土重来，提拉米苏与蛋糕相媲美，龙虾不再是特殊场合的专属。从怀旧的派对食品到实惠的奢华食材，这些是塑造今年圣诞节庆祝活动的节日食品趋势"
+    },
+    {
+      "title": "The backlash over 'fake' assistance dogs",
+      "link": "",
+      "summary": "More people are using medical assistance dogs - but it's creating tensions",
+      "published": "",
+      "title_zh": "对“假”协助犬的强烈反对",
+      "summary_zh": "越来越多的人使用医疗援助犬——但这造成了紧张局势"
+    },
+    {
+      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+      "link": "",
+      "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+      "published": "",
+      "title_zh": "停止服用避孕药：为什么在避孕方面它不再是自动选择",
+      "summary_zh": "过去十年来，年轻女性服用避孕药的比例有所下降，专家表示原因很复杂。"
+    },
+    {
+      "title": "Tributes paid to Irish actor and comedian PJ Gallagher",
+      "link": "",
+      "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
+      "published": "",
+      "title_zh": "向爱尔兰演员兼喜剧演员 PJ Gallagher 致敬",
+      "summary_zh": "PJ 加拉格尔 (PJ Gallagher) 在爱尔兰电视上露面已有二十多年，其节目包括《Naked Camera》和《The Young Offenders》。"
+    },
+    {
+      "title": "UK ministers consider new funding to support terror victims",
+      "link": "",
+      "summary": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
+      "published": "",
+      "title_zh": "英国部长考虑提供新资金支持恐怖受害者",
+      "summary_zh": "总理承诺改善向受害者提供的经济支持，其中一种选择是制定新的赔偿计划。"
+    },
+    {
+      "title": "Russell looks to change 'rubbish' race performances",
+      "link": "",
+      "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
+      "published": "",
+      "title_zh": "拉塞尔希望改变“垃圾”的比赛表现",
+      "summary_zh": "乔治·拉塞尔承认他的比赛表现“相当垃圾”，他“需要尝试将”卡塔尔大奖赛的杆位转化为胜利。"
+    },
+    {
+      "title": "Convicted Fort Hood terrorist claims he was defending the Taliban to dodge lethal injection",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "被定罪的胡德堡恐怖分子声称他是在捍卫塔利班以避免注射死刑"
+    },
+    {
+      "title": "Clemson, South Carolina bench-clearing brawl leaves every player in game penalized",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "南卡罗来纳州克莱姆森市清理板凳斗殴事件导致比赛中的每位球员都受​​到处罚"
+    },
+    {
+      "title": "Elite university congregation overflows as dozens rush to join Catholic Church",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "数十人涌入天主教会，精英大学会众人满为患"
+    },
+    {
+      "title": "Delta flight forced to abort landing as 5.0 earthquake rocks Los Angeles",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "洛杉矶发生5.0级地震 达美航空航班被迫中止着陆"
+    },
+    {
+      "title": "Activist outlet slams 49ers star for supporting Christian charity that feeds hungry kids",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "激进媒体猛烈抨击 49 人队球星支持为饥饿儿童提供食物的基督教慈善机构"
+    },
+    {
+      "title": "Amazon keeps the Cyber Weekend bargains coming with big savings",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "亚马逊保持网络周末特价并提供巨额优惠"
+    },
+    {
+      "title": "Macy’s Thanksgiving parade sparks debate over ‘Rocky Horror Show’ performance",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "梅西百货感恩节游行引发有关“洛基恐怖秀”表演的争论"
+    },
+    {
+      "title": "Michigan picked a fight with Ohio State and left with a $24 million decision",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "密歇根州与俄亥俄州立大学发生争执，并以 2400 万美元的价格离开"
+    },
+    {
+      "title": "Feds shut down $6B bank in largest financial shuttering in 3 years",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美联储关闭了价值 60 亿美元的银行，这是 3 年来最大规模的金融关闭"
+    },
+    {
+      "title": "Retired NYPD sergeant reacts as Mamdani calls in ‘disbanded’ unit for protests",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "马姆达尼呼吁“解散”部队进行抗议，纽约警察局退休警官做出反应"
+    },
+    {
+      "title": "Amazon's Fire TV Sticks, tablets and more are up to 60% off for Cyber Week",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "网络周期间，亚马逊 Fire TV 棒、平板电脑等产品最高可享受 60% 的折扣"
+    },
+    {
+      "title": "Jenny McCarthy says she broke a Hollywood exec's nose in her hotel room",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "珍妮·麦卡锡说她在酒店房间打断了一位好莱坞高管的鼻子"
+    },
+    {
+      "title": "WWE star Bronson Reed death details begin to trickle out as company honors him",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "WWE 明星布朗森·里德死亡细节开始流传，公司向他致敬"
+    },
+    {
+      "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A.",
+      "link": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+      "summary": "",
+      "published": "",
+      "title_zh": "洛杉矶附近发生 5 级地震后发生多次余震"
+    },
+    {
+      "title": "‘You are the dumbest AI’: Why people are bullying their chatbots",
+      "link": "https://www.nbcnews.com/tech/internet/being-mean-ai-chat-gpt-bully-prompt-claude-rcna610404",
+      "summary": "",
+      "published": "",
+      "title_zh": "“你是最愚蠢的人工智能”：为什么人们欺负他们的聊天机器人"
+    },
+    {
+      "title": "Thanksgiving travelers could face more weather delays",
+      "link": "https://www.nbcnews.com/news/us-news/thanksgiving-travelers-face-weather-delays-150000-remain-power-rcna611675",
+      "summary": "",
+      "published": "",
+      "title_zh": "感恩节旅客可能面临更多天气延误"
+    }
+  ]
+}
