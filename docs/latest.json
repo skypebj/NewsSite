@@ -1,6 +1,6 @@
 {
   "date": "20261130",
-  "total": 31,
+  "total": 48,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,232 +37,358 @@
   },
   "entries": [
     {
-      "title": "Netanyahu caves to Trump pressure as international force gets green light",
-      "link": "",
+      "title": "Israel approves ‘pilot’ peacekeeping mission in Gaza as Trump-backed board is set to meet",
+      "link": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
       "summary": "",
       "published": "",
-      "title_zh": "国际部队获得批准后，内塔尼亚胡屈服于特朗普的压力"
+      "title_zh": "特朗普支持的委员会即将召开会议，以色列批准在加沙开展“试点”维和任务"
     },
     {
-      "title": "Dispatch audio paints grim scene before Beach Boys co-founder Mike Love's death at 85",
-      "link": "",
+      "title": "Supreme Court reopens the debate over whether states can ban AR-15s",
+      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weigh-ar-15-rifle-bans-2nd-amendment-mass-shootings-rcna610031",
       "summary": "",
       "published": "",
-      "title_zh": "Dispatch 音频描绘了海滩男孩 (Beach Boys) 联合创始人迈克·洛夫 (Mike Love) 85 岁去世前的悲惨场景"
+      "title_zh": "最高法院重新启动关于各州是否可以禁止 AR-15 的辩论"
     },
     {
-      "title": "Trump reacts after European nation boots longtime socialist leader",
-      "link": "",
+      "title": "Mississippi governor calls for lawmakers to redraw the state’s Supreme Court districts",
+      "link": "https://www.nbcnews.com/politics/elections/mississippi-governor-redraw-state-supreme-court-districts-rcna612050",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普在欧洲国家罢免长期社会主义领导人后做出反应"
+      "title_zh": "密西西比州州长呼吁立法者重新划定该州最高法院选区"
     },
     {
-      "title": "Russia warns Italy could be used for 'terrorist attack' in NATO threat",
-      "link": "",
+      "title": "Nvidia to restrict foreign chip buyers, as Anthropic CEO calls for export controls",
+      "link": "https://www.nbcnews.com/business/business-news/nvidia-foreign-chip-buyers-anthropic-export-controls-rcna611995",
       "summary": "",
       "published": "",
-      "title_zh": "俄罗斯警告意大利可能被用于北约威胁中的“恐怖袭击”"
+      "title_zh": "英伟达限制外国芯片买家，Anthropic首席执行官呼吁出口管制"
     },
     {
-      "title": "NFL silent after San Francisco player accuses Seattle star of crossing a serious line",
-      "link": "",
+      "title": "Spain’s right triumphs, cheering Trump and sending shock waves across Europe",
+      "link": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
       "summary": "",
       "published": "",
-      "title_zh": "旧金山球员指责西雅图球星越界后，NFL保持沉默"
+      "title_zh": "西班牙右派胜利，为特朗普喝彩，震惊欧洲"
     },
     {
-      "title": "Dave Chappelle confronted about backlash to Charlie Kirk assassination joke",
-      "link": "",
+      "title": "Powerful magnitude-6.8 earthquake rocks southern Mexico",
+      "link": "https://www.nbcnews.com/world/mexico/powerful-68-earthquake-rocks-southern-mexico-no-immediate-damage-repor-rcna611973",
       "summary": "",
       "published": "",
-      "title_zh": "戴夫·查佩尔 (Dave Chappelle) 面对对查理·柯克暗杀笑话的强烈反对"
+      "title_zh": "墨西哥南部发生6.8级强烈地震"
     },
     {
-      "title": "Gen Jack Keane warns Iran is pursuing another weapon of mass destruction",
-      "link": "",
+      "title": "EPA says no detectable lead found in air samples after Iowa detonation",
+      "link": "https://www.nbcnews.com/news/us-news/epa-no-lead-air-samples-iowa-detonation-rcna611957",
       "summary": "",
       "published": "",
-      "title_zh": "杰克·基恩将军警告伊朗正在寻求另一种大规模杀伤性武器"
+      "title_zh": "美国环保署称爱荷华州爆炸后空气样本中未发现可检测到的铅"
     },
     {
-      "title": "Cyber Monday starts in a few hours, but these deals could sell out early",
-      "link": "",
+      "title": "Browns QB Deshaun Watson out for the season with a broken leg and ligament damage",
+      "link": "https://www.nbcnews.com/sports/nfl/browns-qb-deshaun-watson-broke-left-leg-injured-knee-season-rcna612046",
       "summary": "",
       "published": "",
-      "title_zh": "网络星期一几个小时后开始，但这些优惠可能会提前售完"
+      "title_zh": "布朗队四分卫德肖恩·沃森因腿骨折和韧带损伤缺席本赛季"
     },
     {
-      "title": "Iran confirms troops positioned on islands, southern coast: 'We are awaiting the order'",
-      "link": "",
+      "title": "Live updates: 291+ best Cyber Monday deals from Walmart, Apple, Amazon and more",
+      "link": "https://www.nbcnews.com/select/shopping/best-cyber-monday-deals-11-30-2026-rcna611892",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗确认在南部海岸岛屿部署军队：“我们正在等待命令”"
+      "title_zh": "实时更新：来自沃尔玛、苹果、亚马逊等的 291 多项网络星期一最佳优惠"
     },
     {
-      "title": "Medvedev suggests Boris Johnson should be hanged, warns of NATO war over Ukraine troop proposal",
-      "link": "",
+      "title": "NBA champion New York Knicks won’t visit White House, reports say",
+      "link": "https://www.nbcnews.com/sports/nba/nba-champion-new-york-knicks-white-house-james-dolan-donald-trump-rcna612066",
       "summary": "",
       "published": "",
-      "title_zh": "梅德韦杰夫建议鲍里斯·约翰逊应被绞死，并警告北约因乌克兰驻军提议而爆发战争"
+      "title_zh": "据报道，NBA冠军纽约尼克斯队不会访问白宫"
     },
     {
-      "title": "Police break up conference, make arrests amid probe into alleged terror group tie",
+      "title": "What Spain's election means for Europe",
       "link": "",
-      "summary": "",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
       "published": "",
-      "title_zh": "警方在调查涉嫌恐怖组织关系的过程中驱散会议并逮捕"
+      "title_zh": "西班牙大选对欧洲意味着什么",
+      "summary_zh": "西班牙的选举是一系列选举之一，如果其他地方的选民效仿西班牙的领导并拥抱右翼政党，这些选举可能会重塑非洲大陆。"
     },
     {
-      "title": "Italian leader draws red line for Ukraine after daring strikes near Libya",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
       "link": "",
-      "summary": "",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
       "published": "",
-      "title_zh": "意大利领导人在利比亚附近大胆袭击后为乌克兰划定红线"
+      "title_zh": "前总统杜特尔特反人类罪审判开庭，他不认罪",
+      "summary_zh": "菲律宾前总统被指控在反毒运动期间犯下三项谋杀和谋杀未遂罪。"
     },
     {
-      "title": "'Home Alone' director admits he 'disliked' Chevy Chase 'so much' before movie exit",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
       "link": "",
-      "summary": "",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
       "published": "",
-      "title_zh": "《小鬼当家》导演承认在电影退出前他“非常不喜欢”切维·蔡斯"
+      "title_zh": "乘坐警车的怀孕囚犯在新墨西哥州被抓获",
+      "summary_zh": "丽贝卡·泰勒上周在完成产前检查后被带回监狱时越狱。"
     },
     {
-      "title": "Amazon's Cyber Weekend sale is still in full swing with big savings on Apple, Blackstone, Dyson and more",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
       "link": "",
-      "summary": "",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
       "published": "",
-      "title_zh": "亚马逊网络周末特卖仍在如火如荼地进行中，苹果、黑石、戴森等产品大优惠"
+      "title_zh": "近东救济工程处负责人告诉BBC，以色列新政府是重新调整的机会",
+      "summary_zh": "克里斯蒂安·桑德斯还表示，如果实施得当，允许所谓的国际稳定部队进入加沙的试点项目可能会奏效。"
     },
     {
-      "title": "Virginia school district will reopen following abrupt closure over child abuse screening",
-      "link": "https://www.nbcnews.com/news/us-news/virginia-school-district-will-reopen-abrupt-closure-child-abuse-screen-rcna611722",
-      "summary": "",
-      "published": "",
-      "title_zh": "弗吉尼亚学区因虐待儿童筛查突然关闭后将重新开放"
-    },
-    {
-      "title": "49ers’ Kyle Juszczyk says Nick Emmanwori ‘crossed the line’ in comments about wife",
-      "link": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911",
-      "summary": "",
-      "published": "",
-      "title_zh": "49人队球员凯尔·尤兹奇克表示尼克·埃曼沃里对妻子的评论“越界”"
-    },
-    {
-      "title": "Somali American Uber driver attacked near Minneapolis has died",
-      "link": "https://www.nbcnews.com/news/us-news/somali-american-uber-driver-attacked-minneapolis-died-rcna611747",
-      "summary": "",
-      "published": "",
-      "title_zh": "索马里美国优步司机在明尼阿波利斯附近遇袭身亡"
-    },
-    {
-      "title": "French ex-President Sarkozy faces return to prison over alleged deal with then Libyan leader Gadhafi",
-      "link": "https://www.nbcnews.com/world/france/french-ex-president-sarkozy-faces-return-prison-alleged-deal-libyan-le-rcna611931",
-      "summary": "",
-      "published": "",
-      "title_zh": "法国前总统萨科齐因涉嫌与利比亚领导人卡扎菲有交易而面临返回监狱"
-    },
-    {
-      "title": "Trial of ex-Philippine President Duterte opens at International Criminal Court over drug crackdown",
-      "link": "https://www.nbcnews.com/world/asia/trial-philippine-president-duterte-opens-international-criminal-court-rcna611930",
-      "summary": "",
-      "published": "",
-      "title_zh": "国际刑事法院开庭审理菲律宾前总统杜特尔特禁毒案"
-    },
-    {
-      "title": "Kim Jong Un to visit China at President Xi Jinping’s invitation",
-      "link": "https://www.nbcnews.com/world/asia/kim-jong-un-visit-china-president-xi-jinpings-invitation-rcna611914",
-      "summary": "",
-      "published": "",
-      "title_zh": "Kim Jong Un to visit China at President Xi Jinping’s invitation"
-    },
-    {
-      "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+      "title": "Rihanna opens up about ‘terrifying’ home shooting",
       "link": "",
-      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "summary": "The singer, who was speaking at an event in her home country of Barbados, discussed gun violence and raising her two black sons in America.",
       "published": "",
-      "title_zh": "观察：西班牙极右翼51年来首次掌权",
-      "summary_zh": "西班牙人民党和极右翼 Vox 党如果同意组成联合政府，有望获得多数席位。"
+      "title_zh": "蕾哈娜 (Rihanna) 讲述“可怕”的家庭枪击事件",
+      "summary_zh": "这位歌手在祖国巴巴多斯的一次活动上发表讲话，讨论了枪支暴力和在美国抚养两个黑人儿子的问题。"
     },
     {
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "title": "Watch: Melania Trump unveils White House Christmas decorations",
       "link": "",
-      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "summary": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary.",
       "published": "",
-      "title_zh": "智利逮捕14名法国运动员，罪名是涉嫌亵渎考古遗址",
-      "summary_zh": "阿塔卡马巨人位于阿塔卡马沙漠保护区内，据信已有 600 至 1000 年的历史。"
+      "title_zh": "观看：梅拉尼娅·特朗普揭晓白宫圣诞装饰品",
+      "summary_zh": "今年的展览以爱国为主题，向金星家庭致敬，并纪念美国建国 250 周年。"
     },
     {
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
       "link": "",
-      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
       "published": "",
-      "title_zh": "关于罗德里戈·杜特尔特历史性的国际刑事法院审判，您需要了解什么",
-      "summary_zh": "BBC 的乔纳森·海德 (Jonathan Head) 解释了为什么菲律宾前总统因涉嫌反人类罪而在国际刑事法院接受审判。"
+      "title_zh": "我已经疼痛多年，但牙医不会碰我的火鸡牙",
+      "summary_zh": "牙医警告说，对于在国外治疗后出现并发症的患者缺乏选择。"
     },
     {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "link": "",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "published": "",
-      "title_zh": "Nvidia 的 Jensen Huang 在国会出现时面临的三个问题",
-      "summary_zh": "这家人工智能芯片制造公司复职的老板将接受美国立法者的闭门拷问。"
-    },
-    {
-      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-      "link": "",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "published": "",
-      "title_zh": "烧烤店是朝鲜新财富的标志——但钱从哪里来？",
-      "summary_zh": "一系列昂贵的新烧烤餐厅被视为消费阶层蓬勃发展的标志。"
-    },
-    {
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "link": "",
-      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-      "published": "",
-      "title_zh": "“我不会回去——我差点丧命”：幸存者讲述致命的加那利群岛穿越事件",
-      "summary_zh": "年轻的西非移民正在跨大西洋进行一场致命的赌博，这可能需要长达两周的时间。"
-    },
-    {
-      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-      "link": "",
-      "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
-      "published": "",
-      "title_zh": "西班牙保守派庆祝胜利，但他们能否与 Vox 达成执政协议？",
-      "summary_zh": "人民党已经在四个地区与极右翼政党合作，但在全国范围内进行治理将有很大不同。"
-    },
-    {
-      "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+      "title": "Disgraced BBC presenter Huw Edwards' documentary does him few favours",
       "link": "",
       "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
       "published": "",
-      "title_zh": "休·爱德华兹 (Huw Edwards) 的纪录片对他没有什么帮助，并给第四频道留下了疑问",
+      "title_zh": "名誉扫地的 BBC 主持人休·爱德华兹的纪录片对他没有什么好处",
       "summary_zh": "英国广播公司的媒体编辑凯蒂·拉扎尔质疑公众对这部有关这位名誉扫地的前主持人的纪录片的兴趣。"
     },
     {
-      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-      "link": "",
-      "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-      "published": "",
-      "title_zh": "为什么瓶装水恐慌暴露了印度在安全饮用水方面的挣扎",
-      "summary_zh": "印度最大的水品牌在监管机构表示他们发现该品牌的样品不安全后做出了反击。"
-    },
-    {
-      "title": "Channel 4 hit with fresh criticism ahead of disgraced BBC presenter documentary",
-      "link": "",
-      "summary": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-      "published": "",
-      "title_zh": "在英国广播公司 (BBC) 主持人纪录片名誉扫地之前，第四频道遭到新的批评",
-      "summary_zh": "教育部长表示，播出《休·爱德华兹有罪》的决定“令人深感失望”。"
-    },
-    {
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "title": "Sandpapergate: Can cricket's ball-tracking stats tell us what happened and when?",
       "link": "",
       "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
       "published": "",
-      "title_zh": "Sandpapergate：球跟踪统计数据可以告诉我们发生了什么以及何时发生吗？",
+      "title_zh": "Sandpapergate：板球运动的球跟踪统计数据可以告诉我们发生了什么以及何时发生吗？",
       "summary_zh": "随着指控和否认的不断涌现，英国广播公司体育频道研究了球追踪数据，寻找有关澳大利亚球篡改丑闻期间发生的事情的线索。"
+    },
+    {
+      "title": "Who are Spain's People's Party and what do they stand for?",
+      "link": "",
+      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "published": "",
+      "title_zh": "西班牙人民党是谁？他们代表什么？",
+      "summary_zh": "西班牙保守派人民党（PP）领导人阿尔贝托·努涅斯·费霍（Alberto Núñez Feijóo）赢得了提前选举，为极右翼半个多世纪以来首次夺取权力打开了大门。"
+    },
+    {
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "link": "",
+      "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "published": "",
+      "title_zh": "金正恩访华是否会为特朗普会晤奠定基础？",
+      "summary_zh": "中国记者劳拉·比克 (Laura Bicker) 探讨金正恩的中国之行及其对美朝关系的影响。"
+    },
+    {
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "link": "",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "published": "",
+      "title_zh": "莫迪重启法案，大幅重绘印度政治版图",
+      "summary_zh": "政府已提出一项修订法案，以增加议会席位并重新绘制印度选举地图。"
+    },
+    {
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "link": "",
+      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "published": "",
+      "title_zh": "阿拉斯加强烈地震引发短暂海啸警报",
+      "summary_zh": "白令海地震引发了对居住着数千人的阿留申群岛的警告。"
+    },
+    {
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "link": "",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "published": "",
+      "title_zh": "乌克兰限制有关俄罗斯空袭的新闻报道，受到新闻自由组织批评",
+      "summary_zh": "批评者称，禁止报道有关攻击对关键基础设施的影响不太可能有效。"
+    },
+    {
+      "title": "Two men plead guilty to burglary at William and Catherine's UK home",
+      "link": "",
+      "summary": "They admit taking cufflinks and a clock from Anmer Hall on the Sandringham Estate.",
+      "published": "",
+      "title_zh": "两名男子承认入室盗窃威廉和凯瑟琳在英国的家",
+      "summary_zh": "他们承认从桑德灵厄姆庄园的安默大厅拿走了袖扣和时钟。"
+    },
+    {
+      "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+      "link": "",
+      "summary": "Muhammad Zeeshan Ali is the first foreigner to join a Chinese crewed space mission",
+      "published": "",
+      "title_zh": "巴基斯坦宇航员太空任务归来后用普通话感谢中国",
+      "summary_zh": "穆罕默德·泽山·阿里是第一位参加中国载人航天任务的外国人"
+    },
+    {
+      "title": "Seattle crossed line with wife insults - Kyle Juszczyk",
+      "link": "",
+      "summary": "San Francisco 49ers full-back Kyle Juszczyk says some Seattle Seahawks players \"crossed the line\" with derogatory comments about his wife.",
+      "published": "",
+      "title_zh": "西雅图因侮辱妻子而越线 - Kyle Juszczyk",
+      "summary_zh": "旧金山 49 人队后卫凯尔·尤兹奇克 (Kyle Juszczyk) 表示，一些西雅图海鹰队球员对他妻子的贬损言论“越界”。"
+    },
+    {
+      "title": "VAR-style manager challenges set for EFL Trophy trial",
+      "link": "",
+      "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
+      "published": "",
+      "title_zh": "EFL Trophy 审判中设置了 VAR 风格的主教练挑战",
+      "summary_zh": "允许主教练质疑裁判决定的VAR变体将在本赛季的泽西迈克杯中试行。"
+    },
+    {
+      "title": "DSA chapter turns on Mamdani as socialist mayor faces new demands",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "DSA 分会转向马姆达尼，社会主义市长面临新要求"
+    },
+    {
+      "title": "Backlash erupts over sweeping police rules for interacting with Muslim communities",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "警察与穆斯林社区互动的全面规定引发强烈反对"
+    },
+    {
+      "title": "Democrats’ key affordability push could deliver a painful surprise for workers",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "民主党的关键负担能力推动可能会给工人带来痛苦的意外"
+    },
+    {
+      "title": "Budget airline unleashes $399 ‘all-you-can-fly’ pass with one big catch",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "廉价航空公司推出价值 399 美元的“无限飞行”通行证，还有一大福利"
+    },
+    {
+      "title": "Ex-boyfriend confesses to killing missing woman just before his death, attorney says",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "律师称前男友承认在死前杀害了失踪女子"
+    },
+    {
+      "title": "Denver Broncos announce 'sudden passing' of defensive line coach Jamar Cain at 46",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "丹佛野马队宣布 46 岁的防守线教练贾马尔·凯恩“突然去世”"
+    },
+    {
+      "title": "Tearful Alabama fans who went viral at Iron Bowl debunk New Jersey internet rumor",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "铁碗赛上热泪盈眶的阿拉巴马球迷揭穿了新泽西州的互联网谣言"
+    },
+    {
+      "title": "Actor's $2M monthly lifestyle drained his $650M Hollywood fortune, book claims",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "书中称，演员每月 200 万美元的生活方式耗尽了他 6.5 亿美元的好莱坞财富"
+    },
+    {
+      "title": "WaPo mocked for gushing over boys’ fashion while ignoring possible sexual exploitation",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "WaPo 因滔滔不绝地谈论男孩时尚而忽视可能的性剥削而被嘲笑"
+    },
+    {
+      "title": "Fresh batch of Cyber Monday deals just landed — shop them before midnight",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新一批网络星期一优惠刚刚登陆——午夜前购买"
+    },
+    {
+      "title": "Earthquake shakes Mexican vacation hotspot after jolts in California, Alaska",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "加州和阿拉斯加州发生地震后，墨西哥度假胜地又发生地震"
+    },
+    {
+      "title": "Republicans share the reason they credit for socialism failing in Spain",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "共和党人分享了他们认为社会主义在西班牙失败的原因"
+    },
+    {
+      "title": "Homeowner wins HOA war over backyard dispute, leaving board with six-figure bill",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "房主在后院纠纷中赢得 HOA 战争，给董事会留下六位数的账单"
+    },
+    {
+      "title": "Teammate heard vulgarity that caused 49ers fullback Kyle Juszczyk to confront Seahawks",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "队友听到粗俗言论，导致 49 人队后卫凯尔·尤兹奇克 (Kyle Juszczyk) 与海鹰队对抗"
+    },
+    {
+      "title": "Why did Spain boot its socialist PM and what does it mean for Europe? Weigh in here!",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "西班牙为何罢免其社会主义总理？这对欧洲意味着什么？来这里称重！"
+    },
+    {
+      "title": "Hollywood icon’s words from 1971 could force his name to be removed from airport",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "好莱坞偶像 1971 年的言论可能会迫使他的名字从机场被删除"
+    },
+    {
+      "title": "TONIGHT:White House Chief of Staff Stephen Miller joins ‘Hannity’",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "今晚：白宫办公厅主任斯蒂芬·米勒加入“汉尼蒂”"
+    },
+    {
+      "title": "Amazon’s Cyber Monday deals are already selling out — shop the latest up to 75% off",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "亚马逊的网络星期一优惠已经售罄——购买最新商品最高可享受 75% 的折扣"
+    },
+    {
+      "title": "Capitol Hill showdown puts Nvidia chief Jensen Huang in the hot seat",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "国会山摊牌让英伟达首席执行官黄仁勋陷入困境"
+    },
+    {
+      "title": "John Wayne's son fires back after CA supervisors move to erase his father's tribute",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "约翰·韦恩的儿子在加州监管者采取行动删除他父亲的致敬后进行了反击"
     }
   ]
 }
