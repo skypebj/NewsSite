@@ -1,0 +1,424 @@
+{
+  "date": "20261202",
+  "total": 52,
+  "sources": {
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Warren Buffett: Not your average billionaire",
+      "link": "",
+      "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+      "published": "",
+      "title_zh": "沃伦·巴菲特：不是一般的亿万富翁",
+      "summary_zh": "这位美国大亨和慈善家在长达数十年的投资和商业生涯中去世，享年 96 岁，这使他成为地球上最富有的人之一。"
+    },
+    {
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "link": "",
+      "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+      "published": "",
+      "title_zh": "加州官员投票决定从机场中删除约翰·韦恩的名字",
+      "summary_zh": "加州官员投票决定从奥兰治县机场删除这位已故明星的名字，因为他过去曾发表过种族主义言论。"
+    },
+    {
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "link": "",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "published": "",
+      "title_zh": "五角大楼称中国测试了一种新型天基武器",
+      "summary_zh": "也在太空测试武器的美国表示，中国正在开发威胁国家安全利益的武器。"
+    },
+    {
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "link": "",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+      "published": "",
+      "title_zh": "共和党人称黄在证词中回避，并在中国间谍丑闻中“故意视而不见”",
+      "summary_zh": "这位 Nvidia 首席执行官因导致他暂时退出公司的事件而接受了立法者约 12 个小时的质询。"
+    },
+    {
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "link": "",
+      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "published": "",
+      "title_zh": "美国考虑新的北极战略，推动盟国增加安全支出",
+      "summary_zh": "英国广播公司获得的计划草案显示，这将迫使加拿大、英国和其他国家增加在该地区的支出。"
+    },
+    {
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "link": "",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "published": "",
+      "title_zh": "空气中的石棉：俄罗斯的袭击引发了对乌克兰隐藏健康危机的担忧",
+      "summary_zh": "联合国估计，乌克兰约 70% 的屋顶含有石棉，这是一种致命的致癌材料。"
+    },
+    {
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "link": "",
+      "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "published": "",
+      "title_zh": "特朗普赠送了印有他头像的“华丽”地毯",
+      "summary_zh": "阿塞拜疆总统伊利哈姆·阿利耶夫向美国总统唐纳德·特朗普赠送了一张印有他头像的地毯，特朗普称其为“宏伟的杰作”。"
+    },
+    {
+      "title": "Where will Warren Buffett's billions go?",
+      "link": "",
+      "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+      "published": "",
+      "title_zh": "沃伦·巴菲特的数十亿美元将流向何处？",
+      "summary_zh": "巴菲特被广泛认为是世界上最成功的投资者，他承诺将其99%以上的财富捐赠给慈善事业。"
+    },
+    {
+      "title": "'World's greatest investor' who pledged to give his fortune away",
+      "link": "",
+      "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+      "published": "",
+      "title_zh": "“世界上最伟大的投资者”承诺捐出自己的财富",
+      "summary_zh": "这位绰号为“奥马哈圣人”的美国慈善家敦促其他亿万富翁捐赠大部分财富。"
+    },
+    {
+      "title": "Watch: How Buffett became a billionaire",
+      "link": "",
+      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "published": "",
+      "title_zh": "观看：巴菲特如何成为亿万富翁",
+      "summary_zh": "美国商人兼慈善家沃伦·巴菲特去世，享年 96 岁，以下是他通过投资致富的过程。"
+    },
+    {
+      "title": "From Omaha to ukuleles: What set Buffett apart from the super-rich",
+      "link": "",
+      "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "published": "",
+      "title_zh": "从奥马哈到尤克里里：巴菲特与超级富豪的区别",
+      "summary_zh": "巴菲特直言不讳的生活和商业态度使他在金融界和超级富豪的同侪中脱颖而出。"
+    },
+    {
+      "title": "Teenagers paid for spreading misleading claims about the pill",
+      "link": "",
+      "summary": "Doctors fear a wave of misleading messaging on social media is contributing to rising teenage pregnancies.",
+      "published": "",
+      "title_zh": "青少年因传播有关避孕药的误导性言论而付出代价",
+      "summary_zh": "医生担心社交媒体上的一波误导性信息正在导致青少年怀孕率上升。"
+    },
+    {
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "link": "",
+      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "published": "",
+      "title_zh": "印度想要一个更大的议会——但谁赢了，谁输了？",
+      "summary_zh": "印度的划界将重新划定选举边界，考验人口与联邦公平之间的平衡。"
+    },
+    {
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "link": "",
+      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "published": "",
+      "title_zh": "英格兰的荒山正在增长。为什么他们如此难以阻止？",
+      "summary_zh": "为什么非法倾倒垃圾如此普遍——政府承诺解决这个问题会带来什么影响吗？"
+    },
+    {
+      "title": "In pictures: Remembering Sir Michael Caine",
+      "link": "",
+      "summary": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+      "published": "",
+      "title_zh": "图片中：纪念迈克尔·凯恩爵士",
+      "summary_zh": "回顾这位去世享年 93 岁的老牌获奖英国明星的一生。"
+    },
+    {
+      "title": "Could hackers take control of your car?",
+      "link": "",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "published": "",
+      "title_zh": "黑客可以控制你的汽车吗？",
+      "summary_zh": "汽车安全专家警告说，汽车受到黑客攻击的可能性越来越大。"
+    },
+    {
+      "title": "Why a campaign for children to pray at dawn is dividing Algeria",
+      "link": "",
+      "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+      "published": "",
+      "title_zh": "为什么让儿童在黎明祈祷的运动导致阿尔及利亚分裂",
+      "summary_zh": "阿尔及利亚的一些传教士甚至向参加黎明祈祷的孩子们提供奖品。"
+    },
+    {
+      "title": "Father and priest sentenced to death over murder of girl with albinism in Tanzania",
+      "link": "",
+      "summary": "The girl was abducted from her home in the northern Kagera region and later found dead.",
+      "published": "",
+      "title_zh": "坦桑尼亚父亲和牧师因谋杀白化病女孩而被判处死刑",
+      "summary_zh": "这名女孩在北部卡盖拉地区的家中被绑架，后来被发现死亡。"
+    },
+    {
+      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+      "link": "",
+      "summary": "The man said he targeted the woman so that he would receive the death penalty.",
+      "published": "",
+      "title_zh": "中国男子将女子推上东京铁轨后被控谋杀罪",
+      "summary_zh": "这名男子说，他瞄准了这名女子，这样他就会被判处死刑。"
+    },
+    {
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "link": "",
+      "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+      "published": "",
+      "title_zh": "迈克尔·凯恩爵士“敲响了生命之门”：王室成员向演艺传奇致敬",
+      "summary_zh": "这位主演过《意大利偷工减料》、《卡特卡特》和《黑暗骑士》等电影的明星去世，享年 93 岁。"
+    },
+    {
+      "title": "46 Democrats defy Jeffries to hand Congress a rare and resounding bipartisan win",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "46 名民主党人挑战杰弗里斯，为国会带来了一场罕见的、响亮的两党胜利"
+    },
+    {
+      "title": "ALLISON R MORGAN:Virginia Democrat governor reverses course on federal tuition aid",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "ALLISON R MORGAN：弗吉尼亚州民主党州长改变联邦学费援助方针"
+    },
+    {
+      "title": "Barefoot woman charged after confronting linemen on Thanksgiving weekend",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "感恩节周末赤脚女子与巡线员对峙后被指控"
+    },
+    {
+      "title": "Supreme Court takes on make-or-break gun case to decide fate of AR-15 rifles",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "最高法院审理“成败枪支案”，决定 AR-15 步枪的命运"
+    },
+    {
+      "title": "Mom sentenced to prison after drunken outburst forces Disney-bound jet to divert",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "妈妈因醉酒爆发迫使飞往迪士尼的飞机改道而被判入狱"
+    },
+    {
+      "title": "Top Republican says Huang used same phrase ‘over and over again’ during interview",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "共和党高层表示，黄在接受采访时“一遍又一遍”地使用了同样的短语"
+    },
+    {
+      "title": "Ms Rachel attacks critics of El-Sayed, Mamdani, suggests everyone 'learn Arabic'",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "雷切尔女士攻击埃尔赛义德、马姆达尼的批评者，建议每个人“学习阿拉伯语”"
+    },
+    {
+      "title": "Armed groups launch explosive, deadly attacks in historic carnival region",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "武装团体在历史悠久的狂欢节地区发动爆炸性致命袭击"
+    },
+    {
+      "title": "NFL great rallies behind Kyle Juszczyk after Seahawks trash talk backfires in loss",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "在海鹰队输球后垃圾话适得其反后，NFL 大力支持凯尔·尤兹奇克 (Kyle Juszczyk)"
+    },
+    {
+      "title": "Vince Vaughn says putting family first keeps 16-year marriage strong",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "文斯·沃恩 (Vince Vaughn) 表示，把家庭放在第一位，才能维持 16 年婚姻的牢固"
+    },
+    {
+      "title": "Where Warren Buffett’s $157B fortune goes next — and the strict rule his kids must follow",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "沃伦·巴菲特 157B 美元的财富接下来会去哪里——以及他的孩子们必须遵守的严格规则"
+    },
+    {
+      "title": "Family mourns 25-year-old Frito-Lay worker killed in fatal workplace incident",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "家人哀悼在致命工作场所事故中丧生的 25 岁菲多利工人"
+    },
+    {
+      "title": "Conservative group demands investigation over Apple News’ ‘inexplicably lopsided’ coverage",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "保守派组织要求对苹果新闻“莫名其妙的一边倒”报道进行调查"
+    },
+    {
+      "title": "MATT CALKINS:Washington Dems caught pushing 'genital exam' lie to pull kids from class",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "马特·卡尔金斯：华盛顿民主党被发现散布“生殖器检查”谎言，让孩子们下课"
+    },
+    {
+      "title": "SOUND OFF:Should MLB have a salary cap and salary floor?",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "声音不对：MLB 应该有工资上限和工资下限吗？"
+    },
+    {
+      "title": "SEAN HANNITY:Chuck Schumer is afraid of his radical base",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "肖恩·汉尼蒂：查克·舒默害怕他的激进派基础"
+    },
+    {
+      "title": "Florida cop killer offers no last words before execution delayed by court action",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "佛罗里达州警察杀手因法庭诉讼而推迟执行，在执行前没有留下任何遗言"
+    },
+    {
+      "title": "Mandatory gratuity at cash register ignites national debate on tip fatigue",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "收银机强制付小费引发全国关于小费疲劳的争论"
+    },
+    {
+      "title": "Dem Senate candidate goes on profanity-laced tirade against councilwoman, party chair",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "民主党参议院候选人对女议员、党主席进行脏话长篇大论"
+    },
+    {
+      "title": "SEE IT:Southern California swamped by catastrophic flooding, devastating damage",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "查看：南加州被灾难性洪水淹没，造成毁灭性破坏"
+    },
+    {
+      "title": "Jensen Huang showed ‘willful blindness’ in 11-hour testimony, lawmakers say",
+      "link": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+      "summary": "",
+      "published": "",
+      "title_zh": "立法者称，黄仁勋在 11 小时的证词中表现出“故意视而不见”"
+    },
+    {
+      "title": "Supreme Court hears major gun cases challenging bans on AR-15s",
+      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289",
+      "summary": "",
+      "published": "",
+      "title_zh": "最高法院审理挑战 AR-15 禁令的重大枪支案件"
+    },
+    {
+      "title": "Warren Buffett, legendary investor who championed giving away wealth, dies at 96",
+      "link": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "summary": "",
+      "published": "",
+      "title_zh": "倡导捐赠财富的传奇投资者沃伦·巴菲特去世，享年 96 岁"
+    },
+    {
+      "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
+      "link": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
+      "summary": "",
+      "published": "",
+      "title_zh": "南加州大风暴引发泥石流和大面积洪水"
+    },
+    {
+      "title": "MLB owners lock out players in move that could threaten 2027 season",
+      "link": "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906",
+      "summary": "",
+      "published": "",
+      "title_zh": "MLB 老板将球员排除在可能威胁 2027 赛季的转会之外"
+    },
+    {
+      "title": "Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation",
+      "link": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323",
+      "summary": "",
+      "published": "",
+      "title_zh": "金正恩在中国喝茶并游览，邻国誓言深化合作"
+    },
+    {
+      "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+      "link": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "summary": "",
+      "published": "",
+      "title_zh": "众议院通过了一项旨在使能源项目更容易建设的重大法案，并将其发送给特朗普"
+    },
+    {
+      "title": "A guide to major U.S. sanctions imposed during Trump’s second term",
+      "link": "https://www.nbcnews.com/world/russia/guide-major-us-sanctions-imposed-trumps-second-term-rcna612242",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普第二任期内美国实施的主要制裁指南"
+    },
+    {
+      "title": "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin",
+      "link": "https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着威斯康星州病例激增，美国首次出现新生儿死于先天性麻疹的情况"
+    },
+    {
+      "title": "Everything to know about the Rockefeller Center Christmas tree lighting",
+      "link": "https://www.nbcnews.com/news/us-news/rockefeller-center-christmas-tree-lighting-2026-watch-time-starts-know-rcna611874",
+      "summary": "",
+      "published": "",
+      "title_zh": "关于洛克菲勒中心圣诞树照明的所有信息"
+    },
+    {
+      "title": "We’re doomed (theoretically)",
+      "link": "https://www.nbcnews.com/tech/security/anthropic-discovers-theoretical-attack-post-quantum-encryption-sources-rcna612068",
+      "summary": "",
+      "published": "",
+      "title_zh": "我们注定要失败（理论上）"
+    },
+    {
+      "title": "Going viral",
+      "link": "https://www.nbcnews.com/health/health-news/flu-cases-rising-2026-explained-rcna612041",
+      "summary": "",
+      "published": "",
+      "title_zh": "病毒式传播"
+    }
+  ]
+}
