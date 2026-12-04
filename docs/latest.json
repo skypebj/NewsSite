@@ -1,6 +1,6 @@
 {
-  "date": "20261203",
-  "total": 53,
+  "date": "20261204",
+  "total": 52,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,395 +37,388 @@
   },
   "entries": [
     {
-      "title": "‘Do you think Elvis is still alive?’ GOP senator gets heated with Huang",
-      "link": "https://www.nbcnews.com/video/kennedy-asks-jensen-huang-about-red-flags-he-missed-with-alice-huang-274587717551",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+      "published": "",
+      "title_zh": "黄仁勋在参议院听证会上称人工智能芯片被走私到中国",
+      "summary_zh": "这位英伟达老板因人工智能芯片走私、与涉嫌中国间谍的事件以及国家安全问题而面临美国立法者的严厉质询。"
+    },
+    {
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "link": "",
+      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "published": "",
+      "title_zh": "美国对 BBC 向流媒体平台收取许可费的计划表示“担忧”",
+      "summary_zh": "英国政府尚未证实有关对不观看直播电视或使用 iPlayer 的流媒体客户收取额外费用的猜测。"
+    },
+    {
+      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+      "link": "",
+      "summary": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
+      "published": "",
+      "title_zh": "泰勒·斯威夫特 (Taylor Swift) 解释为何她没有发布婚纱照片",
+      "summary_zh": "“我从来没有听到有人愤怒地要求特拉维斯：‘给我们看看你婚礼上的礼服！’'让我们看看！让我们看看吧！”这位流行巨星说道。"
+    },
+    {
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "link": "",
+      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "published": "",
+      "title_zh": "我们从黄仁勋紧张的参议院听证会上学到了什么",
+      "summary_zh": "在听证会上，参议员们就有关芯片走私到中国、婚外情以及他在公司复职的报道向英伟达老板施压。"
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "link": "",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "published": "",
+      "title_zh": "香港影响者蔡碧儿的前夫和姻亲被判残忍谋杀罪名成立",
+      "summary_zh": "由于崔氏的声望及其死亡的暴力性质，该案在香港引起了震动。"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "link": "",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "published": "",
+      "title_zh": "人工智能加密担忧导致比特币跌至两年低点",
+      "summary_zh": "全球一些最大的科技公司已敦促组织更新其加密系统。"
+    },
+    {
+      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+      "link": "",
+      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+      "published": "",
+      "title_zh": "塔利班并没有禁止使用女性名字——但这很复杂",
+      "summary_zh": "最近，有关北方省份医院禁止显示女性姓名的消息在网上疯传。"
+    },
+    {
+      "title": "The survivor who still can't go home 100 days after Nepal flood",
+      "link": "",
+      "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
+      "published": "",
+      "title_zh": "尼泊尔洪水100天仍无法回家的幸存者",
+      "summary_zh": "八月洪水席卷尼泊尔西藏边境时，拉克西米·潘迪和她的家人被拍到挤在阳台上。"
+    },
+    {
+      "title": "How El Niño is impacting global weather",
+      "link": "",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "published": "",
+      "title_zh": "厄尔尼诺现象如何影响全球天气",
+      "summary_zh": "根据联合国天气和气候机构的说法，这种气候现象将带来更多的洪水和极端高温。"
+    },
+    {
+      "title": "Weekly quiz: Who gave Trump a rug with his face woven into it?",
+      "link": "",
+      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "published": "",
+      "title_zh": "每周测验：谁给了特朗普一张织有他脸的地毯？",
+      "summary_zh": "过去7天里，你对世界上发生的事情有多少关注？"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "published": "",
+      "title_zh": "黄仁勋在华盛顿一周最大的爆料",
+      "summary_zh": "英伟达老板在公开和非公开听证会上接受了立法者长达数小时的质询。"
+    },
+    {
+      "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+      "link": "",
+      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+      "published": "",
+      "title_zh": "您首选的解酒食物可能会让您感觉更糟 - 尝试这些替代品",
+      "summary_zh": "酒精宿醉研究小组成员安德鲁·斯科利 (Andrew Scholey) 博士就宿醉后第二天早上应该吃什么给出了建议"
+    },
+    {
+      "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
+      "link": "",
+      "summary": "Euros Lyn directed Neflix's Pride and Prejudice series, which stars Jack Lowden and Emma Corrin.",
+      "published": "",
+      "title_zh": "《傲慢与偏见》导演表示新剧是“巨大的责任”",
+      "summary_zh": "尤洛斯·林恩 (Euros Lyn) 执导了 Neflix 的《傲慢与偏见》系列，由杰克·劳登 (Jack Lowden) 和艾玛·科林 (Emma Corrin) 主演。"
+    },
+    {
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "link": "",
+      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "published": "",
+      "title_zh": "报告显示非洲年轻人越来越热衷于在中国学习和工作",
+      "summary_zh": "经济和教育机会仍然是一些非洲国家移民的主要驱动力。"
+    },
+    {
+      "title": "What is the threat to online security and how worried should we be?",
+      "link": "",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "published": "",
+      "title_zh": "网络安全面临哪些威胁？我们应该有多担心？",
+      "summary_zh": "美国政府警告企业应升级网络安全，以应对技术进步。"
+    },
+    {
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "link": "",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "published": "",
+      "title_zh": "法院裁定澳大利亚杂货巨头Woolworths以虚假折扣误导顾客",
+      "summary_zh": "澳大利亚超市双头垄断因涉嫌哄抬价格和反竞争行为而受到越来越严格的审查。"
+    },
+    {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "published": "",
+      "title_zh": "随着主要项目法案的推进，卡尼放弃了 2030 年气候目标",
+      "summary_zh": "卡尼表示，之前的气候目标无法应对加拿大当前面临的挑战，而加速重大项目审批的 C-39 法案则通过了下议院的一项关键投票。"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "link": "",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "published": "",
+      "title_zh": "银行业巨头称亿万富翁数量创历史新高",
+      "summary_zh": "根据瑞士银行瑞银 (UBS) 的数据，目前全球亿万富翁的财富总和接近 20 万亿美元。"
+    },
+    {
+      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+      "link": "",
+      "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
+      "published": "",
+      "title_zh": "前美国宇航局承包商偷走月球车车轮并在 Facebook 上出售",
+      "summary_zh": "一名美国宇航局前承包商可能因试图以 2000 美元的价格在网上出售车轮而面临 10 年监禁。"
+    },
+    {
+      "title": "Abu Dhabi Grand Prix: First practice for final race of 2026",
+      "link": "",
+      "summary": "Follow live text updates and listen to BBC Radio 5 Sports Extra commentary of first practice for the Abu Dhabi Grand Prix.",
+      "published": "",
+      "title_zh": "阿布扎比大奖赛：2026 年决赛的第一次练习",
+      "summary_zh": "关注实时文本更新并收听 BBC 广播电台 5 体育附加节目对阿布扎比大奖赛首次练习赛的评论。"
+    },
+    {
+      "title": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+      "link": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
       "summary": "",
       "published": "",
-      "title_zh": "“你认为埃尔维斯还活着吗？”共和党参议员与黄发生激烈争吵"
+      "title_zh": "参议院与 Nvidia 首席执行官黄仁勋 (Jensen Huang) 激烈听证会的 6 个要点"
     },
     {
-      "title": "Huang addresses his calls with Trump before returning to Nvidia",
-      "link": "https://www.nbcnews.com/video/warner-questions-jensen-huang-about-his-calls-with-trump-while-not-nvidia-s-ceo-274585157532",
+      "title": "Huang’s testimony leaves more questions than answers",
+      "link": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
       "summary": "",
       "published": "",
-      "title_zh": "黄仁勋在返回英伟达之前与特朗普通了电话"
+      "title_zh": "黄的证词留下的问题多于答案"
     },
     {
-      "title": "‘Our national security was jeopardized’: Tim Scott opens Huang hearing",
-      "link": "https://www.nbcnews.com/video/sen-scott-delivers-opening-statement-at-hearing-with-jensen-huang-274578501759",
+      "title": "Hearing gives some potential 2028 contenders a brief national spotlight",
+      "link": "https://www.nbcnews.com/politics/2028-election/jensen-huang-hearing-gives-potential-2028-contenders-brief-national-sp-rcna612003",
       "summary": "",
       "published": "",
-      "title_zh": "“我们的国家安全受到了威胁”：蒂姆·斯科特在黄听证会上开幕"
+      "title_zh": "听证会让一些潜在的 2028 年竞争者短暂受到全国关注"
     },
     {
-      "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
-      "link": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "title": "GOP Sen. Thom Tillis calls for subpoena of Howard Lutnick to guarantee his testimony",
+      "link": "https://www.nbcnews.com/now/video/sen-tillis-calls-for-subpoena-of-commerce-secretary-lutnick-274582085850",
       "summary": "",
       "published": "",
-      "title_zh": "“不要忽视这一点”：科技巨头紧急呼吁升级人工智能威胁的安全性"
+      "title_zh": "共和党参议员汤姆·蒂利斯呼吁传唤霍华德·卢特尼克以保证他的证词"
     },
     {
-      "title": "Shopping mall and opera house hit as Russia unleashes daytime attacks on Kyiv",
-      "link": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572",
+      "title": "Incident at Russia’s main nuclear research center kills 5",
+      "link": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
       "summary": "",
       "published": "",
-      "title_zh": "俄罗斯白天袭击基辅，购物中心和歌剧院遭到袭击"
+      "title_zh": "俄罗斯主要核研究中心发生事故，造成 5 人死亡"
     },
     {
-      "title": "Inside Poland’s push to bolster NATO’s eastern flank against Russia",
-      "link": "https://www.nbcnews.com/world/europe/poland-beefs-military-defenses-russian-threat-looms-rcna612325",
+      "title": "A solid jobs report could clinch a Fed interest rate hike",
+      "link": "https://www.nbcnews.com/business/economy/november-jobs-report-preview-rcna612640",
       "summary": "",
       "published": "",
-      "title_zh": "波兰努力加强北约东翼对抗俄罗斯"
+      "title_zh": "稳健的就业报告可能会推动美联储加息"
     },
     {
-      "title": "Fort Hood gunman appeals to Supreme Court after Army delays execution to Saturday",
-      "link": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
+      "title": "Raskin warns Trump’s order to federal contractors is ‘criminal witness intimidation’",
+      "link": "https://www.nbcnews.com/politics/congress/jamie-raskin-warns-trump-order-government-contractor-whistleblowers-rcna612651",
       "summary": "",
       "published": "",
-      "title_zh": "胡德堡枪手在陆军将处决推迟到周六后向最高法院上诉"
+      "title_zh": "拉斯金警告特朗普对联邦承包商的命令是“刑事证人恐吓”"
     },
     {
-      "title": "Last-minute turmoil threatens Israeli bid to oust Netanyahu",
-      "link": "https://www.nbcnews.com/world/israel/last-minute-turmoil-threatens-israeli-bid-oust-netanyahu-rcna612561",
+      "title": "Troy Aikman won’t return to ESPN after this NFL season, his agent says",
+      "link": "https://www.nbcnews.com/sports/nfl/troy-aikman-wont-return-espn-nfl-season-agent-says-joe-buck-rcna612709",
       "summary": "",
       "published": "",
-      "title_zh": "最后一刻的骚乱威胁以色列推翻内塔尼亚胡的努力"
+      "title_zh": "特洛伊·艾克曼的经纪人表示，本赛季 NFL 赛季结束后，特洛伊·艾克曼将不会重返 ESPN"
     },
     {
-      "title": "El Niño winter is coming. Here’s what to expect.",
-      "link": "https://www.nbcnews.com/weather/storms/california-storms-el-nino-winter-weather-forecast-rcna612402",
+      "title": "The Onion takes over sponsorship of college football’s Holiday Bowl",
+      "link": "https://www.nbcnews.com/news/us-news/onion-takes-sponsorship-college-footballs-holiday-bowl-rcna612688",
       "summary": "",
       "published": "",
-      "title_zh": "厄尔尼诺现象的冬天即将来临。这是值得期待的。"
+      "title_zh": "洋葱新闻接管大学橄榄球假日碗的赞助"
     },
     {
-      "title": "Americans’ confidence in the military drops amid Iran war, survey finds",
-      "link": "https://www.nbcnews.com/politics/national-security/americans-confidence-military-drops-survey-finds-rcna612542",
+      "title": "Second federal judge blocks Trump’s arch, adding another barrier to the contentious project",
+      "link": "https://www.nbcnews.com/politics/politics-news/second-federal-judge-blocks-trumps-proposed-arch-rcna612764",
       "summary": "",
       "published": "",
-      "title_zh": "调查发现美国人对伊朗战争的军队信心下降"
+      "title_zh": "第二位联邦法官挡住了特朗普的拱门，为这个有争议的项目增添了另一个障碍"
     },
     {
-      "title": "Nearly half of Americans are cutting back on food and other necessities to pay for healthcare",
-      "link": "https://www.nbcnews.com/health/health-news/healthcare-medicine-costs-us-food-gas-gallup-poll-rcna612455",
+      "title": "Washington judge pauses state ban on transgender athletes in girls’ sports at last minute",
+      "link": "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
       "summary": "",
       "published": "",
-      "title_zh": "近一半的美国人正在减少食品和其他必需品的支出以支付医疗费用"
+      "title_zh": "华盛顿法官在最后一刻暂停州对变性运动员参加女子运动的禁令"
     },
     {
-      "title": "Harry and Meghan are denied special police protection",
-      "link": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
+      "title": "Judge orders ICE to release Princeton Ph.D. student with pending asylum claim",
+      "link": "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
       "summary": "",
       "published": "",
-      "title_zh": "哈里和梅根得不到警方的特殊保护"
+      "title_zh": "法官命令 ICE 释放普林斯顿大学博士庇护申请待决的学生"
     },
     {
-      "title": "Divide on the inside",
-      "link": "https://www.nbcnews.com/news/us-news/google-employees-protest-pushing-ai-classrooms-rcna612163",
+      "title": "Taylor Swift seems to address why she hasn’t shared wedding dress photos",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/taylor-swift-seems-address-hasnt-shared-wedding-dress-photos-rcna612772",
       "summary": "",
       "published": "",
-      "title_zh": "从里面划分"
+      "title_zh": "泰勒·斯威夫特似乎解释了为什么她没有分享婚纱照片"
     },
     {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "link": "",
-      "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
-      "published": "",
-      "title_zh": "观看：黄仁勋首次美国参议院公开听证会的关键时刻",
-      "summary_zh": "美国参议员伊丽莎白·沃伦就芯片被转移到中国的报道向英伟达首席执行官黄仁勋施压，指责他误导公众。黄说他如实回答。"
-    },
-    {
-      "title": "Fort Hood attacker set for execution on Saturday as Supreme Court asked to intervene",
-      "link": "",
-      "summary": "It is unclear whether the Supreme Court will opt to weigh in on the execution.",
-      "published": "",
-      "title_zh": "最高法院要求干预，胡德堡袭击者将于周六被处决",
-      "summary_zh": "目前尚不清楚最高法院是否会选择对执行进行权衡。"
-    },
-    {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "published": "",
-      "title_zh": "俄罗斯袭击购物中心，致命袭击浪潮在基辅造成混乱",
-      "summary_zh": "大量的无人机和导弹已经压垮了防空系统，并在基辅造成了流血事件。"
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "published": "",
-      "title_zh": "科技公司紧急呼吁针对人工智能威胁采取先进的安全措施",
-      "summary_zh": "在美国安全机构国家安全局发出警告后，主要科技公司呼吁进行加密升级。"
-    },
-    {
-      "title": "Why are tech firms worried about our online security?",
-      "link": "",
-      "summary": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
-      "published": "",
-      "title_zh": "为什么科技公司担心我们的网络安全？",
-      "summary_zh": "OpenAI、Anthropic、微软和谷歌等八家主要科技公司呼吁制定更严格的加密标准。"
-    },
-    {
-      "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
-      "link": "",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "published": "",
-      "title_zh": "“这完全超出了记录”：联合国宣布，厄尔尼诺现象是有记录以来最严重的",
-      "summary_zh": "联合国天气和气候机构表示，今年的厄尔尼诺现象是自 1950 年有记录以来最强烈的一次。"
-    },
-    {
-      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-      "link": "",
-      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-      "published": "",
-      "title_zh": "“专横的首席执行官”和时间旅行：随着行业的繁荣，中国严厉打击微型戏剧的比喻",
-      "summary_zh": "当局表示，他们已经删除了 50 万部被认为粗俗或公式化的微剧。"
-    },
-    {
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "link": "",
-      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-      "published": "",
-      "title_zh": "尽管担心安全，阿富汗人仍面临被美国驱逐出境",
-      "summary_zh": "一些阿富汗国民，包括那些在美国支持的政府下服役的人，面临被驱逐出境，并担心回国后会遭到报复。"
-    },
-    {
-      "title": "Got the winter itch? Here's why - and how to treat it",
-      "link": "",
-      "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
-      "published": "",
-      "title_zh": "冬天痒了吗？这就是原因 - 以及如何治疗",
-      "summary_zh": "专家解释了为什么皮肤在冬天经常感到发痒和干燥，以及如何缓解症状。"
-    },
-    {
-      "title": "I thought I was going mad after cancer drugs triggered severe menopausal symptoms",
-      "link": "",
-      "summary": "Katie Lighten spent months trying to work out what was causing her symptoms.",
-      "published": "",
-      "title_zh": "癌症药物引发严重的更年期症状后，我以为我要疯了",
-      "summary_zh": "凯蒂·莱特恩花了几个月的时间试图找出导致她症状的原因。"
-    },
-    {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "published": "",
-      "title_zh": "“我的七个亲戚秘密乘船从塞内加尔前往欧洲，他们都死了”",
-      "summary_zh": "据西班牙内政部称，11月份有创纪录的15,754名移民从西非乘船抵达西班牙加那利群岛。"
-    },
-    {
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "link": "",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "published": "",
-      "title_zh": "“这曾经违背我的道德”：年轻的国防企业家",
-      "summary_zh": "乌克兰战争引发了全球年轻人创办国防部门初创企业的增长。"
-    },
-    {
-      "title": "What video is real and what's fake from California storm?",
-      "link": "",
-      "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
-      "published": "",
-      "title_zh": "加州风暴的视频哪些是真实的，哪些是假的？",
-      "summary_zh": "随着南加州洪水的镜头在网上传播，误导性视频也被分享。"
-    },
-    {
-      "title": "Sam Fender and Olivia Dean's Rein Me In named Radio 1's Biggest Song of 2026",
-      "link": "",
-      "summary": "The station's DJs and presenters have been choosing the songs that got them moving this year.",
-      "published": "",
-      "title_zh": "Sam Fender 和 Olivia Dean 的《Rein Me In》被评为 Radio 1 2026 年最热门歌曲",
-      "summary_zh": "该电台的 DJ 和主持人一直在挑选今年让他们感动的歌曲。"
-    },
-    {
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "link": "",
-      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "published": "",
-      "title_zh": "特朗普谴责从加州机场删除约翰·韦恩名字的决定",
-      "summary_zh": "总统批评奥兰治县官员“不公平”地投票重命名约翰·韦恩机场。"
-    },
-    {
-      "title": "Lamine Yamal out for a month with hamstring injury",
-      "link": "",
-      "summary": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury.",
-      "published": "",
-      "title_zh": "拉明·亚马尔因腿筋受伤缺席一个月",
-      "summary_zh": "巴塞罗那前锋拉明·亚马尔因腿筋受伤至少要缺席新年。"
-    },
-    {
-      "title": "Women's World Cup praised for not pricing out fans",
-      "link": "",
-      "summary": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits.",
-      "published": "",
-      "title_zh": "女足世界杯因不让球迷定价而受到赞扬",
-      "summary_zh": "由于每场比赛的门票价格低于 10 英镑，国际足联明年巴西女足世界杯的门票定价受到了好评。"
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "link": "",
-      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "published": "",
-      "title_zh": "立法者称，涉嫌中国间谍的爱丽丝黄向黄仁勋寻求英伟达的工作",
-      "summary_zh": "周四，黄仁勋发表更多证词之前，民主党众议员格雷戈里·米克斯透露了这一消息。"
-    },
-    {
-      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "link": "",
-      "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-      "published": "",
-      "title_zh": "玻利维亚前陆军参谋长因2024年武装起义被判有罪",
-      "summary_zh": "胡安·何塞·祖尼加将军因法庭称 2024 年 6 月的起义而被判处 15 年监禁。"
-    },
-    {
-      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-      "link": "",
-      "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
-      "published": "",
-      "title_zh": "波切蒂诺创造了曼联105年来最差的开局 - 接下来，一场“必须赢”的比赛",
-      "summary_zh": "毛里西奥·波切蒂诺的开局是 105 年来曼联新任主帅中最糟糕的，接下来他们将迎来一场“大规模”比赛。"
-    },
-    {
-      "title": "HAPPENING NOW: Senators question Nvidia’s Jensen Huang amid AI security concerns",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "正在发生的事情：参议员因人工智能安全担忧而质疑 Nvidia 的黄仁勋"
-    },
-    {
-      "title": "Veteran TV actor from 'Cheers' and 'General Hospital' dies at age 80",
+      "title": "Newsom stirs outrage with firing squad post as Fort Hood gunman makes last-minute plea",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《干杯》和《综合医院》的资深电视演员去世，享年 80 岁"
+      "title_zh": "胡德堡枪手最后一刻请求纽森行刑队的帖子激起愤怒"
     },
     {
-      "title": "State drops charges against accused Penn State fraternity drug ring organizer",
+      "title": "Every top US general signs historic letter backing Trump's $1.5T budget push",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "宾夕法尼亚州立大学撤销对被指控的宾夕法尼亚州立大学兄弟会贩毒团伙组织者的指控"
+      "title_zh": "每位美国高级将领都签署了历史性信件，支持特朗普 1.5 吨的预算推动"
     },
     {
-      "title": "US maintains highest travel alert for Caribbean nation as cruise ships steer clear",
+      "title": "New DOJ filing accuses Obama-appointed judge of double standard in Omar probe",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国对加勒比国家保持最高旅行警报，游轮避开"
+      "title_zh": "美国司法部新提交的文件指责奥巴马任命的法官在奥马尔调查中实行双重标准"
     },
     {
-      "title": "Activist walks away after ‘Death to America’ graffiti and $700K break-in shake her conscience",
+      "title": "FORBES, SCHOEN:Christmas is coming. Don’t make air travel a pawn in another partisan shutdown",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "“美国之死”涂鸦和 70 万美元入室盗窃震撼了她的良心后，活动家离开了"
+      "title_zh": "福布斯，舍恩：圣诞节即将到来。不要让航空旅行成为另一场党派停摆的棋子"
     },
     {
-      "title": "Prominent researcher brushes off suburban murders allegedly involving illegal immigrants",
+      "title": "Huang says ‘I don’t remember’ as senators question him on alleged Chinese spy ties",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "著名研究人员对涉嫌涉及非法移民的郊区谋杀案不予理睬"
+      "title_zh": "当参议员就所谓的中国间谍关系向黄提出质询时，黄说“我不记得了”"
     },
     {
-      "title": "Tearful 911 callers described hundreds of teens overtaking quiet neighborhood: report",
+      "title": "Trump opens door to arming Syria as expert warns of repeating Taliban ‘mistakes’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "泪流满面的 911 呼叫者描述了数百名青少年超越安静的社区：报告"
+      "title_zh": "专家警告塔利班重蹈“错误”，特朗普打开了武装叙利亚的大门"
     },
     {
-      "title": "Radio host considering medically-assisted death after devastating diagnosis",
+      "title": "Avocados send thousands of home cooks to the ER and can even land you in surgery",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "广播主持人在遭受毁灭性诊断后考虑医疗协助死亡"
+      "title_zh": "牛油果会让成千上万的家庭厨师被送往急诊室，甚至可能让你接受手术"
     },
     {
-      "title": "MICHAEL RUIZ:Sender of new Guthrie note claims to have ‘significant information’",
+      "title": "69 Americans among nearly 5,000 declared dead in Nepal's worst disaster in decades",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "迈克尔·鲁伊斯：​​新格思里便条的发件人声称拥有“重要信息”"
+      "title_zh": "尼泊尔数十年来最严重的灾难导致近 5,000 人死亡，其中 69 名美国人"
     },
     {
-      "title": "Historic town draws fire over 'snitch line' plan that lets neighbors report each other",
+      "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "历史小镇因让邻居互相举报的“告密线”计划而引起争议"
+      "title_zh": "亚马逊警告曼达尼的送货推动可能导致就业和企业流失"
     },
     {
-      "title": "Fort Hood survivor, victim's daughter react to execution moving forward: 'Prayers work'",
+      "title": "‘JAG’ actor died from silent killer days after Los Angeles pedestrian accident",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "胡德堡幸存者、受害者的女儿对继续执行死刑的反应：“祈祷有效”"
+      "title_zh": "《JAG》演员在洛杉矶行人事故几天后死于无声杀手"
     },
     {
-      "title": "Laws at stake in over a dozen states as Supreme Court weighs landmark gun case",
+      "title": "State passes bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "最高法院审议具有里程碑意义的枪支案件，十多个州的法律受到威胁"
+      "title_zh": "州通过法案允许在学校实行十诫“查理·柯克日”"
     },
     {
-      "title": "Parents say Montana State student faces 'uphill battle' after bear mauling",
+      "title": "Seattle judge blocks voter-approved law keeping boys out of Washington girls' sports",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "家长称蒙大拿州立大学学生在熊袭击后面临“艰苦的战斗”"
+      "title_zh": "西雅图法官阻止选民批准的禁止男孩参与华盛顿女孩体育运动的法律"
     },
     {
-      "title": "Tennis star asked if rival is a man during interview, brings up genetic tests",
+      "title": "'Ruthless' takes on a Supreme Court debate over Second Amendment rights",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "网球明星接受采访时问对手是否男性，提出基因测试"
+      "title_zh": "《无情》与最高法院有关第二修正案权利的辩论"
     },
     {
-      "title": "WHAT DO YOU THINK?Watch the Jensen Huang hearing live and give us your comments",
+      "title": "WHAT DO YOU THINK?Give us your comments on the impact of Jensen Huang’s Senate hearing",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "您怎么看？观看黄仁勋听证会现场直播并给我们您的评论"
+      "title_zh": "您怎么看？请给我们您对黄仁勋参议院听证会影响的评论"
     },
     {
-      "title": "American brothers buy bankrupt $1B Obama-era solar plant — and share their plans for it",
+      "title": "Brothers buy bankrupt $1B Obama-era solar plant — and share their plans for it",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国兄弟购买了破产的 10 亿美元奥巴马时代太阳能发电厂 - 并分享了他们的计划"
+      "title_zh": "兄弟收购了奥巴马时代破产的 10 亿美元太阳能发电厂——并分享了他们的计划"
     },
     {
-      "title": "Armed homeowner turns tables on three house intruders as second teen arrested",
+      "title": "SEE IT:Town erupts as board guts police force, leaving residents without 24/7 cops",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "武装房主反击三名闯入者，第二名青少年被捕"
+      "title_zh": "看一下：董事会削弱了警察队伍，导致居民失去了 24/7 警察，小镇爆发了"
     },
     {
-      "title": "Firefighters want streamer to pay up after ‘bold’ stunt prompts massive search",
+      "title": "Justin Tucker hits three field goals in Chiefs debut as Kansas City snaps Rams' streak",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "在“大胆”的特技引发大规模搜索后，消防队员希望流媒体付费"
+      "title_zh": "贾斯汀·塔克在酋长队首秀中命中三球，堪萨斯城终结了公羊队的连胜纪录"
     },
     {
-      "title": "Nick Reiner’s lawyer says evidence will lead world to understand ‘tragedy very differently’",
+      "title": "Southern California rattled by 30 earthquakes in three days",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "尼克·雷纳的律师表示，证据将引导世界以截然不同的方式理解“悲剧”"
+      "title_zh": "南加州三天内发生 30 次地震"
     },
     {
-      "title": "Man charged with dragging ex-girlfriend to death, lawyer claims he will be 'exonerated'",
+      "title": "Cut loose by the Cowboys, Von Miller landed somewhere that actually wants him",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "男子被控拖死前女友，律师称他将“无罪”"
+      "title_zh": "被牛仔队裁掉后，冯·米勒来到了真正需要他的地方"
     }
   ]
 }
