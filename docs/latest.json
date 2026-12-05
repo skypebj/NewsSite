@@ -1,28 +1,8 @@
 {
   "date": "20261205",
-  "total": 38,
+  "total": 41,
   "sources": {
-    "fox": {
-      "status": "ok",
-      "entries": 0
-    },
-    "cnn": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
     "theguardian": {
-      "status": "ok",
-      "entries": 0
-    },
-    "reuters": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -30,292 +10,331 @@
       "status": "ok",
       "entries": 0
     },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
     "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
       "status": "ok",
       "entries": 0
     }
   },
   "entries": [
     {
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
       "link": "",
-      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
       "published": "",
-      "title_zh": "我们城市的空气现在有毒，我们限制三岁孩子的外出时间",
-      "summary_zh": "即使对于那些有钱买得起保护自己的人来说，德里的空气也改写了日常生活的方式。"
+      "title_zh": "武装分子袭击巴基斯坦矿井，造成五人死亡，外国人质被扣押",
+      "summary_zh": "据报道，俾路支省雷科迪克采矿项目的人质中有澳大利亚人和南非人。"
     },
     {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
       "link": "",
-      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
       "published": "",
-      "title_zh": "美国驻联合国大使迈克·沃尔兹被任命为新任白宫新闻秘书",
-      "summary_zh": "沃尔兹此前曾担任国家安全顾问，但在他错误地将一名记者添加到敏感的 Signal 聊天中后离开了这一职位。"
+      "title_zh": "最高法院拒绝推迟执行胡德堡袭击者的死刑",
+      "summary_zh": "尼达尔·哈桑 (Nidal Hasan) 于 2009 年在得克萨斯州的一个基地杀害了 13 名手无寸铁的士兵，他计划于周六接受行刑。"
     },
     {
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "link": "",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "published": "",
-      "title_zh": "她在前夫和他的家人身上花费了数百万美元 - 然后他们残忍地杀害了她",
-      "summary_zh": "蔡艾比谋杀案是震惊香港的最臭名昭著的谋杀案之一。"
+      "title_zh": "人类投资者警告说，让人工智能处于人类控制之下，否则就有灭绝的风险",
+      "summary_zh": "亿万富翁贾恩·塔林 (Jaan Tallinn) 告诉 BBC，如果政府不对人工智能采取行动，他预计“人类将在未来几年内灭绝”。"
     },
     {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "link": "",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
       "published": "",
-      "title_zh": "官方媒体报道，中国公路隧道火灾已造成 26 人死亡",
-      "summary_zh": "据官方媒体报道，一辆卡车在中国南部省份的高速公路隧道内起火。"
+      "title_zh": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？",
+      "summary_zh": "沃尔兹将于 1 月份接任，此前凯蒂·扎卡里亚 (Katie Zacharia) 十月份上任五天后，该职位一直空缺。"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "link": "",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
       "published": "",
-      "title_zh": "美军战斗机在霍尔木兹海峡被击落 飞行员获救",
-      "summary_zh": "唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。"
+      "title_zh": "“没有办法做好准备”：目睹行刑队处决的美国人",
+      "summary_zh": "胡德堡袭击者定于周六被行刑队处决，这将是自 1945 年以来首次军事行刑队处决。"
     },
     {
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "title": "Premier League: Cunha puts Man Utd 2-0 up against Coventry, Villa snatch draw with Palace",
       "link": "",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "summary": "Watch Final Score and follow live text coverage as Manchester United finally get under way against Coventry after fan protests.",
       "published": "",
-      "title_zh": "沃伦·巴菲特赚了数十亿美元——以下是你可以从他的理财方式中学到的东西",
-      "summary_zh": "专家表示，即使你不是专业投资者，普通人也可以从巴菲特的理财方式中学到一些东西。"
+      "title_zh": "英超：库尼亚帮助曼联2-0考文垂，维拉逼平水晶宫",
+      "summary_zh": "观看最终比分并关注现场文字报道，曼联在球迷抗议后终于开始对阵考文垂。"
     },
     {
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "title": "Meet the face behind a viral AI chatbot",
       "link": "",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
       "published": "",
-      "title_zh": "BBC 对夫妇柠檬酒中毒死亡事件的调查提出了新问题",
-      "summary_zh": "两年前，格蕾塔·奥特森（Greta Otteson）的女儿和她的未婚夫因含有甲醇的饮料中毒，他的父亲仍在寻找答案。"
+      "title_zh": "认识病毒式人工智能聊天机器人背后的面孔",
+      "summary_zh": "一款以真实女性为模型的人工智能聊天机器人迅速走红，一些视频的浏览量超过 7000 万次。"
     },
     {
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "title": "Polish bare-knuckle boxer dies after collapsing during fight",
       "link": "",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "summary": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
       "published": "",
-      "title_zh": "“这是不公平的”：南非人投票支持变革，一些人对非洲人国民大会的回归并不满意",
-      "summary_zh": "尽管DA在经济中心豪登省获得了最多选票，但仍被非洲人国民大会剥夺了权力。"
+      "title_zh": "波兰裸指拳击手在比赛中倒地身亡",
+      "summary_zh": "波兰裸拳拳击手贾努斯·马格登在与乔迪·法布姆的比赛中倒地后死亡。"
     },
     {
-      "title": "Man, 28, denies killing former British MP Ann Widdecombe",
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
       "link": "",
-      "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
+      "summary": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
       "published": "",
-      "title_zh": "28 岁男子否认杀害前英国议员 Ann Widdecombe",
-      "summary_zh": "约书亚·克里否认杀害前保守党部长并准备针对政客采取恐怖行动。"
+      "title_zh": "哈贾尔 (Hadjar) 在阿布扎比首次夺得 F1 杆位",
+      "summary_zh": "红牛车队的伊萨克·哈贾尔 (Isack Hadjar) 在赛季末的阿布扎比​​大奖赛中首次获得一级方程式杆位。"
     },
     {
-      "title": "Why is the US concerned about the UK's TV licence fee?",
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
       "link": "",
-      "summary": "The UK government is weighing how to overhaul the fee as a debate rages about the BBC's future funding.",
+      "summary": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
       "published": "",
-      "title_zh": "美国为何关注英国电视牌照费？",
-      "summary_zh": "随着有关 BBC 未来资金的争论愈演愈烈，英国政府正在考虑如何彻底改革该费用。"
+      "title_zh": "昏昏欲睡的利物浦很难维持伊劳拉的强度",
+      "summary_zh": "利物浦0-3输给切尔西，打出了本赛季最糟糕的半个赛季，本周对安多尼·伊劳拉的“长腿”球队来说是一次现实检验。"
     },
     {
-      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "title": "Championship: Wolves hit four past Southampton to go top; Stoke and West Brom also win - reaction",
       "link": "",
-      "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+      "summary": "Follow live text commentary, score updates, build-up, team news and match stats from from across the Championship.",
       "published": "",
-      "title_zh": "男子因抄袭《德克斯特》电视节目而谋杀 24 岁女子，被判入狱",
-      "summary_zh": "本杰明·戴因“可怕的、有预谋的”谋杀玛丽亚·萨塞努而被判处无期徒刑。"
+      "title_zh": "冠军：狼队四连胜南安普顿登顶；斯托克城和西布朗队也获胜 - 反应",
+      "summary_zh": "关注来自整个锦标赛的实时文本评论、比分更新、比赛进展、球队新闻和比赛统计数据。"
     },
     {
-      "title": "Why are Cubans scavenging for goods on a beach?",
+      "title": "Scottish Premiership: Celtic return to top as Dundee, United & Killie also win",
       "link": "",
-      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "summary": "Listen to Sportsound and follow live text coverage of Saturday's Scottish Premiership and Championship matches.",
       "published": "",
-      "title_zh": "为什么古巴人在海滩上搜寻商品？",
-      "summary_zh": "BBC 的威尔·格兰特 (Will Grant) 解释了被冲上岸的物体和原因，以及该国西北海岸当地人的反应。"
+      "title_zh": "苏格兰超级联赛：凯尔特人重返榜首，邓迪、曼联和基利也获胜",
+      "summary_zh": "收听 Sportsound 并关注周六苏格兰超级联赛和锦标赛的现场文字报道。"
     },
     {
-      "title": "Two dodgy goals and a red card as West Ham draw at Sheff Utd",
+      "title": "Watch: Dominant Norway lead Wales by six goals in World Cup play-off tie",
       "link": "",
-      "summary": "Ten-man Sheffield United hold out for a draw against West Ham in a dramatic Championship encounter packed with controversy.",
+      "summary": "Follow live text commentary, score updates and match stats from Norway vs Wales in the Women's WC Qualification Europe",
       "published": "",
-      "title_zh": "西汉姆联战平谢菲联队，两粒进球和一张红牌",
-      "summary_zh": "十人谢菲尔德联队在这场充满争议的戏剧性冠军赛中坚持与西汉姆联队战平。"
+      "title_zh": "观看：主宰挪威队在世界杯附加赛中领先威尔士六球",
+      "summary_zh": "关注欧洲女子世界杯预选赛挪威 vs 威尔士的实时文字评论、比分更新和比赛统计数据"
     },
     {
-      "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-      "link": "",
-      "summary": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
-      "published": "",
-      "title_zh": "特鲁姆普战胜奥沙利文晋级英国半决赛",
-      "summary_zh": "贾德·特鲁姆普 (Judd Trump) 力压罗尼·奥沙利文 (Ronnie O'Sullivan)，以 6-4 获胜，进入约克巴比肯 (York Ba​​rbican) 举行的英国锦标赛半决赛。"
-    },
-    {
-      "title": "No Italian scorer in Serie A - a quirk or a warning?",
-      "link": "",
-      "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
-      "published": "",
-      "title_zh": "意甲联赛中没有意大利进球 - 是怪癖还是警告？",
-      "summary_zh": "上周末没有意大利人在意甲联赛中进球——但是蓝衣军团真的找到了他们的世界级前锋皮奥·埃斯波西托吗？"
-    },
-    {
-      "title": "Trump says U.N. ambassador Mike Waltz to be new White House press secretary",
-      "link": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+      "title": "Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting",
+      "link": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普称联合国大使迈克·沃尔兹将担任新任白宫新闻秘书"
+      "title_zh": "胡德堡枪手将在 2009 年大规模枪击现场被行刑队处决"
     },
     {
-      "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
-      "link": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+      "title": "Trump’s full-throated support for Jensen Huang wavers amid congressional scrutiny",
+      "link": "https://www.nbcnews.com/politics/donald-trump/trump-support-nvidia-jensen-huang-wavers-congressional-scrutiny-rcna612809",
       "summary": "",
       "published": "",
-      "title_zh": "F-16在霍尔木兹海峡坠毁，飞行员被美国无人机救起"
+      "title_zh": "特朗普对黄仁勋的全力支持在国会审查中动摇"
     },
     {
-      "title": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal",
-      "link": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "title": "Congress explores two paths to prevent a government shutdown as deadline nears",
+      "link": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985",
       "summary": "",
       "published": "",
-      "title_zh": "众议院公布黄仁勋关于英伟达丑闻的闭门证词记录"
+      "title_zh": "国会探索两种途径来防止政府在最后期限临近时关闭"
     },
     {
-      "title": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
-      "link": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+      "title": "Tech companies sound a late-night alarm, and an MLB lockout begins: The news quiz",
+      "link": "https://www.nbcnews.com/news/us-news/warren-buffett-news-quiz-rcna612628",
       "summary": "",
       "published": "",
-      "title_zh": "英伟达表示“高级管理层未能”报告关系，内部调查正在进行中"
+      "title_zh": "科技公司拉响深夜警报，美国职业棒球大联盟停摆开始：新闻测验"
     },
     {
-      "title": "Fort Hood shooter’s execution to be military’s first firing squad since 1945",
-      "link": "https://www.nbcnews.com/politics/national-security/fort-hood-shooter-scheduled-face-militarys-first-firing-squad-1945-rcna612662",
+      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+      "link": "https://www.nbcnews.com/world/russia/russias-blast-nuclear-site-raises-old-problem-trust-kremlin-rcna612946",
       "summary": "",
       "published": "",
-      "title_zh": "胡德堡枪手被处决，这是自 1945 年以来军队首次执行行刑"
+      "title_zh": "俄罗斯核设施爆炸引发了一个老问题：你什么时候可以相信克里姆林宫？"
     },
     {
-      "title": "The U.S. job market is terrible. But don’t panic — yet.",
-      "link": "https://www.nbcnews.com/business/economy/job-market-terrible-dont-panic-rcna612799",
+      "title": "Wealth, inequality and murder: How a socialite’s brutal killing gripped Hong Kong",
+      "link": "https://www.nbcnews.com/world/asia/wealth-inequality-murder-socialites-brutal-killing-gripped-hong-kong-rcna612773",
       "summary": "",
       "published": "",
-      "title_zh": "美国的就业市场很糟糕。但暂时不要惊慌。"
+      "title_zh": "财富、不平等和谋杀：社交名流的残酷杀戮如何影响香港"
     },
     {
-      "title": "CDC issues first measles health alert in more than a year",
-      "link": "https://www.nbcnews.com/health/health-news/measles-cdc-alert-pregnancy-deaths-cases-us-rcna612826",
+      "title": "Luigi Mangione’s lawyers suggest 25-year sentence for health insurance CEO killing",
+      "link": "https://www.nbcnews.com/news/us-news/luigi-mangiones-lawyers-suggest-25-year-sentence-health-insurance-ceo-rcna612948",
       "summary": "",
       "published": "",
-      "title_zh": "疾病预防控制中心发布一年多来首次麻疹健康警报"
+      "title_zh": "Luigi Mangione 的律师建议对杀害健康保险首席执行官的罪名判处 25 年徒刑"
     },
     {
-      "title": "Small plane drops leaflets over Havana calling for free elections and free speech",
-      "link": "https://www.nbcnews.com/world/latin-america/small-plane-drops-leaflets-havana-calling-free-elections-free-speech-rcna612838",
+      "title": "Elon Musk fires back after Lewis Hamilton’s ‘trillionaire’ jab",
+      "link": "https://www.nbcnews.com/news/us-news/elon-musk-slams-lewis-hamilton-rcna612959",
       "summary": "",
       "published": "",
-      "title_zh": "小型飞机在哈瓦那上空投放传单呼吁自由选举和言论自由"
+      "title_zh": "埃隆·马斯克在刘易斯·汉密尔顿的“亿万富翁”刺拳后回击"
     },
     {
-      "title": "Reacting to the right",
-      "link": "https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610",
+      "title": "She vanished without a trace. Two days later, her parents got a terrifying text.",
+      "link": "https://www.nbcnews.com/dateline/video/preview-open-desert-josh-mankiewicz-reports-on-the-britney-ujlaky-case-saturday-dateline-274527301696",
       "summary": "",
       "published": "",
-      "title_zh": "向右反应"
+      "title_zh": "她消失得无影无踪。两天后，她的父母收到了一条可怕的短信。"
     },
     {
-      "title": "Trump announces White House shake-up, names Mike Waltz as next press secretary",
+      "title": "American brothers buy bankrupt $1B Obama-era solar plant — share their plans for it",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普宣布白宫改组，任命迈克·沃尔兹为下一任新闻秘书"
+      "title_zh": "美国兄弟购买破产的 10 亿美元奥巴马时代太阳能发电厂——分享他们的计划"
     },
     {
-      "title": "Trump responds to California liberals who stripped John Wayne's name off local airport with sweeping new plan",
+      "title": "Fort Hood shooter makes last-ditch Supreme Court bid hours before scheduled execution",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普以全面的新计划回应加州自由派将约翰·韦恩的名字从当地机场上抹去"
+      "title_zh": "胡德堡枪手在预定执行死刑前几小时向最高法院提出最后的出价"
     },
     {
-      "title": "US conducts dramatic rescue to save downed F-16 pilot in the Strait of Hormuz",
+      "title": "Honeymooners stranded overseas for weeks after airline bars husband from flight home",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国在霍尔木兹海峡进行大规模营救，拯救被击落的F-16飞行员"
+      "title_zh": "航空公司禁止丈夫乘坐回国航班后，蜜月夫妇在海外滞留数周"
     },
     {
-      "title": "Ohio State turns down bowl game after beating Michigan as troubling new trend takes hold",
+      "title": "Border Patrol chief has four words for tribe that abruptly canceled border wall talks",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "俄亥俄州立大学在击败密歇根大学后拒绝了碗赛，因为令人不安的新趋势已经形成"
+      "title_zh": "边境巡逻队长对突然取消边境墙谈判的部落说了四个字"
     },
     {
-      "title": "Christian faces possible execution in country receiving $1.3B in US military aid",
+      "title": "Texas Tech blows Big 12 title shot and what Joey McGuire told Utah's coach made it worse",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "克里斯蒂安在接受美国军事援助 $1.3B 的国家可能面临处决"
+      "title_zh": "德克萨斯理工大学失去了 Big 12 冠军头衔，乔伊·麦奎尔告诉犹他州教练的话让情况变得更糟"
     },
     {
-      "title": "Country star Ella Langley chops off her long hair for bold shoulder-length cut",
+      "title": "Experts weigh in on what's to blame as retail giant slashes US jobs, hires overseas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "乡村明星埃拉·兰利剪掉了长发，剪成大胆的及肩发型"
+      "title_zh": "零售巨头削减美国就业岗位和海外员工，专家们探讨了责任所在"
     },
     {
-      "title": "Media turns on Ossoff after 'coward' maneuver rocks his 2028 White House buzz",
+      "title": "Mike Rowe reveals the one skilled trade he would learn at 18 years old",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "奥索夫“胆小鬼”举动引发媒体对他2028年入主白宫的议论"
+      "title_zh": "迈克·罗 (Mike Rowe) 透露了他将在 18 岁时学习的一门技艺"
     },
     {
-      "title": "MICHAEL RUIZ:Chef beaten by youths on subway dies, suspects to face upgraded charges",
+      "title": "Killer's alleged Black Friday meltdown at Victoria's Secret lands her back behind bars",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "迈克尔·鲁伊斯：​​厨师在地铁上被年轻人殴打身亡，嫌疑人将面临升级指控"
+      "title_zh": "杀手因所谓的“维多利亚的秘密”黑色星期五崩溃而再次入狱"
     },
     {
-      "title": "Chris Hemsworth shields female reporter as red carpet crasher rushes him at event",
+      "title": "Millions flock to popular vacation hotspot despite sky-high hotel rates",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "克里斯·海姆斯沃斯 (Chris Hemsworth) 在活动中被红地毯冲撞者冲撞时保护女记者"
+      "title_zh": "尽管酒店价格高昂，数百万人仍涌向热门度假胜地"
     },
     {
-      "title": "Alabama reportedly looking to skip top SEC bowl games in favor of the Gasparilla Bowl",
+      "title": "MICHAEL RUIZ:NYC lawmaker issues chilling warning after chef killed in subway attack",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "据报道，阿拉巴马州希望跳过顶级的 SEC 碗比赛，转而参加加斯帕里拉碗 (Gasparilla Bowl) 比赛"
+      "title_zh": "迈克尔·鲁伊斯：​​纽约市议员在厨师在地铁袭击中丧生后发出令人心寒的警告"
     },
     {
-      "title": "'GUTFELD!':Washington state has a new approach to democracy",
+      "title": "Kate Middleton beats Prince Harry and Meghan at their own Hollywood game, experts say",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "“GUTFELD！”：华盛顿州采取了新的民主方式"
+      "title_zh": "专家称，凯特·米德尔顿在哈里王子和梅根的好莱坞比赛中击败了他们"
     },
     {
-      "title": "Panels release Huang transcript after citing 138 'do not recall' lines",
+      "title": "Gold mine attack leaves 5 dead, 30 kidnapped as security forces rescue 950",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "专家组在引用了 138 行“不记得”的台词后公布了黄的笔录"
+      "title_zh": "金矿袭击造成 5 人死亡、30 人被绑架，安全部队营救 950 人"
     },
     {
-      "title": "TUNE IN:HHS Secretary Robert F Kennedy Jr joins ‘Saturday in America’ in exclusive interview",
+      "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "收看：美国卫生与公众服务部部长小罗伯特·F·肯尼迪接受《美国星期六》独家采访"
+      "title_zh": "沙特领导的联军在“恐怖行为”后对伊朗支持的胡塞武装发起“果断”反应"
     },
     {
-      "title": "BOBBY BURACK:Josh Hart apologizes to wife, all Black women for a joke about marrying Black women",
+      "title": "MATT CALKINS:Students erupt in unsettling chant after judge blocks girls' sports law",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "鲍比·伯拉克：乔什·哈特因与黑人女性结婚的笑话向妻子和所有黑人女性道歉"
+      "title_zh": "马特·卡尔金斯：法官阻止女子体育法后，学生们爆发出令人不安的口号"
+    },
+    {
+      "title": "Homeowners relying on housing wealth could be in for a painful surprise",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "依赖住房财富的房主可能会遭遇痛苦的意外"
+    },
+    {
+      "title": "Woman says eating raw roadkill transformed her health after chronic migraines",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "一位女士说，在慢性偏头痛后，吃生的路杀动物改变了她的健康"
+    },
+    {
+      "title": "Forget the usual Hollywood names—ring girl Sydney Thomas belongs in the next Bond film",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "忘掉常见的好莱坞名字吧——指环女郎西德尼·托马斯属于下一部邦德电影"
+    },
+    {
+      "title": "Trump names Mike Waltz next press secretary in major White House shakeup",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普任命迈克·沃尔兹为白宫重大改组的下一任新闻秘书"
+    },
+    {
+      "title": "UMass coach put on leave after explosive postgame rant rattles the administration",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "赛后爆炸性的咆哮让政府感到不安，麻省大学教练被休假"
     }
   ]
 }
