@@ -1,24 +1,8 @@
 {
-  "date": "20261205",
-  "total": 41,
+  "date": "20261206",
+  "total": 39,
   "sources": {
-    "theguardian": {
-      "status": "ok",
-      "entries": 0
-    },
-    "bbc": {
-      "status": "ok",
-      "entries": 0
-    },
     "fox": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -26,315 +10,323 @@
       "status": "ok",
       "entries": 0
     },
-    "apnews": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
       "status": "ok",
       "entries": 0
     },
     "reuters": {
       "status": "ok",
       "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
     }
   },
   "entries": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "published": "",
-      "title_zh": "武装分子袭击巴基斯坦矿井，造成五人死亡，外国人质被扣押",
-      "summary_zh": "据报道，俾路支省雷科迪克采矿项目的人质中有澳大利亚人和南非人。"
+      "title_zh": "武装分子袭击巴基斯坦矿井，八人中三人丧生",
+      "summary_zh": "在俾路支省雷科迪克采矿项目的袭击中，还有数十人被扣为人质。"
     },
     {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "title": "Trump renames California forest after film star John Wayne",
       "link": "",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
       "published": "",
-      "title_zh": "最高法院拒绝推迟执行胡德堡袭击者的死刑",
-      "summary_zh": "尼达尔·哈桑 (Nidal Hasan) 于 2009 年在得克萨斯州的一个基地杀害了 13 名手无寸铁的士兵，他计划于周六接受行刑。"
+      "title_zh": "特朗普以电影明星约翰·韦恩的名字重新命名加州森林",
+      "summary_zh": "特朗普对圣贝纳迪诺国家森林进行了重新命名，此前该演员的名字已从附近的机场被抹去。"
     },
     {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "link": "",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "published": "",
-      "title_zh": "人类投资者警告说，让人工智能处于人类控制之下，否则就有灭绝的风险",
-      "summary_zh": "亿万富翁贾恩·塔林 (Jaan Tallinn) 告诉 BBC，如果政府不对人工智能采取行动，他预计“人类将在未来几年内灭绝”。"
+      "title_zh": "Luigi Mangione的律师要求判处最高25年监禁",
+      "summary_zh": "28 岁的 Luigi Mangione 在 8 月对联邦指控的 2024 年联合医疗保健首席执行官布莱恩·汤普森 (Brian Thompson) 谋杀案认罪。"
     },
     {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "title": "Watch: What we know about attack on Pakistan mine",
       "link": "",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
       "published": "",
-      "title_zh": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？",
-      "summary_zh": "沃尔兹将于 1 月份接任，此前凯蒂·扎卡里亚 (Katie Zacharia) 十月份上任五天后，该职位一直空缺。"
+      "title_zh": "观看：我们对巴基斯坦矿井袭击事件了解多少",
+      "summary_zh": "当局称，巴基斯坦俾路支省一个采矿项目遭到武装分子袭击，造成三名外国人和五名巴基斯坦人死亡。"
     },
     {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "title": "UK's spy agency chief accuses Russia of sabotage, assassinations and cyber attacks",
       "link": "",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
       "published": "",
-      "title_zh": "“没有办法做好准备”：目睹行刑队处决的美国人",
-      "summary_zh": "胡德堡袭击者定于周六被行刑队处决，这将是自 1945 年以来首次军事行刑队处决。"
+      "title_zh": "英国间谍机构负责人指责俄罗斯进行破坏、暗杀和网络攻击",
+      "summary_zh": "布莱斯·梅特威利 (Blaise Metreweli) 在多哈的一次出人意料的演讲中警告说，到 2027 年，她将看到一个“不和平的世界”，这个世界“复杂、充满争议”且“走上升级之路”。"
     },
     {
-      "title": "Premier League: Cunha puts Man Utd 2-0 up against Coventry, Villa snatch draw with Palace",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "link": "",
-      "summary": "Watch Final Score and follow live text coverage as Manchester United finally get under way against Coventry after fan protests.",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
       "published": "",
-      "title_zh": "英超：库尼亚帮助曼联2-0考文垂，维拉逼平水晶宫",
-      "summary_zh": "观看最终比分并关注现场文字报道，曼联在球迷抗议后终于开始对阵考文垂。"
+      "title_zh": "OpenAI 和 Anthropic 表示他们的发现引发了美国加密警告",
+      "summary_zh": "两家公司表示，他们发现了安全系统的弱点，并向国家安全局披露了这一点。"
     },
     {
-      "title": "Meet the face behind a viral AI chatbot",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
       "link": "",
-      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "published": "",
-      "title_zh": "认识病毒式人工智能聊天机器人背后的面孔",
-      "summary_zh": "一款以真实女性为模型的人工智能聊天机器人迅速走红，一些视频的浏览量超过 7000 万次。"
+      "title_zh": "真主党表示正在发起政治运动来捍卫其存在",
+      "summary_zh": "此前，真主党支持者举行了数天的抗议活动，标志着黎巴嫩政治紧张局势显着升级。"
     },
     {
-      "title": "Polish bare-knuckle boxer dies after collapsing during fight",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
       "link": "",
-      "summary": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "published": "",
-      "title_zh": "波兰裸指拳击手在比赛中倒地身亡",
-      "summary_zh": "波兰裸拳拳击手贾努斯·马格登在与乔迪·法布姆的比赛中倒地后死亡。"
+      "title_zh": "成功、失败和隐藏的瑰宝——成就 2026 年的游戏",
+      "summary_zh": "这些是引起我们注意的游戏，以及它们告诉我们有关更广泛的视频游戏行业的信息。"
     },
     {
-      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "title": "The Disney star who turned Eurovision setback into pop success",
       "link": "",
-      "summary": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
+      "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
       "published": "",
-      "title_zh": "哈贾尔 (Hadjar) 在阿布扎比首次夺得 F1 杆位",
-      "summary_zh": "红牛车队的伊萨克·哈贾尔 (Isack Hadjar) 在赛季末的阿布扎比​​大奖赛中首次获得一级方程式杆位。"
+      "title_zh": "这位迪士尼明星将欧洲歌唱大赛的挫折变成了流行音乐的成功",
+      "summary_zh": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022."
     },
     {
-      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
       "link": "",
-      "summary": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
       "published": "",
-      "title_zh": "昏昏欲睡的利物浦很难维持伊劳拉的强度",
-      "summary_zh": "利物浦0-3输给切尔西，打出了本赛季最糟糕的半个赛季，本周对安多尼·伊劳拉的“长腿”球队来说是一次现实检验。"
+      "title_zh": "黄仁勋的参议院质询可能只是大型科技即将到来的预演",
+      "summary_zh": "大型科技公司与特朗普的共和党结盟。很快，民主党将控制国会——高管们正在重新考虑"
     },
     {
-      "title": "Championship: Wolves hit four past Southampton to go top; Stoke and West Brom also win - reaction",
+      "title": "Slopaganda? Never heard of it. How dictionaries choose their words of the year",
       "link": "",
-      "summary": "Follow live text commentary, score updates, build-up, team news and match stats from from across the Championship.",
+      "summary": "Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary.",
       "published": "",
-      "title_zh": "冠军：狼队四连胜南安普顿登顶；斯托克城和西布朗队也获胜 - 反应",
-      "summary_zh": "关注来自整个锦标赛的实时文本评论、比分更新、比赛进展、球队新闻和比赛统计数据。"
+      "title_zh": "斯洛帕甘达？从来没有听说过。词典如何选择年度词汇",
+      "summary_zh": "《牛津英语词典》的一位编辑表示，选择年度词汇是“你一直在思考的事情”。"
     },
     {
-      "title": "Scottish Premiership: Celtic return to top as Dundee, United & Killie also win",
+      "title": "Man Utd game goes ahead after fan protest blocked team bus",
       "link": "",
-      "summary": "Listen to Sportsound and follow live text coverage of Saturday's Scottish Premiership and Championship matches.",
+      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
       "published": "",
-      "title_zh": "苏格兰超级联赛：凯尔特人重返榜首，邓迪、曼联和基利也获胜",
-      "summary_zh": "收听 Sportsound 并关注周六苏格兰超级联赛和锦标赛的现场文字报道。"
+      "title_zh": "球迷抗议封锁球队巴士后曼联比赛继续进行",
+      "summary_zh": "曼联周六对阵考文垂城的比赛比原定时间晚一小时零三十五分钟开始，此前球迷阻止球员离开老特拉福德俱乐部的卡灵顿训练场。"
     },
     {
-      "title": "Watch: Dominant Norway lead Wales by six goals in World Cup play-off tie",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
       "link": "",
-      "summary": "Follow live text commentary, score updates and match stats from Norway vs Wales in the Women's WC Qualification Europe",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
       "published": "",
-      "title_zh": "观看：主宰挪威队在世界杯附加赛中领先威尔士六球",
-      "summary_zh": "关注欧洲女子世界杯预选赛挪威 vs 威尔士的实时文字评论、比分更新和比赛统计数据"
+      "title_zh": "希腊税务网站因网络攻击暂时下线",
+      "summary_zh": "希腊当局正在调查这次针对政府系统的黑客攻击的程度和起源。"
     },
     {
-      "title": "Fort Hood gunman set to be executed by firing squad at site of 2009 mass shooting",
-      "link": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "link": "",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "published": "",
+      "title_zh": "黄在闭门证词中说了250多次“我不记得”和“我不知道”",
+      "summary_zh": "最新公布的笔录显示，在近 12 小时的证词中，这位 Nvidia 老板说了 138 次“我不记得”和 122 次“我不知道”。"
+    },
+    {
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "link": "",
+      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+      "published": "",
+      "title_zh": "世界杯来临之际，维格曼打造英格兰2.0",
+      "summary_zh": "英格兰队参加 2027 年女足世界杯的席位已经确定，但主教练萨琳娜·维格曼 (Sarina Wiegman) 是如何改进阵容以备战的呢？"
+    },
+    {
+      "title": "My senses are starting to come back - Woods",
+      "link": "",
+      "summary": "He may still be propping up the leaderboard after the third day of the Hero World Challenge in the Bahamas but Tiger Woods sees the positives.",
+      "published": "",
+      "title_zh": "我的感官开始恢复——伍兹",
+      "summary_zh": "在巴哈马举行的英雄世界挑战赛第三天之后，他可能仍在排行榜上保持领先地位，但泰格·伍兹看到了积极的一面。"
+    },
+    {
+      "title": "Republic of Ireland beat Poland to qualify for World Cup",
+      "link": "",
+      "summary": "Republic of Ireland qualify for a second successive Women's World Cup with an aggregate 3-0 win over Poland in their play-off final in front of a record crowd at Aviva Stadium.",
+      "published": "",
+      "title_zh": "爱尔兰共和国击败波兰晋级世界杯",
+      "summary_zh": "爱尔兰共和国在英杰华体育场举行的附加赛决赛中以总比分 3-0 战胜波兰，连续第二次获得女足世界杯参赛资格。"
+    },
+    {
+      "title": "The lowest-quality title race in years? Man City and Co stumble again",
+      "link": "",
+      "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+      "published": "",
+      "title_zh": "多年来质量最低的冠军争夺战？曼城队再次失利",
+      "summary_zh": "布伦特福德 1-1 曼城：英超争冠球队继续步履蹒跚"
+    },
+    {
+      "title": "Trump to face world champion Wu in UK final",
+      "link": "",
+      "summary": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
+      "published": "",
+      "title_zh": "特鲁姆普将在英国决赛中迎战世界冠军吴",
+      "summary_zh": "周日，前世界排名第一的贾德·特鲁姆普将在约克巴比肯中心与中国卫冕世界冠军吴宜泽进行一场激动人心的英国锦标赛决赛。"
+    },
+    {
+      "title": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say",
+      "link": "https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234",
       "summary": "",
       "published": "",
-      "title_zh": "胡德堡枪手将在 2009 年大规模枪击现场被行刑队处决"
+      "title_zh": "专家称，中国公司斥资数十亿美元获取美国数据中心的顶级人工智能芯片"
     },
     {
-      "title": "Trump’s full-throated support for Jensen Huang wavers amid congressional scrutiny",
-      "link": "https://www.nbcnews.com/politics/donald-trump/trump-support-nvidia-jensen-huang-wavers-congressional-scrutiny-rcna612809",
+      "title": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
+      "link": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普对黄仁勋的全力支持在国会审查中动摇"
+      "title_zh": "律师称，圣安东尼奥市一名男子被 ICE 官员枪杀，情况危急"
     },
     {
-      "title": "Congress explores two paths to prevent a government shutdown as deadline nears",
-      "link": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985",
+      "title": "Records reveal troubled history of dead man now at the center of 4 Michigan homicide investigations",
+      "link": "https://www.nbcnews.com/news/us-news/records-reveal-history-man-center-4-michigan-women-found-dead-rcna612705",
       "summary": "",
       "published": "",
-      "title_zh": "国会探索两种途径来防止政府在最后期限临近时关闭"
+      "title_zh": "记录揭示了死者的麻烦历史，现在是密歇根州四起凶杀案调查的中心"
     },
     {
-      "title": "Tech companies sound a late-night alarm, and an MLB lockout begins: The news quiz",
-      "link": "https://www.nbcnews.com/news/us-news/warren-buffett-news-quiz-rcna612628",
+      "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
+      "link": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
       "summary": "",
       "published": "",
-      "title_zh": "科技公司拉响深夜警报，美国职业棒球大联盟停摆开始：新闻测验"
+      "title_zh": "视频捕捉到无人机爆炸袭击乌克兰扎波罗热集会的圣诞树"
     },
     {
-      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
-      "link": "https://www.nbcnews.com/world/russia/russias-blast-nuclear-site-raises-old-problem-trust-kremlin-rcna612946",
+      "title": "Counting measles deaths",
+      "link": "https://www.nbcnews.com/health/health-news/measles-deaths-us-states-cdc-national-standard-rcna612372",
       "summary": "",
       "published": "",
-      "title_zh": "俄罗斯核设施爆炸引发了一个老问题：你什么时候可以相信克里姆林宫？"
+      "title_zh": "统计麻疹死亡人数"
     },
     {
-      "title": "Wealth, inequality and murder: How a socialite’s brutal killing gripped Hong Kong",
-      "link": "https://www.nbcnews.com/world/asia/wealth-inequality-murder-socialites-brutal-killing-gripped-hong-kong-rcna612773",
+      "title": "Defense Department officials told to film multiple angles of Fort Hood gunman’s execution",
+      "link": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027",
       "summary": "",
       "published": "",
-      "title_zh": "财富、不平等和谋杀：社交名流的残酷杀戮如何影响香港"
+      "title_zh": "国防部官员被告知要多角度拍摄胡德堡枪手被处决的过程"
     },
     {
-      "title": "Luigi Mangione’s lawyers suggest 25-year sentence for health insurance CEO killing",
-      "link": "https://www.nbcnews.com/news/us-news/luigi-mangiones-lawyers-suggest-25-year-sentence-health-insurance-ceo-rcna612948",
-      "summary": "",
-      "published": "",
-      "title_zh": "Luigi Mangione 的律师建议对杀害健康保险首席执行官的罪名判处 25 年徒刑"
-    },
-    {
-      "title": "Elon Musk fires back after Lewis Hamilton’s ‘trillionaire’ jab",
-      "link": "https://www.nbcnews.com/news/us-news/elon-musk-slams-lewis-hamilton-rcna612959",
-      "summary": "",
-      "published": "",
-      "title_zh": "埃隆·马斯克在刘易斯·汉密尔顿的“亿万富翁”刺拳后回击"
-    },
-    {
-      "title": "She vanished without a trace. Two days later, her parents got a terrifying text.",
-      "link": "https://www.nbcnews.com/dateline/video/preview-open-desert-josh-mankiewicz-reports-on-the-britney-ujlaky-case-saturday-dateline-274527301696",
-      "summary": "",
-      "published": "",
-      "title_zh": "她消失得无影无踪。两天后，她的父母收到了一条可怕的短信。"
-    },
-    {
-      "title": "American brothers buy bankrupt $1B Obama-era solar plant — share their plans for it",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国兄弟购买破产的 10 亿美元奥巴马时代太阳能发电厂——分享他们的计划"
-    },
-    {
-      "title": "Fort Hood shooter makes last-ditch Supreme Court bid hours before scheduled execution",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "胡德堡枪手在预定执行死刑前几小时向最高法院提出最后的出价"
-    },
-    {
-      "title": "Honeymooners stranded overseas for weeks after airline bars husband from flight home",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "航空公司禁止丈夫乘坐回国航班后，蜜月夫妇在海外滞留数周"
-    },
-    {
-      "title": "Border Patrol chief has four words for tribe that abruptly canceled border wall talks",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "边境巡逻队长对突然取消边境墙谈判的部落说了四个字"
-    },
-    {
-      "title": "Texas Tech blows Big 12 title shot and what Joey McGuire told Utah's coach made it worse",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "德克萨斯理工大学失去了 Big 12 冠军头衔，乔伊·麦奎尔告诉犹他州教练的话让情况变得更糟"
-    },
-    {
-      "title": "Experts weigh in on what's to blame as retail giant slashes US jobs, hires overseas",
+      "title": "Survivors and witnesses recount Nidal Hasan's firing squad execution 17 years after Fort Hood attack",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "零售巨头削减美国就业岗位和海外员工，专家们探讨了责任所在"
+      "title_zh": "幸存者和目击者讲述了胡德堡袭击 17 年后尼达尔·哈桑被行刑队处决的故事"
     },
     {
-      "title": "Mike Rowe reveals the one skilled trade he would learn at 18 years old",
+      "title": "Thousands march across Brooklyn Bridge after chef's subway beating death",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "迈克·罗 (Mike Rowe) 透露了他将在 18 岁时学习的一门技艺"
+      "title_zh": "厨师地铁击败死亡后数千人游行穿过布鲁克林大桥"
     },
     {
-      "title": "Killer's alleged Black Friday meltdown at Victoria's Secret lands her back behind bars",
+      "title": "Joe Rogan warns Sotomayor's execution dissent is 'dramatic,' 'emotionally manipulative'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杀手因所谓的“维多利亚的秘密”黑色星期五崩溃而再次入狱"
+      "title_zh": "乔·罗根警告索托马约尔的处决异议是“戏剧性的”、“情感上的操纵”"
     },
     {
-      "title": "Millions flock to popular vacation hotspot despite sky-high hotel rates",
+      "title": "Police chief gunned down over alleged car break-in stuns Midwest city",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "尽管酒店价格高昂，数百万人仍涌向热门度假胜地"
+      "title_zh": "警察局长因涉嫌汽车闯入事件被枪杀震惊中西部城市"
     },
     {
-      "title": "MICHAEL RUIZ:NYC lawmaker issues chilling warning after chef killed in subway attack",
+      "title": "Luigi Mangione's lawyers push for 25 years, call life sentence 'unreasonable'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "迈克尔·鲁伊斯：​​纽约市议员在厨师在地铁袭击中丧生后发出令人心寒的警告"
+      "title_zh": "Luigi Mangione的律师争取25年监禁，称无期徒刑“不合理”"
     },
     {
-      "title": "Kate Middleton beats Prince Harry and Meghan at their own Hollywood game, experts say",
+      "title": "Trump hits back at James Carville's resignation prediction with brutal Truth Social post",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "专家称，凯特·米德尔顿在哈里王子和梅根的好莱坞比赛中击败了他们"
+      "title_zh": "特朗普通过残酷的真相社会帖子回击了詹姆斯·卡维尔的辞职预测"
     },
     {
-      "title": "Gold mine attack leaves 5 dead, 30 kidnapped as security forces rescue 950",
+      "title": "Mike Rowe reveals the one trade he would learn at 18 years old",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "金矿袭击造成 5 人死亡、30 人被绑架，安全部队营救 950 人"
+      "title_zh": "迈克·罗 (Mike Rowe) 透露了他在 18 岁时要学习的一门手艺"
     },
     {
-      "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
+      "title": "WATCH LIVE:National security leaders discuss US defense and global peace at Reagan Forum",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "沙特领导的联军在“恐怖行为”后对伊朗支持的胡塞武装发起“果断”反应"
+      "title_zh": "观看直播：国家安全领导人在里根论坛上讨论美国国防与全球和平"
     },
     {
-      "title": "MATT CALKINS:Students erupt in unsettling chant after judge blocks girls' sports law",
+      "title": "JACKSON THOMPSON:Judge who blocked girls' sports bill faces loud calls for removal",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "马特·卡尔金斯：法官阻止女子体育法后，学生们爆发出令人不安的口号"
+      "title_zh": "杰克逊·汤普森：阻止女孩体育法案的法官面临撤职的强烈呼声"
     },
     {
-      "title": "Homeowners relying on housing wealth could be in for a painful surprise",
+      "title": "Heated debate over bathroom hygiene has experts warning about one common mistake",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "依赖住房财富的房主可能会遭遇痛苦的意外"
+      "title_zh": "关于浴室卫生的激烈争论让专家警告一个常见错误"
     },
     {
-      "title": "Woman says eating raw roadkill transformed her health after chronic migraines",
+      "title": "Eva Longoria, 51, sizzles in a string bikini during tropical vacation with friends",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "一位女士说，在慢性偏头痛后，吃生的路杀动物改变了她的健康"
+      "title_zh": "51 岁的伊娃·朗格利亚 (Eva Longoria) 与朋友在热带度假时穿着系带比基尼"
     },
     {
-      "title": "Forget the usual Hollywood names—ring girl Sydney Thomas belongs in the next Bond film",
+      "title": "Outsports co-founder's Brock Purdy criticism has unexpected result for Christian charity",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "忘掉常见的好莱坞名字吧——指环女郎西德尼·托马斯属于下一部邦德电影"
+      "title_zh": "Outsports 联合创始人布洛克·珀迪的批评为基督教慈善机构带来了意想不到的结果"
     },
     {
-      "title": "Trump names Mike Waltz next press secretary in major White House shakeup",
+      "title": "'Seinfeld' star and former 'Family Feud' host argues game show was 'losing its innocence'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普任命迈克·沃尔兹为白宫重大改组的下一任新闻秘书"
+      "title_zh": "《宋飞正传》明星、前《家庭恩怨》主持人认为游戏节目正在“失去纯真”"
     },
     {
-      "title": "UMass coach put on leave after explosive postgame rant rattles the administration",
+      "title": "Built from Scratch: Man turns his handmade gloves into a nationwide apparel brand",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "赛后爆炸性的咆哮让政府感到不安，麻省大学教练被休假"
+      "title_zh": "从头开始：男人将他的手工手套变成了全国性的服装品牌"
     }
   ]
 }
