@@ -1,28 +1,8 @@
 {
   "date": "20261206",
-  "total": 39,
+  "total": 37,
   "sources": {
-    "fox": {
-      "status": "ok",
-      "entries": 0
-    },
-    "cnn": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
     "theguardian": {
-      "status": "ok",
-      "entries": 0
-    },
-    "reuters": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -30,303 +10,303 @@
       "status": "ok",
       "entries": 0
     },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
     "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
       "status": "ok",
       "entries": 0
     }
   },
   "entries": [
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "link": "",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "published": "",
-      "title_zh": "武装分子袭击巴基斯坦矿井，八人中三人丧生",
-      "summary_zh": "在俾路支省雷科迪克采矿项目的袭击中，还有数十人被扣为人质。"
-    },
-    {
-      "title": "Trump renames California forest after film star John Wayne",
-      "link": "",
-      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "published": "",
-      "title_zh": "特朗普以电影明星约翰·韦恩的名字重新命名加州森林",
-      "summary_zh": "特朗普对圣贝纳迪诺国家森林进行了重新命名，此前该演员的名字已从附近的机场被抹去。"
-    },
-    {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "published": "",
-      "title_zh": "Luigi Mangione的律师要求判处最高25年监禁",
-      "summary_zh": "28 岁的 Luigi Mangione 在 8 月对联邦指控的 2024 年联合医疗保健首席执行官布莱恩·汤普森 (Brian Thompson) 谋杀案认罪。"
-    },
-    {
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "link": "",
-      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "published": "",
-      "title_zh": "观看：我们对巴基斯坦矿井袭击事件了解多少",
-      "summary_zh": "当局称，巴基斯坦俾路支省一个采矿项目遭到武装分子袭击，造成三名外国人和五名巴基斯坦人死亡。"
-    },
-    {
-      "title": "UK's spy agency chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "link": "",
-      "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-      "published": "",
-      "title_zh": "英国间谍机构负责人指责俄罗斯进行破坏、暗杀和网络攻击",
-      "summary_zh": "布莱斯·梅特威利 (Blaise Metreweli) 在多哈的一次出人意料的演讲中警告说，到 2027 年，她将看到一个“不和平的世界”，这个世界“复杂、充满争议”且“走上升级之路”。"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "link": "",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "published": "",
-      "title_zh": "OpenAI 和 Anthropic 表示他们的发现引发了美国加密警告",
-      "summary_zh": "两家公司表示，他们发现了安全系统的弱点，并向国家安全局披露了这一点。"
-    },
-    {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "link": "",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "published": "",
-      "title_zh": "真主党表示正在发起政治运动来捍卫其存在",
-      "summary_zh": "此前，真主党支持者举行了数天的抗议活动，标志着黎巴嫩政治紧张局势显着升级。"
-    },
-    {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "link": "",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "published": "",
-      "title_zh": "成功、失败和隐藏的瑰宝——成就 2026 年的游戏",
-      "summary_zh": "这些是引起我们注意的游戏，以及它们告诉我们有关更广泛的视频游戏行业的信息。"
-    },
-    {
-      "title": "The Disney star who turned Eurovision setback into pop success",
-      "link": "",
-      "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
-      "published": "",
-      "title_zh": "这位迪士尼明星将欧洲歌唱大赛的挫折变成了流行音乐的成功",
-      "summary_zh": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022."
-    },
-    {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "link": "",
-      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "published": "",
-      "title_zh": "黄仁勋的参议院质询可能只是大型科技即将到来的预演",
-      "summary_zh": "大型科技公司与特朗普的共和党结盟。很快，民主党将控制国会——高管们正在重新考虑"
-    },
-    {
-      "title": "Slopaganda? Never heard of it. How dictionaries choose their words of the year",
-      "link": "",
-      "summary": "Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary.",
-      "published": "",
-      "title_zh": "斯洛帕甘达？从来没有听说过。词典如何选择年度词汇",
-      "summary_zh": "《牛津英语词典》的一位编辑表示，选择年度词汇是“你一直在思考的事情”。"
-    },
-    {
-      "title": "Man Utd game goes ahead after fan protest blocked team bus",
-      "link": "",
-      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-      "published": "",
-      "title_zh": "球迷抗议封锁球队巴士后曼联比赛继续进行",
-      "summary_zh": "曼联周六对阵考文垂城的比赛比原定时间晚一小时零三十五分钟开始，此前球迷阻止球员离开老特拉福德俱乐部的卡灵顿训练场。"
-    },
-    {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "link": "",
-      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "published": "",
-      "title_zh": "希腊税务网站因网络攻击暂时下线",
-      "summary_zh": "希腊当局正在调查这次针对政府系统的黑客攻击的程度和起源。"
-    },
-    {
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "published": "",
-      "title_zh": "黄在闭门证词中说了250多次“我不记得”和“我不知道”",
-      "summary_zh": "最新公布的笔录显示，在近 12 小时的证词中，这位 Nvidia 老板说了 138 次“我不记得”和 122 次“我不知道”。"
-    },
-    {
-      "title": "Wiegman building England 2.0 as World Cup beckons",
-      "link": "",
-      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-      "published": "",
-      "title_zh": "世界杯来临之际，维格曼打造英格兰2.0",
-      "summary_zh": "英格兰队参加 2027 年女足世界杯的席位已经确定，但主教练萨琳娜·维格曼 (Sarina Wiegman) 是如何改进阵容以备战的呢？"
-    },
-    {
-      "title": "My senses are starting to come back - Woods",
-      "link": "",
-      "summary": "He may still be propping up the leaderboard after the third day of the Hero World Challenge in the Bahamas but Tiger Woods sees the positives.",
-      "published": "",
-      "title_zh": "我的感官开始恢复——伍兹",
-      "summary_zh": "在巴哈马举行的英雄世界挑战赛第三天之后，他可能仍在排行榜上保持领先地位，但泰格·伍兹看到了积极的一面。"
-    },
-    {
-      "title": "Republic of Ireland beat Poland to qualify for World Cup",
-      "link": "",
-      "summary": "Republic of Ireland qualify for a second successive Women's World Cup with an aggregate 3-0 win over Poland in their play-off final in front of a record crowd at Aviva Stadium.",
-      "published": "",
-      "title_zh": "爱尔兰共和国击败波兰晋级世界杯",
-      "summary_zh": "爱尔兰共和国在英杰华体育场举行的附加赛决赛中以总比分 3-0 战胜波兰，连续第二次获得女足世界杯参赛资格。"
-    },
-    {
-      "title": "The lowest-quality title race in years? Man City and Co stumble again",
-      "link": "",
-      "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-      "published": "",
-      "title_zh": "多年来质量最低的冠军争夺战？曼城队再次失利",
-      "summary_zh": "布伦特福德 1-1 曼城：英超争冠球队继续步履蹒跚"
-    },
-    {
-      "title": "Trump to face world champion Wu in UK final",
-      "link": "",
-      "summary": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
-      "published": "",
-      "title_zh": "特鲁姆普将在英国决赛中迎战世界冠军吴",
-      "summary_zh": "周日，前世界排名第一的贾德·特鲁姆普将在约克巴比肯中心与中国卫冕世界冠军吴宜泽进行一场激动人心的英国锦标赛决赛。"
-    },
-    {
-      "title": "Chinese companies spend billions to access top AI chips in U.S. data centers, experts say",
-      "link": "https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234",
-      "summary": "",
-      "published": "",
-      "title_zh": "专家称，中国公司斥资数十亿美元获取美国数据中心的顶级人工智能芯片"
-    },
-    {
-      "title": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
-      "link": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997",
-      "summary": "",
-      "published": "",
-      "title_zh": "律师称，圣安东尼奥市一名男子被 ICE 官员枪杀，情况危急"
-    },
-    {
-      "title": "Records reveal troubled history of dead man now at the center of 4 Michigan homicide investigations",
-      "link": "https://www.nbcnews.com/news/us-news/records-reveal-history-man-center-4-michigan-women-found-dead-rcna612705",
-      "summary": "",
-      "published": "",
-      "title_zh": "记录揭示了死者的麻烦历史，现在是密歇根州四起凶杀案调查的中心"
-    },
-    {
-      "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
-      "link": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
-      "summary": "",
-      "published": "",
-      "title_zh": "视频捕捉到无人机爆炸袭击乌克兰扎波罗热集会的圣诞树"
-    },
-    {
-      "title": "Counting measles deaths",
-      "link": "https://www.nbcnews.com/health/health-news/measles-deaths-us-states-cdc-national-standard-rcna612372",
-      "summary": "",
-      "published": "",
-      "title_zh": "统计麻疹死亡人数"
-    },
-    {
-      "title": "Defense Department officials told to film multiple angles of Fort Hood gunman’s execution",
-      "link": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027",
-      "summary": "",
-      "published": "",
-      "title_zh": "国防部官员被告知要多角度拍摄胡德堡枪手被处决的过程"
-    },
-    {
-      "title": "Survivors and witnesses recount Nidal Hasan's firing squad execution 17 years after Fort Hood attack",
+      "title": "Witnesses reveal details from the secret warehouse where Nidal Hasan was executed by firing squad",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "幸存者和目击者讲述了胡德堡袭击 17 年后尼达尔·哈桑被行刑队处决的故事"
+      "title_zh": "目击者透露了尼达尔·哈桑被行刑队处决的秘密仓库的细节"
     },
     {
-      "title": "Thousands march across Brooklyn Bridge after chef's subway beating death",
+      "title": "Chuck Schumer says 'it's time to pass the torch' after nearly 50 years on Capitol Hill",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "厨师地铁击败死亡后数千人游行穿过布鲁克林大桥"
+      "title_zh": "查克·舒默在国会山任职近 50 年后表示“是时候传递火炬了”"
     },
     {
-      "title": "Joe Rogan warns Sotomayor's execution dissent is 'dramatic,' 'emotionally manipulative'",
+      "title": "Actor challenges Mamdani after fatal beating of Brooklyn chef on subway",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "乔·罗根警告索托马约尔的处决异议是“戏剧性的”、“情感上的操纵”"
+      "title_zh": "布鲁克林厨师在地铁上被殴打致死后，演员挑战马姆达尼"
     },
     {
-      "title": "Police chief gunned down over alleged car break-in stuns Midwest city",
+      "title": "Ritzy NYC suburb becomes illegal immigration flashpoint after GOP mayor's surprise veto",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "警察局长因涉嫌汽车闯入事件被枪杀震惊中西部城市"
+      "title_zh": "共和党市长意外否决后，纽约市豪华郊区成为非法移民热点"
     },
     {
-      "title": "Luigi Mangione's lawyers push for 25 years, call life sentence 'unreasonable'",
+      "title": "Taylor Swift's remarks blasted as demeaning to 'women in entertainment' by actress",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Luigi Mangione的律师争取25年监禁，称无期徒刑“不合理”"
+      "title_zh": "泰勒·斯威夫特的言论被女演员抨击为侮辱“娱乐界女性”"
     },
     {
-      "title": "Trump hits back at James Carville's resignation prediction with brutal Truth Social post",
+      "title": "Deadly online cult pushes teens to harm themselves in sick loyalty tests",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普通过残酷的真相社会帖子回击了詹姆斯·卡维尔的辞职预测"
+      "title_zh": "致命的网络邪教迫使青少年在病态的忠诚度测试中伤害自己"
     },
     {
-      "title": "Mike Rowe reveals the one trade he would learn at 18 years old",
+      "title": "Bacon lovers, beware: Two heart specialists reveal what to ditch at breakfast",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "迈克·罗 (Mike Rowe) 透露了他在 18 岁时要学习的一门手艺"
+      "title_zh": "培根爱好者要小心：两位心脏专家揭示早餐时该扔掉什么"
     },
     {
-      "title": "WATCH LIVE:National security leaders discuss US defense and global peace at Reagan Forum",
+      "title": "Pearl Harbor telegram stamped 'urgent' surfaces ahead of 85th anniversary",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "观看直播：国家安全领导人在里根论坛上讨论美国国防与全球和平"
+      "title_zh": "珍珠港事件 85 周年纪念日之前，电报表面写着“紧急”"
     },
     {
-      "title": "JACKSON THOMPSON:Judge who blocked girls' sports bill faces loud calls for removal",
+      "title": "Eisenkot has just hours left to form Israeli government to oust Netanyahu",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杰克逊·汤普森：阻止女孩体育法案的法官面临撤职的强烈呼声"
+      "title_zh": "艾森科特只剩下几个小时组建以色列政府以推翻内塔尼亚胡"
     },
     {
-      "title": "Heated debate over bathroom hygiene has experts warning about one common mistake",
+      "title": "CFP's viral viewing setup is an embarrassment to college football everywhere",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "关于浴室卫生的激烈争论让专家警告一个常见错误"
+      "title_zh": "CFP 的病毒式观看设置让世界各地的大学橄榄球队感到尴尬"
     },
     {
-      "title": "Eva Longoria, 51, sizzles in a string bikini during tropical vacation with friends",
+      "title": "Who is the woman at the center of the Nvidia CEO's suspected spy scandal?",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "51 岁的伊娃·朗格利亚 (Eva Longoria) 与朋友在热带度假时穿着系带比基尼"
+      "title_zh": "英伟达首席执行官涉嫌间谍丑闻的核心女性是谁？"
     },
     {
-      "title": "Outsports co-founder's Brock Purdy criticism has unexpected result for Christian charity",
+      "title": "Police chief gunned down while confronting car break-in suspects",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Outsports 联合创始人布洛克·珀迪的批评为基督教慈善机构带来了意想不到的结果"
+      "title_zh": "警察局长在与入室盗窃嫌疑人对峙时被枪杀"
     },
     {
-      "title": "'Seinfeld' star and former 'Family Feud' host argues game show was 'losing its innocence'",
+      "title": "WEIGH IN!Man grabs first class seat for himself, leaves family behind in economy",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《宋飞正传》明星、前《家庭恩怨》主持人认为游戏节目正在“失去纯真”"
+      "title_zh": "称重！男子为自己抢了头等舱座位，将家人留在了经济舱"
     },
     {
-      "title": "Built from Scratch: Man turns his handmade gloves into a nationwide apparel brand",
+      "title": "Routine dive uncovers 500-year-old armor that refused to rust in the sea",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "从头开始：男人将他的手工手套变成了全国性的服装品牌"
+      "title_zh": "例行潜水发现了 500 年历史的盔甲，它们在海中拒绝生锈"
+    },
+    {
+      "title": "MICHAEL GUILLÉN:Are we alone in the universe? The more we learn, the more we find a surprising answer",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "迈克尔·吉伦：宇宙中我们是孤独的吗？我们了解得越多，就越能找到令人惊讶的答案"
+    },
+    {
+      "title": "Alan Ritchson told Arnold Schwarzenegger he broke his back while filming new movie",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "艾伦·里奇森告诉阿诺·施瓦辛格，他在拍摄新电影时摔断了背"
+    },
+    {
+      "title": "Iconic California restaurant chain favored by stars, former presidents closes indefinitely",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "深受明星、前总统青睐的加州标志性连锁餐厅无限期关闭"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "published": "",
+      "title_zh": "哈马斯军事首长在加沙夜间袭击中丧生",
+      "summary_zh": "以色列国防军表示，哈马斯军事部门负责人纳菲兹·萨比赫被杀是“为了消除他构成的威胁”。"
+    },
+    {
+      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+      "link": "",
+      "summary": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
+      "published": "",
+      "title_zh": "为什么“家庭钓鱼”让纽约的租房者更难找到房子",
+      "summary_zh": "BBC verify 发现，在 Zillow 旗下的房地产网站 StreetEasy 上发布的曼哈顿出租清单中，近三分之一的图片带有人工智能编辑或生成的迹象。"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "published": "",
+      "title_zh": "美军行刑队处决胡德堡袭击者",
+      "summary_zh": "这是美国军方自 1961 年以来首次执行的处决，引发了长达数年的法律斗争。"
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "published": "",
+      "title_zh": "BBC 采访了目睹胡德堡行刑队处决的记者",
+      "summary_zh": "尼达尔·哈桑 (Nidal Hasan) 在德克萨斯州福特胡德军事基地杀害 13 名手无寸铁的人员 17 年后，被美军行刑队处决。"
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "published": "",
+      "title_zh": "澳大利亚东部冲浪者遭鲨鱼袭击身亡",
+      "summary_zh": "警方表示，在新南威尔士州的手帕海滩进行搜救任务时，发现了一名 20 多岁男子的遗体。"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "link": "",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "published": "",
+      "title_zh": "“与家人断绝联系对我来说是毁灭性的打击，但我找到了平静”",
+      "summary_zh": "非洲的一些年轻人正在摆脱传统的家庭生活观，变得更加个人主义。"
+    },
+    {
+      "title": "British runner 'stable' after Colombia crash",
+      "link": "",
+      "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+      "published": "",
+      "title_zh": "英国跑步者在哥伦比亚摔车后“稳定”",
+      "summary_zh": "汉弗莱斯的团队表示，他已“接受镇静剂和插管”，并且“在医院得到很好的照顾”。"
+    },
+    {
+      "title": "A doomed ship, a twist of fate and the birth of a Yorkshire retail dynasty",
+      "link": "",
+      "summary": "A last minute issue with his paperwork saw Saeed Bhamji settle in the UK and not South Africa.",
+      "published": "",
+      "title_zh": "一艘注定失败的船、命运的转折和约克郡零售王朝的诞生",
+      "summary_zh": "在最后一刻，他的文书工作出现了问题，导致赛义德·巴姆吉 (Saeed Bhamji) 在英国定居，而不是在南非。"
+    },
+    {
+      "title": "Premier League: Newcastle host Sunderland as Everton face Fulham",
+      "link": "",
+      "summary": "Follow live text coverage and radio commentary as Newcastle host Sunderland and Everton face Fulham in the Premier League.",
+      "published": "",
+      "title_zh": "英超联赛：纽卡斯尔主场迎战桑德兰，埃弗顿迎战富勒姆",
+      "summary_zh": "关注纽卡斯尔主场迎战桑德兰和埃弗顿在英超联赛中对阵富勒姆的实时文字报道和广播评论。"
+    },
+    {
+      "title": "Tongue ruled out of South Africa tour",
+      "link": "",
+      "summary": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
+      "published": "",
+      "title_zh": "舌头被排除在南非之旅之外",
+      "summary_zh": "英格兰保龄球手乔什·汤格因脚趾受伤未能康复，将缺席南非的测试赛和一日系列赛。"
+    },
+    {
+      "title": "Championship: Burnley lead Preston as they seek first home win in 414 days",
+      "link": "",
+      "summary": "Follow live text commentary and radio analysis as Burnley host Lancashire rivals Preston North End in the Championship.",
+      "published": "",
+      "title_zh": "英冠：伯恩利领先普雷斯顿，寻求414天内首个主场胜利",
+      "summary_zh": "关注现场文字评论和广播分析，了解伯恩利在锦标赛中主场迎战兰开夏郡的对手普雷斯顿北区。"
+    },
+    {
+      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "link": "",
+      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+      "published": "",
+      "title_zh": "格雷泽“不会责怪”球迷的沮丧，但曼联下一步该怎么办？",
+      "summary_zh": "曼联联合主席阿维·格雷泽谈到了导致周六与考文垂的英超比赛推迟 95 分钟的抗议活动。"
+    },
+    {
+      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+      "link": "",
+      "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+      "published": "",
+      "title_zh": "为什么 2028 年欧洲杯抽签如此复杂 - 以及这对联合主办国意味着什么",
+      "summary_zh": "2028 年欧洲杯预选赛抽签将于周日举行，这有望成为有史以来最复杂的抽签之一。"
+    },
+    {
+      "title": "Sen. Chuck Schumer says he will not seek re-election in 2028",
+      "link": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+      "summary": "",
+      "published": "",
+      "title_zh": "参议员查克·舒默 (Chuck Schumer) 表示，他不会在 2028 年寻求连任"
+    },
+    {
+      "title": "Shut out of AI development, Britain fears being a spectator to a race that could end humanity",
+      "link": "https://www.nbcnews.com/world/united-kingdom/shut-ai-development-britain-fears-spectator-race-end-humanity-rcna612324",
+      "summary": "",
+      "published": "",
+      "title_zh": "英国被排除在人工智能开发之外，担心成为一场可能终结人类的竞赛的旁观者"
+    },
+    {
+      "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+      "link": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+      "summary": "",
+      "published": "",
+      "title_zh": "以色列称，随着推动推翻内塔尼亚胡的最后期限临近，它杀死了哈马斯最新领导人"
+    },
+    {
+      "title": "At least 72 people killed by gunmen in simultaneous attacks in Nigeria",
+      "link": "https://www.nbcnews.com/world/africa/gunmen-simultaneous-attacks-north-central-nigeria-rcna613060",
+      "summary": "",
+      "published": "",
+      "title_zh": "尼日利亚同时发生的袭击事件造成至少 72 人死亡"
+    },
+    {
+      "title": "Tornadoes reported in southern Plains as storm also threatens heavy snow in Rockies",
+      "link": "https://www.nbcnews.com/weather/storms/weekend-storm-threatens-tornadoes-south-heavy-snow-rockies-rcna612980",
+      "summary": "",
+      "published": "",
+      "title_zh": "南部平原报告龙卷风，风暴还威胁落基山脉的大雪"
+    },
+    {
+      "title": "Jamie Lee Curtis on her enduring movie career and what she learned from her famous parents",
+      "link": "https://www.nbcnews.com/video/jamie-lee-curtis-on-her-enduring-hollywood-career-and-creating-her-own-opportunities-274538053800",
+      "summary": "",
+      "published": "",
+      "title_zh": "杰米·李·柯蒂斯讲述她持久的电影生涯以及她从著名的父母那里学到的东西"
+    },
+    {
+      "title": "Thousands gather on Sydney’s Bondi Beach for anniversary of deadly attack",
+      "link": "https://www.nbcnews.com/world/australia/thousands-gather-sydney-bondi-beach-anniversary-deadly-attack-rcna613061",
+      "summary": "",
+      "published": "",
+      "title_zh": "数千人聚集在悉尼邦迪海滩庆祝致命袭击一周年"
     }
   ]
 }
