@@ -1,6 +1,6 @@
 {
   "date": "20261207",
-  "total": 37,
+  "total": 49,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,278 +37,364 @@
   },
   "entries": [
     {
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "link": "",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "title": "Supreme Court probes parental challenge to state rules for transgender runaways",
+      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-whether-parents-can-challenge-state-rules-transge-rcna610300",
+      "summary": "",
       "published": "",
-      "title_zh": "艾森科特成为以色列下一任总理还面临哪些障碍？",
-      "summary_zh": "加迪·艾森科特告诉以色列总统艾萨克·赫尔佐格，他已准备好组建政府。BBC 的乔恩·唐尼森 (Jon Donnison) 解释了仍然存在的障碍。"
+      "title_zh": "最高法院调查父母对州跨性别者离家出走规则的挑战"
     },
     {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "link": "",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+      "link": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
+      "summary": "",
       "published": "",
-      "title_zh": "印度希望成为芯片强国。是什么阻碍了它？",
-      "summary_zh": "专家表示，尽管有政府的推动，但赶上台湾或韩国仍需要时间。"
+      "title_zh": "白宫动用 3 亿美元 TikTok 和解协议来资助特朗普的拱门和其他项目"
     },
     {
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "link": "",
-      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "title": "Charges against 17-year-old in subway attack of NYC chef upgraded to murder",
+      "link": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+      "summary": "",
       "published": "",
-      "title_zh": "霍格沃茨的新情节和角落——哈利·波特在新电视节目中演员阵容",
-      "summary_zh": "BBC 与新哈利波特电视剧的明星们坐在片场。"
+      "title_zh": "纽约地铁袭击17岁厨师的指控升级为谋杀"
     },
     {
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "link": "",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "title": "Nvidia’s top lawyer didn’t ‘know what Jensen was thinking’ taking his devices to China",
+      "link": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+      "summary": "",
       "published": "",
-      "title_zh": "泽伦斯基警告英国俄罗斯“恨你”",
-      "summary_zh": "乌克兰总统在访问英国期间表示，俄罗斯将加大混合攻击力度，并瞄准金融市场。"
+      "title_zh": "英伟达的顶级律师不知道詹森在想什么，把他的设备带到中国"
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "title": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope",
+      "link": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+      "summary": "",
       "published": "",
-      "title_zh": "美国军方称霍尔木兹战斗机被击落是“误伤”事件",
-      "summary_zh": "F-16战斗机意外被另一架美军飞机瞄准后，飞行员弹射逃生并被一艘无人船救起。"
+      "title_zh": "观看美国宇航局南希·格雷斯·罗马太空望远镜期待已久的第一批图像"
     },
     {
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "title": "Residents in this rural county lack sewage systems. Now they’re up against a data center",
+      "link": "https://www.nbcnews.com/news/us-news/data-center-alabama-sewage-lowndes-tax-breaks-rcna610271",
+      "summary": "",
+      "published": "",
+      "title_zh": "这个农村县的居民缺乏污水处理系统。现在他们面对的是数据中心"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+      "link": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+      "summary": "",
+      "published": "",
+      "title_zh": "特斯拉和 SpaceX 结束合并谈判，这将是有史以来规模最大的交易"
+    },
+    {
+      "title": "In a shift, Pentagon stresses U.S. munitions shortage in funding battle",
+      "link": "https://www.nbcnews.com/politics/national-security/shift-pentagon-stresses-us-munitions-shortage-funding-battle-rcna613254",
+      "summary": "",
+      "published": "",
+      "title_zh": "五角大楼在资金战中强调美国弹药短缺"
+    },
+    {
+      "title": "‘The Odyssey’ dominates and more top takeaways from Golden Globes nominations",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/golden-globes-nominations-2027-list-movies-tv-shows-rcna612262",
+      "summary": "",
+      "published": "",
+      "title_zh": "《奥德赛》在金球奖提名中占据主导地位并带来更多重要收获"
+    },
+    {
+      "title": "The New York Times to acquire popular movie site Letterboxd",
+      "link": "https://www.nbcnews.com/business/media/new-york-company-acquire-letterboxd-rcna613269",
+      "summary": "",
+      "published": "",
+      "title_zh": "《纽约时报》将收购热门电影网站 Letterboxd"
+    },
+    {
+      "title": "‘Hunger Games’ leads slow post-holiday box office weekend",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/hunger-games-leads-slow-post-holiday-box-office-weekend-rcna613236",
+      "summary": "",
+      "published": "",
+      "title_zh": "《饥饿游戏》在节后周末票房表现缓慢"
+    },
+    {
+      "title": "Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu",
+      "link": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
+      "summary": "",
+      "published": "",
+      "title_zh": "脆弱的联盟将决定艾森科特取代内塔尼亚胡的努力成败"
+    },
+    {
+      "title": "Grand jury approves murder charges in Brooklyn chef’s fatal subway beating",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "大陪审团批准布鲁克林厨师地铁殴打致死案的谋杀指控"
+    },
+    {
+      "title": "Stock trading showdown in Congress has top Republican daring Dems to stand in his way",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "国会的股票交易摊牌让共和党高层大胆的民主党人挡住了他的路"
+    },
+    {
+      "title": "Suspect in police chief’s killing walked free without bail again and again",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "杀害警察局长的嫌疑人一次又一次无保释地逍遥法外"
+    },
+    {
+      "title": "HOA hikes fees to $2,500 a month as homeowners fear losing their houses",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "由于房主担心失去房屋，HOA 将费用提高至每月 2,500 美元"
+    },
+    {
+      "title": "America’s deadliest cancer is hitting one unexpected group harder than ever",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美国最致命的癌症对一个意想不到的群体的打击比以往任何时候都更加严重"
+    },
+    {
+      "title": "Brooklyn man arrested for allegedly slugging 1-year-old girl at a mall",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "布鲁克林男子因涉嫌在商场殴打一岁女孩而被捕"
+    },
+    {
+      "title": "Trump takes victory lap after Steelers’ Aaron Rodgers replacement picks up win",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "在钢人队的亚伦·罗杰斯替代者取得胜利后，特朗普迈出了胜利的一圈"
+    },
+    {
+      "title": "Rock & Roll Hall of Famer says God gave him 'every word' to classic Journey hit",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "摇滚名人堂成员说上帝给了他经典旅程热门歌曲的“每一个字”"
+    },
+    {
+      "title": "It is impossible to ignore the delusion involved in Tiger Woods' latest comeback",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "老虎伍兹最近的复出所涉及的错觉是不容忽视的"
+    },
+    {
+      "title": "Tommy DeVito draws praise for classy gesture toward senior reporter at press conference",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "汤米·德维托在新闻发布会上对资深记者的优雅姿态受到称赞"
+    },
+    {
+      "title": "Group with notorious ties came to Schumer's office one day before he set retirement plans",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "在舒默制定退休计划的前一天，一群臭名昭著的人来到他的办公室"
+    },
+    {
+      "title": "Inflation expectations ease in NY Fed survey, but job loss fears climb",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "纽约联储调查显示通胀预期有所缓解，但失业担忧加剧"
+    },
+    {
+      "title": "'Excellent question': Roberts surprises state lawyer in Supreme Court gender fight",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "“好问题”：罗伯茨在最高法院性别斗争中令州律师感到惊讶"
+    },
+    {
+      "title": "Sophie Cunningham went cowgirl at the Vegas rodeo as WNBA free agency looms",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着 WNBA 自由球员市场的临近，索菲·坎宁安 (Sophie Cunningham) 在维加斯竞技表演中变身女牛仔"
+    },
+    {
+      "title": "WEIGH IN:Doctors warn of delayed food allergy after fatal cheesesteak dinner",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "称重：致命的奶酪牛排晚餐后，医生警告迟发性食物过敏"
+    },
+    {
+      "title": "Family fights to keep teen's killer behind bars 40 years after slaying",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "青少年凶手被杀40年后，家人奋力将其绳之以法"
+    },
+    {
+      "title": "Vance issues serious warning about AI models and corporate censorship",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "万斯对人工智能模型和企业审查制度发出严重警告"
+    },
+    {
+      "title": "Suspended sentence for domestic battery preceded Nevada woman's kidnapping and slaying",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "内华达州妇女被绑架和杀害之前因家庭殴打被判缓刑"
+    },
+    {
+      "title": "Cindy Crawford says she feels 'shattered' two months after losing her son",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "辛迪·克劳馥 (Cindy Crawford) 表示，失去儿子两个月后她感到“心碎”"
+    },
+    {
+      "title": "Americans warned that banned items at top vacation destination bring jail time",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美国人警告顶级度假胜地违禁物品将招致牢狱之灾"
+    },
+    {
+      "title": "Watch: Zelensky comes to UK with 'stark warning' on Russia",
+      "link": "",
+      "summary": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
+      "published": "",
+      "title_zh": "观察：泽伦斯基来到英国对俄罗斯发出“严厉警告”",
+      "summary_zh": "与此同时，安迪·伯纳姆 (Andy Burnham) 宣布为乌克兰提供一套新的远程导弹。"
+    },
+    {
+      "title": "What do Australian teenagers think of the social media ban one year on?",
+      "link": "",
+      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "published": "",
+      "title_zh": "澳大利亚青少年对社交媒体禁令一年有何看法？",
+      "summary_zh": "BBC 采访了悉尼和布里斯班的青少年，了解他们是否认为 16 岁以下青少年社交媒体禁令实施一年后是否有效。"
+    },
+    {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "link": "",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "published": "",
+      "title_zh": "我们对纽约地铁厨师梁杰才被杀一事了解多少",
+      "summary_zh": "三名青少年因在地铁站台殴打中国移民致死而受到指控。"
+    },
+    {
+      "title": "Israel is on the verge of a new government. What next?",
+      "link": "",
+      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "published": "",
+      "title_zh": "以色列即将组建新政府。接下来怎么办？",
+      "summary_zh": "加迪·艾森科特表示，他已准备好组建下一届政府，但仍有许多障碍需要克服。"
+    },
+    {
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "link": "",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "published": "",
+      "title_zh": "家人仍抱有希望，寻找12年前失踪的MH370客机重新开始",
+      "summary_zh": "这架马来西亚航空公司的飞机于 2014 年失踪，引发了航空史上最大规模的搜索行动之一。"
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "link": "",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "published": "",
+      "title_zh": "比利时凶手与女儿交换衣服越狱",
+      "summary_zh": "杰西卡·兰西尼 (Jessica Lancini) 因 2019 年谋杀前夫而在布鲁塞尔附近的监狱服刑 30 年。"
+    },
+    {
+      "title": "Banksy tribute to Michael Caine appears in London",
+      "link": "",
+      "summary": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.",
+      "published": "",
+      "title_zh": "班克斯向迈克尔·凯恩致敬现身伦敦",
+      "summary_zh": "这些涂鸦出现在白厅附近的一堵砖墙上，并使用两个安全摄像头作为眼睛。"
+    },
+    {
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
       "link": "",
       "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
       "published": "",
-      "title_zh": "华尔街新的一天 23 小时交易在亚洲启动",
+      "title_zh": "华尔街新一天 23 小时交易开始",
       "summary_zh": "亚洲主要金融中心的投资者现在可以在工作日更轻松地交易美国股票。"
     },
     {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
       "link": "",
-      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
       "published": "",
-      "title_zh": "巴基斯坦指责印度间谍机构策划铜矿袭击",
-      "summary_zh": "印度否认其参与了此次导致八人死亡的袭击事件，称其“毫无根据”。"
+      "title_zh": "艾森科特的计划可能会让他成为以色列下一任总理——但这是一场赌博",
+      "summary_zh": "分裂的议会必须在未来 7 天内通过一次不稳定的信任投票批准加迪·艾森科特的新政府。"
     },
     {
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "title": "The safari helping rescue the world's most trafficked mammal",
       "link": "",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
+      "summary": "Guided walks with rescued pangolins are helping to rebuild the species' future.",
       "published": "",
-      "title_zh": "是否会有更多廉价航空公司破产、机票价格上涨？",
-      "summary_zh": "中东冲突引发的燃油成本持续大幅上涨，航空公司正面临困境。"
+      "title_zh": "野生动物园帮助拯救世界上被贩运最多的哺乳动物",
+      "summary_zh": "与获救穿山甲一起的导游步行正在帮助重建该物种的未来。"
     },
     {
-      "title": "Why reading to kids can boost their life chances",
+      "title": "Are you already spending too much? Here's how to stop",
       "link": "",
-      "summary": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
       "published": "",
-      "title_zh": "Why reading to kids can boost their life chances",
-      "summary_zh": "家长们告诉英国广播公司新闻，阅读项目如何帮助他们的孩子获得健康的未来。"
+      "title_zh": "您是否已经花费太多？以下是如何停止",
+      "summary_zh": "坚持预算并不意味着错过机会，三位专家分享了如何控制支出的技巧。"
     },
     {
-      "title": "Gambian president wins third term in tight election",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "link": "",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
       "published": "",
-      "title_zh": "冈比亚总统在激烈的选举中赢得第三个任期",
-      "summary_zh": "结果显示，阿达玛·巴罗（Adama Barrow）以微弱优势击败了他的主要竞争对手、前副总统乌赛努·达博（Ousainu Darboe）。"
+      "title_zh": "埃隆·马斯克 (Elon Musk) 的特斯拉 (Tesla) 和 SpaceX 取消了大型合并谈判",
+      "summary_zh": "两家公司的合并将成为历史上最大的合并之一。"
     },
     {
-      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+      "title": "RAF shot down drone heading towards UK's biggest warship",
       "link": "",
-      "summary": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+      "summary": "The unidentified drone was intercepted as it travelled towards the aircraft carrier HMS Prince of Wales.",
       "published": "",
-      "title_zh": "凯文·戈德利 (Kevin Godley)：10cc 明星兼音乐视频先驱去世，享年 81 岁",
-      "summary_zh": "他因《I'm Not in Love》、《I'm Not in Love》等歌曲赢得了国际赞誉。以及 U2 和 Duran Duran 的视频。"
+      "title_zh": "英国皇家空军击落一架飞向英国最大军舰的无人机",
+      "summary_zh": "这架身份不明的无人机在驶向威尔士亲王号航空母舰时被拦截。"
     },
     {
-      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "title": "New IRA suspected to have sent letter bomb to army barracks in England",
       "link": "",
-      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "summary": "Two further \"suspicious\" items are also being examined after being found at the barracks on Monday, counter terrorism police said.",
       "published": "",
-      "title_zh": "观看：龙卷风袭击美国南部各州造成的破坏",
-      "summary_zh": "据报道，德克萨斯州、阿肯色州、路易斯安那州和密西西比州发生了多起龙卷风。"
+      "title_zh": "新爱尔兰共和军疑似向英国军营发送信件炸弹",
+      "summary_zh": "反恐警方表示，周一在军营发现了另外两件“可疑”物品，目前正在接受检查。"
     },
     {
-      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "title": "England's iconic Stonehenge to hold weddings in 2027 - for £13,000",
       "link": "",
-      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "summary": "Charity English Heritage said couples can tie the knot at the 5,000-year-old Unesco World Heritage Site from 1 January.",
       "published": "",
-      "title_zh": "“我们知道他们现在的能力”——热刺能否冲击欧冠冠军？",
-      "summary_zh": "每日比赛评论员丹尼·墨菲解释了为什么托特纳姆热刺队在周日战平阿森纳的比赛中的表现对他们的球员和球迷来说如此令人鼓舞。"
+      "title_zh": "英格兰标志性巨石阵将于 2027 年举办婚礼 - 售价 13,000 英镑",
+      "summary_zh": "英国遗产慈善组织表示，从 1 月 1 日起，情侣们可以在这座拥有 5000 年历史的联合国教科文组织世界遗产地喜结连理。"
     },
     {
-      "title": "'It takes time' - Woods reflects after finishing last on return",
+      "title": "More than 25,000 teddy bears thrown onto ice at hockey game",
       "link": "",
-      "summary": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+      "summary": "The annual Calgary Hitmen tradition supports more than 55 local charities, with players set to help deliver the donated toys this week.",
       "published": "",
-      "title_zh": "“这需要时间”——伍兹在返回赛中排名垫底后反思",
-      "summary_zh": "泰格·伍兹表示，在英雄世界挑战赛中获得最后一名后，他将需要保持耐心，重返竞技高尔夫领域。"
+      "title_zh": "超过 25,000 只泰迪熊在曲棍球比赛中被扔到冰上",
+      "summary_zh": "一年一度的卡尔加里杀手传统活动为超过 55 个当地慈善机构提供支持，球员们将于本周帮助运送捐赠的玩具。"
     },
     {
-      "title": "Voting open for World Sport Star of the Year - meet the contenders",
+      "title": "Pochettino criticises Premier League over Yoro injury",
       "link": "",
-      "summary": "Six contenders have been shortlisted for the BBC's World Sport Star of the Year award, which will be presented on 13 December.",
+      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
       "published": "",
-      "title_zh": "年度世界体育明星投票开始 - 认识竞争者",
-      "summary_zh": "BBC 年度世界体育明星奖的六名竞争者已入围，该奖项将于 12 月 13 日颁发。"
-    },
-    {
-      "title": "F-16 went down in Middle East after ‘incorrect targeting’ by U.S. aircraft, military says",
-      "link": "https://www.nbcnews.com/news/us-news/f-16-went-middle-east-incorrect-targeting-us-aircraft-military-says-rcna613181",
-      "summary": "",
-      "published": "",
-      "title_zh": "军方称F-16因美国飞机“错误瞄准”而在中东坠毁"
-    },
-    {
-      "title": "This Super Bowl favorite’s kryptonite? Their division rival",
-      "link": "https://www.nbcnews.com/sports/nfl/buffalo-bills-new-england-patriots-nfl-result-josh-allen-rcna613202",
-      "summary": "",
-      "published": "",
-      "title_zh": "这个超级碗最爱的氪石？他们的分区竞争对手"
-    },
-    {
-      "title": "Malaysia repatriates more Myanmar nationals as rights groups question process",
-      "link": "https://www.nbcnews.com/world/asia/malaysia-repatriates-myanmar-nationals-rights-groups-question-process-rcna613235",
-      "summary": "",
-      "published": "",
-      "title_zh": "人权组织质疑进程，马来西亚遣返更多缅甸国民"
-    },
-    {
-      "title": "China touts new era of military capability at air show as U.S. officers look on",
-      "link": "https://www.nbcnews.com/world/asia/china-touts-new-era-military-capability-zhuhai-air-show-rcna613234",
-      "summary": "",
-      "published": "",
-      "title_zh": "中国在美国军官观看的航展上宣扬新时代的军事能力"
-    },
-    {
-      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-      "link": "https://www.nbcnews.com/news/us-news/thomas-begay-navajo-code-talkers-world-war-ii-dies-rcna613229",
-      "summary": "",
-      "published": "",
-      "title_zh": "托马斯·贝盖 (Thomas Begay) 去世，他是二战中最后幸存的纳瓦霍密码对话者之一"
-    },
-    {
-      "title": "Mason Rudolph leads Steelers to another win, Chris Boswell hits late field goal to beat Texans 13-10",
-      "link": "https://www.nbcnews.com/sports/nfl/mason-rudolph-leads-steelers-another-win-chris-boswell-hits-last-secon-rcna613228",
-      "summary": "",
-      "published": "",
-      "title_zh": "梅森·鲁道夫带领钢人队再下一城，克里斯·博斯韦尔最后时刻投篮命中，以 13-10 击败德州人队"
-    },
-    {
-      "title": "President Trump responds to Brooklyn chef’s killing and makes an offer to Mamdani",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普总统回应布鲁克林厨师被杀并向马姆达尼提出要约"
-    },
-    {
-      "title": "CIA chief Ratcliffe reveals who is really calling the shots inside Iran right now",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "中央情报局局长拉特克利夫揭示了伊朗境内现在真正发号施令的人是谁"
-    },
-    {
-      "title": "Dem warns his party against scrapping Senate rule they’ll want if GOP takes back power",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "民主党警告他的政党不要废除参议院的统治，如果共和党夺回权力，他们会希望这样做"
-    },
-    {
-      "title": "The Execution: A firsthand account of Nidal Hasan's firing squad death",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "处决：尼达尔·哈桑行刑队死亡的第一手资料"
-    },
-    {
-      "title": "Inside the famously cheap fast-food habit that fueled Warren Buffett to age 96",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "沃伦·巴菲特 (Warren巴菲特) 为何一直吃着廉价快餐，直到 96 岁"
-    },
-    {
-      "title": "'Pure greed': Tourists revolt over new ticket requirement to see famous coastal landmark",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "“纯粹的贪婪”：游客对参观著名沿海地标的新门票要求感到不满"
-    },
-    {
-      "title": "Chip and Joanna Gaines warn against social media as they enforce kids' ban until age 18",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "Chip 和 Joanna Gaines 警告不要使用社交媒体，因为他们对 18 岁以下儿童实施禁令"
-    },
-    {
-      "title": "Trump announces plan for promenade along the Potomac in the heart of DC",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普宣布在华盛顿市中心沿波托马克河进行海滨长廊的计划"
-    },
-    {
-      "title": "Candace Cameron Bure says 'Full House' residual checks still pay off decades later",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "坎迪斯·卡梅伦·布尔 (Candace Cameron Bure) 表示，“满堂彩”剩余支票几十年后仍能带来回报"
-    },
-    {
-      "title": "Trump allies blast Zelenskyy's G20 complaints as 'insanely disrespectful'",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普盟友抨击泽伦斯基对二十国集团的抱怨“极其不尊重”"
-    },
-    {
-      "title": "Unusual twist in possible serial killer case after four women’s remains found",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "四名女性遗体被发现后，可能是连环杀手案件的不寻常转折"
-    },
-    {
-      "title": "Legendary managers headed to the Hall of Fame after unanimous voting",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "传奇教练在一致投票后进入名人堂"
-    },
-    {
-      "title": "2 injured Texas deputies released from hospital after standoff with suspect",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "两名受伤的德克萨斯州议员在与嫌疑人对峙后出院"
-    },
-    {
-      "title": "Mason Rudolph keeps finding ways to win games nobody expected him to for Steelers",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "梅森·鲁道夫不断寻找方法赢得钢人队没人预料到的比赛"
-    },
-    {
-      "title": "TUNE IN:Erika Kirk joins ‘Fox & Friends’ today at 7AM ET to discuss TPUSA expansion",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "收看：埃里卡·柯克 (Erika Kirk) 于美国东部时间今天上午 7 点加入“福克斯与朋友”讨论 TPUSA 扩张"
-    },
-    {
-      "title": "NFL star goes after his quarterback during game, but team still vouches for him",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "NFL 球星在比赛中追击他的四分卫，但球队仍然为他担保"
+      "title_zh": "波切蒂诺批评英超联赛因约罗受伤",
+      "summary_zh": "曼联认为，在与考文垂的比赛推迟之前，英超联赛拒绝给他们更多的热身时间，这是莱尼·约罗肌肉受伤的原因。"
     }
   ]
 }
