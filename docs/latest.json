@@ -1,6 +1,6 @@
 {
-  "date": "20261208",
-  "total": 44,
+  "date": "20261209",
+  "total": 43,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,328 +37,323 @@
   },
   "entries": [
     {
-      "title": "Obama appointee with long anti-Trump record blocks USAID files without warning",
+      "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+      "summary": "",
+      "published": "",
+      "title_zh": "最高法院审查特朗普将人员驱逐到“第三国”的政策"
+    },
+    {
+      "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
+      "link": "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605",
+      "summary": "",
+      "published": "",
+      "title_zh": "俄亥俄州一所学校附近两名女孩打架，一名女子开枪打死，警方称"
+    },
+    {
+      "title": "Trump’s Medicaid cuts strip care from disabled refugees who fled war and persecution",
+      "link": "https://www.nbcnews.com/news/us-news/trump-medicaid-cuts-strip-care-disabled-refugees-fled-war-persecution-rcna612876",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普的医疗补助削减了逃离战争和迫害的残疾难民的脱衣护理"
+    },
+    {
+      "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
+      "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+      "summary": "",
+      "published": "",
+      "title_zh": "美联储准备今年第二次加息"
+    },
+    {
+      "title": "How chef Liang ‘Jacky’ Jie Cai fed New York City before his violent killing",
+      "link": "https://www.nbcnews.com/news/us-news/oil-burns-sore-back-long-hours-chef-liang-jacky-jie-cai-fed-new-york-rcna613415",
+      "summary": "",
+      "published": "",
+      "title_zh": "厨师梁“Jacky”杰材在被暴力杀害之前如何为纽约市提供食物"
+    },
+    {
+      "title": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+      "link": "https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊朗支持的胡塞武装袭击沙特首都标志性摩天大楼，造成13人受伤"
+    },
+    {
+      "title": "Kodak brings back microfilm as organizations seek nondigital ways of record-keeping",
+      "link": "https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着组织寻求非数字记录保存方式，柯达带回微缩胶卷"
+    },
+    {
+      "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
+      "link": "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647",
+      "summary": "",
+      "published": "",
+      "title_zh": "朝鲜领导人金正恩访问中国几天后恢复导弹试验"
+    },
+    {
+      "title": "Israel’s Knesset set to hold confidence vote on new Eisenkot government on Thursday",
+      "link": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646",
+      "summary": "",
+      "published": "",
+      "title_zh": "以色列议会将于周四对艾森科特新政府进行信任投票"
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "published": "",
+      "title_zh": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤",
+      "summary_zh": "也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。"
+    },
+    {
+      "title": "What AOC's Senate run could mean for her political future",
+      "link": "",
+      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+      "published": "",
+      "title_zh": "AOC 参选参议员对她的政治未来意味着什么",
+      "summary_zh": "民主党女众议员亚历山大·奥卡西奥-科尔特斯 (Alexandria Ocasio-Cortez) 宣布参加 2028 年参议院竞选，打消了有关她可能在两年内竞选总统的猜测。"
+    },
+    {
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "link": "",
+      "summary": "The boy accused of stomping on the victim's neck could walk free long before his co-accused.",
+      "published": "",
+      "title_zh": "为什么两名在纽约地铁殴打中被控谋杀的青少年可能面临截然不同的命运",
+      "summary_zh": "被指控踩踏受害者脖子的男孩早在他的同案被告之前就可以自由行走。"
+    },
+    {
+      "title": "Flights cancelled across Japan as outage hits travel software firm Amadeus",
+      "link": "",
+      "summary": "Thousands of passengers have been affected after airports across Japan reported issues, leading to delays and flight cancellations.",
+      "published": "",
+      "title_zh": "由于旅行软件公司艾玛迪斯停电，日本各地航班取消",
+      "summary_zh": "日本各地机场报告出现问题，导致航班延误和取消，数千名乘客受到影响。"
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "link": "",
+      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "published": "",
+      "title_zh": "护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人",
+      "summary_zh": "科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。"
+    },
+    {
+      "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+      "link": "",
+      "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
+      "published": "",
+      "title_zh": "“我们担心自己的生命安全”——被美国驱逐到非洲的古巴移民陷入困境",
+      "summary_zh": "被送往中非共和国的移民告诉英国广播公司，他们因没有任何身份证件而被困。"
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "published": "",
+      "title_zh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
+      "summary_zh": "由于担心人工智能攻击，科技巨头敦促组织加强网络安全措施。"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "link": "",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "published": "",
+      "title_zh": "家庭将儿子的死亡归咎于 ChatGPT，医生人工智能发出警告",
+      "summary_zh": "两个青少年的家庭希望更多地了解年轻人如果将人工智能视为朋友可能会面临什么。"
+    },
+    {
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "link": "",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "published": "",
+      "title_zh": "法国右翼人士利斯纳德震撼总统竞选并向领先者发起挑战",
+      "summary_zh": "在春季选举之前，戛纳市长戴维·利斯纳德正在向极右翼和极左翼的两位领跑者发起挑战。"
+    },
+    {
+      "title": "How Bellingham is building a brand beyond the game",
+      "link": "",
+      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
+      "published": "",
+      "title_zh": "贝灵厄姆如何打造超越比赛的品牌",
+      "summary_zh": "裘德·贝林汉姆正在发展一种商业形象，这种形象几乎与他的足球声誉一样重要。那么他的品牌 Bellingham 到底能发展到多大呢？"
+    },
+    {
+      "title": "From DC to Marvel: Inside Frank Miller's comic book career",
+      "link": "",
+      "summary": "The acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series has died aged 69.",
+      "published": "",
+      "title_zh": "从 DC 到 Marvel：弗兰克·米勒的漫画生涯内部",
+      "summary_zh": "这位为蝙蝠侠和夜魔侠系列创作故事的著名漫画家和漫画作家去世，享年 69 岁。"
+    },
+    {
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "link": "",
+      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "published": "",
+      "title_zh": "特朗普的林肯纪念堂长廊提案与历史性的华盛顿计划相比如何？",
+      "summary_zh": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
+    },
+    {
+      "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
+      "link": "",
+      "summary": "The detained Arakan Army commander is wanted by Myanmar authorities but has refugee status from the Czech Republic.",
+      "published": "",
+      "title_zh": "泰国拘留缅甸反政府武装指挥官后陷入外交拉锯战",
+      "summary_zh": "被拘留的若开军指挥官被缅甸当局通缉，但拥有捷克共和国的难民身份。"
+    },
+    {
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "link": "",
+      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "published": "",
+      "title_zh": "法拉利老板表示有争议的电动汽车颜色错误",
+      "summary_zh": "当Luce于五月推出时，这个豪华汽车品牌遭到了车迷的强烈反对。"
+    },
+    {
+      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "link": "",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "published": "",
+      "title_zh": "JCB 老板就其挖掘机被出售给俄罗斯的说法向国会议员打电话",
+      "summary_zh": "该公司表示反对俄罗斯在乌克兰发动战争，并按照“法律的文字和精神”行事。"
+    },
+    {
+      "title": "More British universities at risk of going bust, report says",
+      "link": "",
+      "summary": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
+      "published": "",
+      "title_zh": "报告称更多英国大学面临破产风险",
+      "summary_zh": "国家审计署称 44,000 名学生就读于可能在一年内倒闭的院校"
+    },
+    {
+      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+      "link": "",
+      "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say.",
+      "published": "",
+      "title_zh": "美国众议院小组发现，中央情报局干预哈瓦那综合症调查并嘲笑受害者",
+      "summary_zh": "立法者称，中央情报局与卫生官员合谋隐瞒了有关这种神秘疾病的信息。"
+    },
+    {
+      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+      "link": "",
+      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+      "published": "",
+      "title_zh": "阿森纳扳平曼城，VAR出现失误 - 英超小组",
+      "summary_zh": "KMI小组裁定，阿森纳在主场对阵曼城的最后时刻扳平比分的进球应该因对吉安路易吉·多纳鲁马的犯规而被排除在外。"
+    },
+    {
+      "title": "FBI’s ‘Operation Blackout’ nets $17B and busts 370 suspects in historic global sweep",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "有着长期反特朗普记录的奥巴马任命者在没有警告的情况下封锁了美国国际开发署的文件"
+      "title_zh": "FBI 的“停电行动”净赚 17B 美元，并在历史性的全球扫荡中抓获 370 名嫌疑人"
     },
     {
-      "title": "Gorsuch raises a familiar workplace requirement in citizenship debate",
+      "title": "NATO chief responds after Trump threatens to pull US troops from overseas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "戈萨奇在公民身份辩论中提出了熟悉的工作场所要求"
+      "title_zh": "特朗普威胁从海外撤军 北约秘书长回应"
     },
     {
-      "title": "Mamdani’s city office promotes ‘Tax the Rich’ rally as DSA mobilizes across NYC",
+      "title": "Prosecutors say what DC pipe bomb suspect told FBI agents during hourslong interview",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "DSA 在纽约市各地动员，马姆达尼市办公室推动“向富人征税”集会"
+      "title_zh": "检察官透露直流管道炸弹嫌疑人在长达数小时的审讯中对联邦调查局特工所说的话"
     },
     {
-      "title": "Microsoft president sounds alarm over humanity losing control of AI",
+      "title": "Treasury chief explains why the US doesn't need to strike Iranian factories anymore",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Microsoft president sounds alarm over humanity losing control of AI"
+      "title_zh": "财政部长解释为什么美国不再需要袭击伊朗工厂"
     },
     {
-      "title": "Historic neighborhood fights back against tour bus crowds that start at 7 am",
+      "title": "Pelosi urges Dems to 'throw a few punches' under Jeffries' leadership in farewell address",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "历史街区抵制早上 7 点出发的旅游巴士人群"
+      "title_zh": "佩洛西在告别演说中敦促民主党在杰弗里斯的领导下“打几拳”"
     },
     {
-      "title": "Jalen Hurts quietly lawyers up and his NFL future now hangs in the balance",
+      "title": "Mamdani targets ‘terrified’ Musk, Bezos in push for $8B NYC tax hikes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杰伦·赫茨悄悄请律师，他的 NFL 未来现在悬而未决"
+      "title_zh": "Mamdani 的目标是“害怕”的马斯克和贝索斯，推动纽约市增税 80 亿美元"
     },
     {
-      "title": "5 heart attack and stroke red flags may appear decades before an emergency",
+      "title": "Gavin Newsom finally responds to chef's deadly subway beating, faces criticism",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "5 心脏病发作和中风危险信号可能会在紧急情况发生前数十年出现"
+      "title_zh": "加文·纽瑟姆终于对厨师致命的地铁殴打做出回应，面临批评"
     },
     {
-      "title": "North Carolina HOA raises monthly dues to $2,500, sparking foreclosure fears",
+      "title": "Outraged locals in famed neighborhood move to block tour groups from visiting",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "北卡罗来纳州 HOA 将每月会费提高至 2,500 美元，引发止赎担忧"
+      "title_zh": "著名街区的愤怒当地人采取行动阻止旅游团参观"
     },
     {
-      "title": "Pop star files for divorce from her husband after two decades of marriage",
+      "title": "Ella Langley clears up relationship status after being spotted with fellow country star",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "流行歌星在结婚二十年后向丈夫提出离婚"
+      "title_zh": "艾拉·兰利 (Ella Langley) 被发现与乡村明星在一起后澄清了恋爱关系"
     },
     {
-      "title": "See why viral photo of Arch Manning has Texas fans melting down",
+      "title": "ROBERT MAGINNIS:China parked a weapon in orbit, and America's satellites are the target",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "看看为什么阿奇·曼宁的病毒照片让德克萨斯球迷崩溃"
+      "title_zh": "罗伯特·马金尼斯：中国在轨道上停放武器，美国卫星是目标"
     },
     {
-      "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+      "title": "ICE swipes immigration lawyer after her assault claims countered by surveillance video",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗谈判代表表示，他在万斯会谈期间下令美国军舰发动袭击：“立即瞄准”"
+      "title_zh": "移民律师在监控视频反驳她的袭击指控后，ICE 对其进行了严厉打击"
     },
     {
-      "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after subway beating",
+      "title": "GOV BRAD LITTLE:Idaho fixed food stamps. Congress must make other states clean up, too",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "纽瑟姆因在地铁殴打事件13天后处理纽约市厨师被杀事件而受到批评"
+      "title_zh": "布拉德·利特尔州长：爱达荷州固定食品券。国会也必须让其他州进行清理"
     },
     {
-      "title": "British troops digging Cold War-scale trenches, tunnels on Russia's doorstep right now",
+      "title": "Brooklyn lesbian bar called 'dirty capitalists' for asking patrons to buy drinks",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "英国军队正在俄罗斯家门口挖掘冷战规模的战壕和隧道"
+      "title_zh": "布鲁克林女同性恋酒吧因要求顾客购买饮料而被称为“肮脏的资本家”"
     },
     {
-      "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
+      "title": "WATCH:Deputies confront suspect moments before blast and window escape",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普宣布 2009 年胡德堡枪击事件为“恐怖主义行为”，并将死亡人数更新为 14 人"
+      "title_zh": "观看：爆炸和窗户逃逸前，警员们与嫌疑人对峙"
     },
     {
-      "title": "SOUND OFF:Weigh in on socialist NYC mayor's push to hike city's sky-high taxes",
+      "title": "KELLY NINMER:Becoming a foster parent taught me what being pro-life really means",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "声音不对：对社会主义纽约市市长推动提高城市高额税收的看法"
+      "title_zh": "凯莉·宁默：成为一名养父母教会了我反堕胎的真正含义"
     },
     {
-      "title": "Fierce bird of prey ambushes unsuspecting woman in wild midair snack heist",
+      "title": "Brooks Nader lets see-through dress do talking after romance with tennis player rumor",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "凶猛的猛禽伏击毫无戒心的女子，在空中疯狂抢劫零食"
-    },
-    {
-      "title": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "AOC 放弃入主白宫的希望，接替舒默进入参议院"
-    },
-    {
-      "title": "Kate Spade Outlet bags make great gifts — shop totes, crossbodies and more up to 76% off",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "Kate Spade Outlet 包袋是绝佳礼物 — 购物手提包、斜挎包等，最高可享 76% 折扣"
-    },
-    {
-      "title": "Jeremiah Smith and Desmond Howard to be separated as much as possible on Heisman night: report",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "杰里米·史密斯和德斯蒙德·霍华德将在海斯曼之夜尽可能分开：报告"
-    },
-    {
-      "title": "NASA unveils stunning first images from its powerful new space telescope",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国国家航空航天局 (NASA) 公布了其强大的新型太空望远镜拍摄的第一张令人惊叹的图像"
-    },
-    {
-      "title": "House releases short-term bill to avert a holiday government shutdown",
-      "link": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
-      "summary": "",
-      "published": "",
-      "title_zh": "众议院发布短期法案以避免假期政府关闭"
-    },
-    {
-      "title": "AOC’s decision to run for Senate scrambles the left’s 2028 presidential plans",
-      "link": "https://www.nbcnews.com/politics/2028-election/aocs-decision-run-senate-scrambles-lefts-2028-presidential-plans-rcna613499",
-      "summary": "",
-      "published": "",
-      "title_zh": "AOC 竞选参议员的决定打乱了左翼 2028 年总统计划"
-    },
-    {
-      "title": "Longtime Trump aide Steven Cheung leaving White House communications job",
-      "link": "https://www.nbcnews.com/politics/white-house/longtime-trump-aide-steven-cheung-leaving-job-communications-director-rcna613558",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普的长期助手斯蒂芬·张(Stephen Cheung)离开白宫通讯工作"
-    },
-    {
-      "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
-      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
-      "summary": "",
-      "published": "",
-      "title_zh": "《蝙蝠侠：黑暗骑士归来》和《罪恶之城》的创作者弗兰克·米勒去世，享年 69 岁"
-    },
-    {
-      "title": "Inside the battle raging over Michael Jackson’s $3 billion estate",
-      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-jackson-estate-inside-legal-dispute-paris-jackson-john-branca-rcna611379",
-      "summary": "",
-      "published": "",
-      "title_zh": "迈克尔·杰克逊 30 亿美元遗产之争的内幕"
-    },
-    {
-      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, indictment alleges",
-      "link": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516",
-      "summary": "",
-      "published": "",
-      "title_zh": "起诉书称，代表 Megaspeed 工作的中国首席执行官将 Nvidia 人工智能芯片转移到中国"
-    },
-    {
-      "title": "Forget Spotify: AMC A-Listers get their own Wrapped",
-      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/amc-a-listers-wrapped-year-in-movies-rcna613573",
-      "summary": "",
-      "published": "",
-      "title_zh": "忘掉 Spotify：AMC 一线明星都有自己的 Wrapped"
-    },
-    {
-      "title": "Dana White says he called Barack Obama to apologize after UFC fighter insulted former first lady",
-      "link": "https://www.nbcnews.com/politics/white-house/dana-white-says-called-obama-apologize-fighter-insulted-michelle-obama-rcna613591",
-      "summary": "",
-      "published": "",
-      "title_zh": "达纳·怀特 (Dana White) 表示，在 UFC 选手侮辱前第一夫人后，他打电话给巴拉克·奥巴马 (Barack Obama) 道歉"
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "link": "",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "published": "",
-      "title_zh": "极右翼自第二次世界大战以来首次在德国掌权",
-      "summary_zh": "德国总理警告选择党的乌尔里希·西格蒙德成为萨克森-安哈尔特州领导人后将出现“深刻的转折点”。"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "link": "",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "published": "",
-      "title_zh": "微软警告说，世界在人工智能安全方面的时间已经不多了",
-      "summary_zh": "微软总裁布拉德·史密斯表示，世界不应该等到“真正灾难性的事情发生”才采取行动。"
-    },
-    {
-      "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
-      "link": "",
-      "summary": "Mark Carney said he accepted a key defeat of his party in Montreal with \"humility\" after losing a seat to the left-leaning NDP in Monday's special election.",
-      "published": "",
-      "title_zh": "加拿大保守党再次惨败，但卡尼面临警告信号",
-      "summary_zh": "马克·卡尼表示，在周一的特别选举中输给左倾新民主党后，他“谦虚”地接受了他的政党在蒙特利尔的重大失败。"
-    },
-    {
-      "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
-      "link": "",
-      "summary": "Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations.",
-      "published": "",
-      "title_zh": "AOC 暂缓入主白宫的野心，押注于参议院竞选",
-      "summary_zh": "尽管如此，押注参议院仍然是一场赌博，这为了解她的政治盘算提供了一个窗口。"
-    },
-    {
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "link": "",
-      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "published": "",
-      "title_zh": "《蝙蝠侠》和《夜魔侠》漫画作者弗兰克·米勒去世，享年 69 岁",
-      "summary_zh": "米勒的家人在一份声明中表示，他因创作《罪恶之城》和《300勇士》等广受好评的漫画系列而闻名，他死于心血管相关疾病。"
-    },
-    {
-      "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-      "link": "",
-      "summary": "The 12-year-old tiger escaped from a wildlife rehabilitation centre near the southern city of Chennai.",
-      "published": "",
-      "title_zh": "无人机、突击队和山羊：印度追捕逃亡老虎",
-      "summary_zh": "这只 12 岁的老虎从南部城市钦奈附近的野生动物康复中心逃脱。"
-    },
-    {
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "link": "",
-      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-      "published": "",
-      "title_zh": "我们的收入为 290,000 美元——我们的拉锯式婚姻如何帮助我们的事业",
-      "summary_zh": "所谓的“跷跷板婚姻”是指伴侣之间切换谁可以完全专注于自己的工作抱负。"
-    },
-    {
-      "title": "How Selena Gomez fell in love with London while filming Only Murders",
-      "link": "",
-      "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
-      "published": "",
-      "title_zh": "赛琳娜·戈麦斯 (Selena Gomez) 在拍摄《唯一谋杀案》时如何爱上伦敦",
-      "summary_zh": "这位美国女演员以及史蒂夫·马丁和马丁·肖特向 BBC 讲述了在伦敦热浪期间拍摄《大楼里的谋杀案》的情况。"
-    },
-    {
-      "title": "Manchester City say their defence is irrefutable - this is their argument",
-      "link": "",
-      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
-      "published": "",
-      "title_zh": "曼城称他们的防守无可辩驳——这就是他们的论点",
-      "summary_zh": "BBC 体育频道关注曼城的论点，俱乐部准备对英超联赛指控曼城违反 100 多项财务规则的决定提出上诉。"
-    },
-    {
-      "title": "Watch: The harsh reality of life in Syria two years after the fall of Assad",
-      "link": "",
-      "summary": "Middle East correspondent Hugo Bachega visits a family in Syria, two years on from the fall of the Assad regime.",
-      "published": "",
-      "title_zh": "观看：阿萨德倒台两年后叙利亚的严酷生活现实",
-      "summary_zh": "阿萨德政权垮台两年后，中东记者雨果·巴切加探访叙利亚的一个家庭。"
-    },
-    {
-      "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-      "link": "",
-      "summary": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
-      "published": "",
-      "title_zh": "我当时 14 岁。被指控强奸我的男人怎么能成功地辩称我同意发生性关系呢？",
-      "summary_zh": "萨迪说，当一名 30 多岁的男子被允许辩称她同意发生性行为时，法律辜负了她的期望。政府现在表示法律即将改变。"
-    },
-    {
-      "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
-      "link": "",
-      "summary": "The musician was not home at the time of the blaze, according to his representatives.",
-      "published": "",
-      "title_zh": "格莱美获奖歌手詹姆斯·泰勒在马萨诸塞州的家被大火烧毁",
-      "summary_zh": "据音乐家的代表称，火灾发生时这位音乐家并不在家。"
-    },
-    {
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "link": "",
-      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "published": "",
-      "title_zh": "埃塞俄比亚运动员弗雷希沃特·格塞塞在家中被发现身亡",
-      "summary_zh": "20 岁的格塞塞于 2024 年在秘鲁举行的世界 20 岁以下田径锦标赛 3000 米障碍赛中获得铜牌，从而在全国声名鹊起。"
-    },
-    {
-      "title": "Household levy being considered for BBC funding, UK minister confirms",
-      "link": "",
-      "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
-      "published": "",
-      "title_zh": "英国部长证实，英国正在考虑通过家庭征税来资助 BBC",
-      "summary_zh": "这位文化部长表示，唯一被排除的融资选择是“全面商业化”或通过一般税收。"
-    },
-    {
-      "title": "Late PSG equaliser denies Villa stunning win",
-      "link": "",
-      "summary": "Willian Pacho's late goal denies Aston Villa a crucial Champions League win as holders Paris St-Germain survive a huge scare.",
-      "published": "",
-      "title_zh": "巴黎圣日耳曼最后时刻扳平比分，维拉惨败",
-      "summary_zh": "威廉·帕乔最后时刻的进球让阿斯顿维拉无法获得至关重要的欧冠胜利，而卫冕冠军巴黎圣日耳曼却在巨大的恐慌中幸存下来。"
-    },
-    {
-      "title": "Klitschko predicts victory for 'powerhouse' Joshua",
-      "link": "",
-      "summary": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.",
-      "published": "",
-      "title_zh": "克里琴科预测“强者”约书亚将获胜",
-      "summary_zh": "弗拉基米尔·克里琴科支持安东尼·约书亚在周五于卡迪夫举行的备受期待的比赛中击败泰森·富里。"
+      "title_zh": "布鲁克斯·纳德 (Brooks Nader) 与网球运动员传出恋情后，让透明连衣裙说话"
     }
   ]
 }
