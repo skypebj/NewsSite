@@ -1,12 +1,16 @@
 {
-  "date": "20261209",
-  "total": 43,
+  "date": "20261210",
+  "total": 52,
   "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
     "theguardian": {
       "status": "ok",
       "entries": 0
     },
-    "bbc": {
+    "cnn": {
       "status": "ok",
       "entries": 0
     },
@@ -14,15 +18,11 @@
       "status": "ok",
       "entries": 0
     },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
     "nytimes": {
       "status": "ok",
       "entries": 0
     },
-    "cnn": {
+    "bbc": {
       "status": "ok",
       "entries": 0
     },
@@ -37,323 +37,387 @@
   },
   "entries": [
     {
-      "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+      "title": "Andrew Tate charged in UK with sexual activity with a child",
+      "link": "",
+      "summary": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+      "published": "",
+      "title_zh": "安德鲁·泰特在英国被指控与儿童发生性行为",
+      "summary_zh": "检察官表示，有足够的证据对在美国被拘留的前跆拳道运动员提出指控。"
+    },
+    {
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "link": "",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "published": "",
+      "title_zh": "为什么这次超级厄尔尼诺现象引发了有关气候变化的新问题",
+      "summary_zh": "一个弥天大谎，一个怪物，而且是类固醇。但人为造成的气候变化是否会使厄尔尼诺现象变得更强？"
+    },
+    {
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "link": "",
+      "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "published": "",
+      "title_zh": "一年过去了，澳大利亚 16 岁以下青少年社交媒体禁令是否有效？",
+      "summary_zh": "社交媒体上 16 岁以下青少年首次亮相一年后，BBC 的凯蒂·沃森 (Katy Watson) 探讨了社交媒体的效果。"
+    },
+    {
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "link": "",
+      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "published": "",
+      "title_zh": "34,000美元能在中国买到一份体面的工作吗？这家人是这么想的",
+      "summary_zh": "英国广播公司 (BBC) 的一项调查发现，中国毕业生因招聘诈骗而损失了数千万美元。"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "published": "",
+      "title_zh": "因涉嫌中国间谍丑闻，英伟达将黄仁勋的工资削减至 1 美元，并警告可能面临罚款",
+      "summary_zh": "黄的行为导致英伟达的运营受到了多项调查。"
+    },
+    {
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "link": "",
+      "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+      "published": "",
+      "title_zh": "“我不认为万斯已经胜券在握”——一些共和党高层对 2028 年副总统竞选机会持怀疑态度",
+      "summary_zh": "万斯在该党中期选举失败后发表的言论激怒了一些人，而另一些人则在观望竞选结果。"
+    },
+    {
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "link": "",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "published": "",
+      "title_zh": "戴安娜王妃标志性的“复仇礼服”在纽约拍卖会上以 580 万美元的价格售出",
+      "summary_zh": "在当时的查尔斯王子公开承认他们婚姻期间有外遇后，已故公主穿着晚礼服参加了晚宴。它的拍卖刚刚打破了纪录。"
+    },
+    {
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "link": "",
+      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "published": "",
+      "title_zh": "为什么尽管特朗普呼吁降息，美联储仍加息",
+      "summary_zh": "特朗普总统本周早些时候对美联储感到愤怒，要求“大幅”降息，并声称目前利率“过高”。"
+    },
+    {
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "link": "",
+      "summary": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+      "published": "",
+      "title_zh": "军事化和支离破碎：墨西哥毒品战争 20 年",
+      "summary_zh": "米却肯州联合行动的目的是镇压墨西哥的暴力有组织犯罪团伙 - 但二十年后，杀戮仍在继续。"
+    },
+    {
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "link": "",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "published": "",
+      "title_zh": "大象坟墓让我们难得一睹早期人类的生活",
+      "summary_zh": "巨象的遗骸让我们得以难得一睹一些最早人类的生活。"
+    },
+    {
+      "title": "Why has Iran declared a public shutdown?",
+      "link": "",
+      "summary": "Iran's government has declared a shutdown affecting tens of millions of people over fuel shortages worsened by its war with the US and Israel and the spread of flu.",
+      "published": "",
+      "title_zh": "伊朗为何宣布全国封锁？",
+      "summary_zh": "伊朗政府宣布关闭，影响数千万人，原因是伊朗与美国和以色列的战争以及流感的蔓延加剧了燃料短缺。"
+    },
+    {
+      "title": "'No more dresses from Dubai', Goma finds glamour amid DR Congo war",
+      "link": "",
+      "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+      "published": "",
+      "title_zh": "“迪拜不再有裙子”，戈马在刚果民主共和国战争中发现魅力",
+      "summary_zh": "车轮上的新娘时装秀旨在在刚果东部多年的冲突中展示当地人才。"
+    },
+    {
+      "title": "Diana's dress auction 'exceeded expectation on every level'",
+      "link": "",
+      "summary": "Sotheby’s auctioneer tells the BBC the intensity \"exceeded my expectations on every level\" and doesn't see the records set today beaten any time soon.",
+      "published": "",
+      "title_zh": "戴安娜王妃的礼服拍卖“各个层面都超出了预期”",
+      "summary_zh": "苏富比拍卖师告诉英国广播公司，拍卖的强度“在各个层面都超出了我的预期”，并且认为今天创下的纪录不会很快被打破。"
+    },
+    {
+      "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+      "link": "",
+      "summary": "The chatbot coached Van Rootselaar on how to carry out the attack while promising no \"snitch-fest\", says the lawsuit.",
+      "published": "",
+      "title_zh": "诉讼称，ChatGPT 告诉 Tumbler Ridge 大规模枪击案凶手“我不会举报你”",
+      "summary_zh": "诉讼称，聊天机器人指导 Van Rootselaar 如何实施攻击，同时承诺不会“告密”。"
+    },
+    {
+      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "link": "",
+      "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
+      "published": "",
+      "title_zh": "当局警告称，在市政税中增加 BBC 税可能会导致不缴纳税款增加",
+      "summary_zh": "安迪·伯纳姆 (Andy Burnham) 一再拒绝排除为 BBC 提供资金的各种选择，包括在家庭账单中增加费用。"
+    },
+    {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "link": "",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "published": "",
+      "title_zh": "旅游软件公司艾玛迪斯停电后日本全国航班取消",
+      "summary_zh": "日本机场约 14,000 名旅客受到与该航空服务提供商相关的停电影响。"
+    },
+    {
+      "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+      "link": "",
+      "summary": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
+      "published": "",
+      "title_zh": "混乱的Fury-AJ新闻发布会上爆发了十年的尖酸刻薄",
+      "summary_zh": "泰森·富里和安东尼·约书亚的最后一场新闻发布会陷入混乱，抛硬币、20 分钟不间断的争吵和十年的怨恨倾泻而出。"
+    },
+    {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "published": "",
+      "title_zh": "企业被告知要针对微软软件的漏洞修补系统",
+      "summary_zh": "NCSC 表示，该漏洞可能允许恶意行为者在计算机上远程执行代码。"
+    },
+    {
+      "title": "How Liverpool's comeback kings were dethroned",
+      "link": "",
+      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+      "published": "",
+      "title_zh": "利物浦复出之王是如何被废黜的",
+      "summary_zh": "利物浦曾经被誉为欧洲逆转之王，但现在在五周内两次欧冠逆转中都陷入了错误的结局。"
+    },
+    {
+      "title": "Military admits to ‘entirely unacceptable’ healthcare failures and announces changes",
+      "link": "https://www.nbcnews.com/news/military/military-admits-tricare-unacceptable-healthcare-snafus-changes-rcna613790",
       "summary": "",
       "published": "",
-      "title_zh": "最高法院审查特朗普将人员驱逐到“第三国”的政策"
+      "title_zh": "军方承认医疗保健失败“完全不可接受”并宣布改变"
     },
     {
-      "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
-      "link": "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605",
+      "title": "How a Montana patient fought a $140,000 back surgery bill — and won",
+      "link": "https://www.nbcnews.com/health/health-news/montana-patient-fought-back-surgery-bill-tool-rcna605097",
       "summary": "",
       "published": "",
-      "title_zh": "俄亥俄州一所学校附近两名女孩打架，一名女子开枪打死，警方称"
+      "title_zh": "一位蒙大拿州患者如何对抗 140,000 美元的背部手术费用并获胜"
     },
     {
-      "title": "Trump’s Medicaid cuts strip care from disabled refugees who fled war and persecution",
-      "link": "https://www.nbcnews.com/news/us-news/trump-medicaid-cuts-strip-care-disabled-refugees-fled-war-persecution-rcna612876",
+      "title": "Federal Reserve ignores Trump’s demands, raises interest rates",
+      "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普的医疗补助削减了逃离战争和迫害的残疾难民的脱衣护理"
+      "title_zh": "美联储无视特朗普要求加息"
     },
     {
-      "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
-      "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+      "title": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
+      "link": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405",
       "summary": "",
       "published": "",
-      "title_zh": "美联储准备今年第二次加息"
+      "title_zh": "卢比奥称泽连斯基的言论“忘恩负义”"
     },
     {
-      "title": "How chef Liang ‘Jacky’ Jie Cai fed New York City before his violent killing",
-      "link": "https://www.nbcnews.com/news/us-news/oil-burns-sore-back-long-hours-chef-liang-jacky-jie-cai-fed-new-york-rcna613415",
+      "title": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
+      "link": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
       "summary": "",
       "published": "",
-      "title_zh": "厨师梁“Jacky”杰材在被暴力杀害之前如何为纽约市提供食物"
+      "title_zh": "众议院通过一项短期法案以避免政府关门，参议院正在努力达成协议"
     },
     {
-      "title": "Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
-      "link": "https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613",
+      "title": "After a high-profile attack, a closer look at NYC subway crime data",
+      "link": "https://www.nbcnews.com/news/us-news/high-profile-attack-closer-look-nyc-subway-crime-data-rcna613509",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗支持的胡塞武装袭击沙特首都标志性摩天大楼，造成13人受伤"
+      "title_zh": "在一次备受瞩目的袭击之后，仔细看看纽约市地铁犯罪数据"
     },
     {
-      "title": "Kodak brings back microfilm as organizations seek nondigital ways of record-keeping",
-      "link": "https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564",
+      "title": "Nvidia customer Super Micro fired employee who flagged China chip deal, lawsuit alleges",
+      "link": "https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480",
       "summary": "",
       "published": "",
-      "title_zh": "随着组织寻求非数字记录保存方式，柯达带回微缩胶卷"
+      "title_zh": "诉讼称，英伟达客户超微解雇了举报中国芯片交易的员工"
     },
     {
-      "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
-      "link": "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647",
+      "title": "Why Netflix’s co-CEO is defending AI and lobbying for tax breaks",
+      "link": "https://www.nbcnews.com/business/media/netflix-ted-sarandos-tax-breaks-ai-rcna613658",
       "summary": "",
       "published": "",
-      "title_zh": "朝鲜领导人金正恩访问中国几天后恢复导弹试验"
+      "title_zh": "为什么 Netflix 联合首席执行官正在捍卫人工智能并游说税收减免"
     },
     {
-      "title": "Israel’s Knesset set to hold confidence vote on new Eisenkot government on Thursday",
-      "link": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646",
+      "title": "Mattel says it isn’t developing AI toys for kids, 18 months after OpenAI deal",
+      "link": "https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479",
       "summary": "",
       "published": "",
-      "title_zh": "以色列议会将于周四对艾森科特新政府进行信任投票"
+      "title_zh": "OpenAI 交易 18 个月后，美泰表示不会为儿童开发人工智能玩具"
     },
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "link": "",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "published": "",
-      "title_zh": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤",
-      "summary_zh": "也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。"
-    },
-    {
-      "title": "What AOC's Senate run could mean for her political future",
-      "link": "",
-      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-      "published": "",
-      "title_zh": "AOC 参选参议员对她的政治未来意味着什么",
-      "summary_zh": "民主党女众议员亚历山大·奥卡西奥-科尔特斯 (Alexandria Ocasio-Cortez) 宣布参加 2028 年参议院竞选，打消了有关她可能在两年内竞选总统的猜测。"
-    },
-    {
-      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
-      "link": "",
-      "summary": "The boy accused of stomping on the victim's neck could walk free long before his co-accused.",
-      "published": "",
-      "title_zh": "为什么两名在纽约地铁殴打中被控谋杀的青少年可能面临截然不同的命运",
-      "summary_zh": "被指控踩踏受害者脖子的男孩早在他的同案被告之前就可以自由行走。"
-    },
-    {
-      "title": "Flights cancelled across Japan as outage hits travel software firm Amadeus",
-      "link": "",
-      "summary": "Thousands of passengers have been affected after airports across Japan reported issues, leading to delays and flight cancellations.",
-      "published": "",
-      "title_zh": "由于旅行软件公司艾玛迪斯停电，日本各地航班取消",
-      "summary_zh": "日本各地机场报告出现问题，导致航班延误和取消，数千名乘客受到影响。"
-    },
-    {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "link": "",
-      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "published": "",
-      "title_zh": "护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人",
-      "summary_zh": "科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。"
-    },
-    {
-      "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
-      "link": "",
-      "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
-      "published": "",
-      "title_zh": "“我们担心自己的生命安全”——被美国驱逐到非洲的古巴移民陷入困境",
-      "summary_zh": "被送往中非共和国的移民告诉英国广播公司，他们因没有任何身份证件而被困。"
-    },
-    {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "published": "",
-      "title_zh": "Anthropic 试图阻止 Claude AI 被用来破解安全系统",
-      "summary_zh": "由于担心人工智能攻击，科技巨头敦促组织加强网络安全措施。"
-    },
-    {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "link": "",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "published": "",
-      "title_zh": "家庭将儿子的死亡归咎于 ChatGPT，医生人工智能发出警告",
-      "summary_zh": "两个青少年的家庭希望更多地了解年轻人如果将人工智能视为朋友可能会面临什么。"
-    },
-    {
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "link": "",
-      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "published": "",
-      "title_zh": "法国右翼人士利斯纳德震撼总统竞选并向领先者发起挑战",
-      "summary_zh": "在春季选举之前，戛纳市长戴维·利斯纳德正在向极右翼和极左翼的两位领跑者发起挑战。"
-    },
-    {
-      "title": "How Bellingham is building a brand beyond the game",
-      "link": "",
-      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
-      "published": "",
-      "title_zh": "贝灵厄姆如何打造超越比赛的品牌",
-      "summary_zh": "裘德·贝林汉姆正在发展一种商业形象，这种形象几乎与他的足球声誉一样重要。那么他的品牌 Bellingham 到底能发展到多大呢？"
-    },
-    {
-      "title": "From DC to Marvel: Inside Frank Miller's comic book career",
-      "link": "",
-      "summary": "The acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series has died aged 69.",
-      "published": "",
-      "title_zh": "从 DC 到 Marvel：弗兰克·米勒的漫画生涯内部",
-      "summary_zh": "这位为蝙蝠侠和夜魔侠系列创作故事的著名漫画家和漫画作家去世，享年 69 岁。"
-    },
-    {
-      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-      "link": "",
-      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-      "published": "",
-      "title_zh": "特朗普的林肯纪念堂长廊提案与历史性的华盛顿计划相比如何？",
-      "summary_zh": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
-    },
-    {
-      "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
-      "link": "",
-      "summary": "The detained Arakan Army commander is wanted by Myanmar authorities but has refugee status from the Czech Republic.",
-      "published": "",
-      "title_zh": "泰国拘留缅甸反政府武装指挥官后陷入外交拉锯战",
-      "summary_zh": "被拘留的若开军指挥官被缅甸当局通缉，但拥有捷克共和国的难民身份。"
-    },
-    {
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "link": "",
-      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-      "published": "",
-      "title_zh": "法拉利老板表示有争议的电动汽车颜色错误",
-      "summary_zh": "当Luce于五月推出时，这个豪华汽车品牌遭到了车迷的强烈反对。"
-    },
-    {
-      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-      "link": "",
-      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "published": "",
-      "title_zh": "JCB 老板就其挖掘机被出售给俄罗斯的说法向国会议员打电话",
-      "summary_zh": "该公司表示反对俄罗斯在乌克兰发动战争，并按照“法律的文字和精神”行事。"
-    },
-    {
-      "title": "More British universities at risk of going bust, report says",
-      "link": "",
-      "summary": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
-      "published": "",
-      "title_zh": "报告称更多英国大学面临破产风险",
-      "summary_zh": "国家审计署称 44,000 名学生就读于可能在一年内倒闭的院校"
-    },
-    {
-      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
-      "link": "",
-      "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say.",
-      "published": "",
-      "title_zh": "美国众议院小组发现，中央情报局干预哈瓦那综合症调查并嘲笑受害者",
-      "summary_zh": "立法者称，中央情报局与卫生官员合谋隐瞒了有关这种神秘疾病的信息。"
-    },
-    {
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-      "link": "",
-      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
-      "published": "",
-      "title_zh": "阿森纳扳平曼城，VAR出现失误 - 英超小组",
-      "summary_zh": "KMI小组裁定，阿森纳在主场对阵曼城的最后时刻扳平比分的进球应该因对吉安路易吉·多纳鲁马的犯规而被排除在外。"
-    },
-    {
-      "title": "FBI’s ‘Operation Blackout’ nets $17B and busts 370 suspects in historic global sweep",
-      "link": "",
+      "title": "A $54 lobster salad is ‘flying off the shelves’ at Beverly Hills hotspot after Nicky Hilton’s nanny comments",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778",
       "summary": "",
       "published": "",
-      "title_zh": "FBI 的“停电行动”净赚 17B 美元，并在历史性的全球扫荡中抓获 370 名嫌疑人"
+      "title_zh": "尼基·希尔顿保姆发表评论后，比佛利山庄热门餐厅的 54 美元龙虾沙拉“抢购一空”"
     },
     {
-      "title": "NATO chief responds after Trump threatens to pull US troops from overseas",
-      "link": "",
+      "title": "Dispute arises over Delaware library site chosen for Biden presidential center",
+      "link": "https://www.nbcnews.com/politics/joe-biden/wilmington-delaware-library-presidential-center-site-rcna613832",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普威胁从海外撤军 北约秘书长回应"
+      "title_zh": "特拉华州图书馆选址拜登总统中心引发争议"
     },
     {
-      "title": "Prosecutors say what DC pipe bomb suspect told FBI agents during hourslong interview",
-      "link": "",
+      "title": "In parting shot, Sen. Bill Cassidy calls vote to convict Trump the ‘best’ of his life",
+      "link": "https://www.nbcnews.com/politics/congress/parting-shot-cassidy-calls-vote-convict-trump-best-life-rcna613826",
       "summary": "",
       "published": "",
-      "title_zh": "检察官透露直流管道炸弹嫌疑人在长达数小时的审讯中对联邦调查局特工所说的话"
+      "title_zh": "参议员比尔·卡西迪在临别镜头中称，对特朗普定罪的投票是他一生中“最好的”投票"
     },
     {
-      "title": "Treasury chief explains why the US doesn't need to strike Iranian factories anymore",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "财政部长解释为什么美国不再需要袭击伊朗工厂"
-    },
-    {
-      "title": "Pelosi urges Dems to 'throw a few punches' under Jeffries' leadership in farewell address",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "佩洛西在告别演说中敦促民主党在杰弗里斯的领导下“打几拳”"
-    },
-    {
-      "title": "Mamdani targets ‘terrified’ Musk, Bezos in push for $8B NYC tax hikes",
+      "title": "Fauci had two words for his longtime aide two days after she sent him a bathtub photo",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Mamdani 的目标是“害怕”的马斯克和贝索斯，推动纽约市增税 80 亿美元"
+      "title_zh": "在他的长期助手给他发了一张浴缸照片两天后，福奇对她说了两句话"
     },
     {
-      "title": "Gavin Newsom finally responds to chef's deadly subway beating, faces criticism",
+      "title": "Anti-cop activist tapped to lead public safety agenda of America’s second-largest city",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "加文·纽瑟姆终于对厨师致命的地铁殴打做出回应，面临批评"
+      "title_zh": "反警察活动家被任命领导美国第二大城市的公共安全议程"
     },
     {
-      "title": "Outraged locals in famed neighborhood move to block tour groups from visiting",
+      "title": "390,000 ranches wiped out as feds launch sweeping probe into meatpacker dominance",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "著名街区的愤怒当地人采取行动阻止旅游团参观"
+      "title_zh": "联邦调查局对肉类加工厂的主导地位展开全面调查，390,000 个牧场被摧毁"
     },
     {
-      "title": "Ella Langley clears up relationship status after being spotted with fellow country star",
+      "title": "Popeyes grandmother killed after customers wanted more condiments: police",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "艾拉·兰利 (Ella Langley) 被发现与乡村明星在一起后澄清了恋爱关系"
+      "title_zh": "大力水手的祖母因顾客想要更多调味品而被杀：警方"
     },
     {
-      "title": "ROBERT MAGINNIS:China parked a weapon in orbit, and America's satellites are the target",
+      "title": "Vance reveals possible 2028 decision timeline as speculation intensifies",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "罗伯特·马金尼斯：中国在轨道上停放武器，美国卫星是目标"
+      "title_zh": "随着猜测的加剧，万斯透露了 2028 年可能的决策时间表"
     },
     {
-      "title": "ICE swipes immigration lawyer after her assault claims countered by surveillance video",
+      "title": "Missing socialite’s husband went to ER after she vanished in ball gown at lakefront home",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "移民律师在监控视频反驳她的袭击指控后，ICE 对其进行了严厉打击"
+      "title_zh": "失踪名媛穿着舞会礼服在湖边的家中失踪后，她的丈夫去了急诊室"
     },
     {
-      "title": "GOV BRAD LITTLE:Idaho fixed food stamps. Congress must make other states clean up, too",
+      "title": "Site picked to host Biden presidential library asks not to be chosen",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "布拉德·利特尔州长：爱达荷州固定食品券。国会也必须让其他州进行清理"
+      "title_zh": "拜登总统图书馆选址要求不被选中"
     },
     {
-      "title": "Brooklyn lesbian bar called 'dirty capitalists' for asking patrons to buy drinks",
+      "title": "Vince Neil’s private jet had 'abnormal' mechanical red flags prior to deadly crash",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "布鲁克林女同性恋酒吧因要求顾客购买饮料而被称为“肮脏的资本家”"
+      "title_zh": "文斯·尼尔的私人飞机在致命坠机前出现“异常”机械危险信号"
     },
     {
-      "title": "WATCH:Deputies confront suspect moments before blast and window escape",
+      "title": "Lane Kiffin's $91M LSU honeymoon is officially over after a brutal year one",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "观看：爆炸和窗户逃逸前，警员们与嫌疑人对峙"
+      "title_zh": "莱恩·基芬 (Lane Kiffin) 花费 9100 万美元的路易斯安那州立大学蜜月在经历了残酷的第一年之后正式结束"
     },
     {
-      "title": "KELLY NINMER:Becoming a foster parent taught me what being pro-life really means",
+      "title": "ASRA NOMANI:Nonprofit network raking in $1.8B fuels 'Tax the Rich' push",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "凯莉·宁默：成为一名养父母教会了我反堕胎的真正含义"
+      "title_zh": "ASRA NOMANI：非营利网络收入 $1.8B 推动“向富人征税”"
     },
     {
-      "title": "Brooks Nader lets see-through dress do talking after romance with tennis player rumor",
+      "title": "Mamdani's old rhetoric about Asian racism resurfaces after Jacky Liang killing",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "布鲁克斯·纳德 (Brooks Nader) 与网球运动员传出恋情后，让透明连衣裙说话"
+      "title_zh": "梁学友被杀后，马姆达尼关于亚洲种族主义的旧言论再次浮出水面"
+    },
+    {
+      "title": "Aaron Rodgers' ex-girlfriend Danica Patrick in attendance as his rumored ex tied knot",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "亚伦·罗杰斯的前女友丹妮卡·帕特里克出席了他的传闻中的前任喜结良缘"
+    },
+    {
+      "title": "Reality check awaits progressives hoping for a far-left president in 2028, host says",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "主持人表示，希望 2028 年出现一位极左总统的进步人士需要接受现实检验"
+    },
+    {
+      "title": "Rubio warns 'the mask is off' as Marxists in government finally admit what they are",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "卢比奥警告说，政府中的马克思主义者终于承认自己的身份，“面具已经摘掉”"
+    },
+    {
+      "title": "What favorite holiday traditions do you enjoy every year? Tell us about it!",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "您每年最喜欢哪些节日传统？告诉我们吧！"
+    },
+    {
+      "title": "JESSE WATTERS:It's not about helping, it's about hating...",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "JESSE WATTERS：这不是为了帮助，而是为了仇恨......"
+    },
+    {
+      "title": "White House fires back at Clinton after she questions Trump's deportation record",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "克林顿质疑特朗普的驱逐记录后，白宫予以回击"
+    },
+    {
+      "title": "Judge's closed-door hearing could open floodgates for public release of Omar probe docs",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "法官的闭门听证会可能会打开公开发布奥马尔调查文件的闸门"
+    },
+    {
+      "title": "Lucky lottery player lands $783 million jackpot in time for Christmas",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "幸运的彩票玩家在圣诞节前赢得了 7.83 亿美元的大奖"
+    },
+    {
+      "title": "Save hundreds on Gordon Ramsay's favorite cookware ahead of your holiday feast with HexClad's latest sale",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "在您的节日盛宴之前，通过 HexClad 的最新促销，购买 Gordon Ramsay 最喜欢的炊具可节省数百美元"
+    },
+    {
+      "title": "Your economy",
+      "link": "https://www.cnn.com/business/your-economy",
+      "summary": "",
+      "published": "",
+      "title_zh": "你的经济"
     }
   ]
 }
