@@ -1,28 +1,8 @@
 {
-  "date": "20261211",
+  "date": "20261212",
   "total": 47,
   "sources": {
-    "fox": {
-      "status": "ok",
-      "entries": 0
-    },
-    "cnn": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
     "theguardian": {
-      "status": "ok",
-      "entries": 0
-    },
-    "reuters": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -30,359 +10,377 @@
       "status": "ok",
       "entries": 0
     },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
     "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
       "status": "ok",
       "entries": 0
     }
   },
   "entries": [
     {
-      "title": "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards’ top honor",
+      "title": "Judge rejects claim teen suspect sparked deadly subway attack as calls for justice grow",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "马可·卢比奥在接受爱国者奖最高荣誉的同时传递了强有力的爱国信息"
+      "title_zh": "随着正义呼声日益高涨，法官驳回青少年嫌疑人引发致命地铁袭击的指控"
     },
     {
-      "title": "Michelle Obama explains why youth burglarize homes: 'None of this belongs to me'",
+      "title": "President Trump's executive order gives federal workers an early Christmas gift",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "米歇尔·奥巴马解释了年轻人入室盗窃的原因：“这一切都不属于我”"
+      "title_zh": "特朗普总统的行政命令提前给联邦工作人员一份圣诞礼物"
     },
     {
-      "title": "Natural Ozempic alternative sparks weight loss without side effects, research finds",
+      "title": "Armed bystander hailed as a hero after stopping gunman in deadly Milwaukee shooting",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "研究发现天然臭氧替代品可减肥且无副作用"
+      "title_zh": "密尔沃基致命枪击事件中，武装旁观者阻止枪手后被誉为英雄"
     },
     {
-      "title": "Sophie Cunningham shares her dad's reaction to her topless picture in Maxim cover shoot",
+      "title": "Jelly Roll makes tearful health confession: ‘Absolutely disgusted’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "索菲·坎宁安 (Sophie Cunningham) 分享了她父亲对她在《Maxim》封面拍摄中裸照的反应"
+      "title_zh": "Jelly Roll含泪承认健康：“绝对恶心”"
     },
     {
-      "title": "Federal agents track down mother and daughter accused of $100M fraud scheme",
+      "title": "Congressman likens government shutdown funding stunt to teenage prank",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "联邦特工追查被指控 1 亿美元欺诈计划的母女"
+      "title_zh": "国会议员将政府关闭资助噱头比作青少年恶作剧"
     },
     {
-      "title": "Hall of Famer's child accused of torturing pets, ordered to surrender French bulldogs",
+      "title": "Cuban regime turns to Trump for 'safe passage,' official says, amid US intervention threat",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "名人堂成员的孩子被指控虐待宠物，被勒令交出法国斗牛犬"
+      "title_zh": "官员称，在美国干预威胁下，古巴政权向特朗普寻求“安全通道”"
     },
     {
-      "title": "Missing Arkansas socialite Linda Beall found dead, husband charged with murder",
+      "title": "BOBBY BURACK:Super Bowl race might already be down to just two real contenders",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Missing Arkansas socialite Linda Beall found dead, husband charged with murder"
+      "title_zh": "鲍比·布拉克：超级碗比赛可能已经只剩下两个真正的竞争者"
     },
     {
-      "title": "Saudi crown prince pulls out of Miami gathering as wave of attacks rocks the kingdom",
+      "title": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "沙特王储退出迈阿密集会，袭击浪潮震撼沙特王国"
+      "title_zh": "世界著名的“蓝色区域”可能正在消失，研究人员将其归咎于三个变化"
     },
     {
-      "title": "Republicans break ranks to help Democrats pass fourth Iran War Powers resolution",
+      "title": "Denise Richards admits she’s hunting for ‘friends with benefits’ amid messy divorce",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "共和党打破常规，帮助民主党通过第四项伊朗战争权力决议"
+      "title_zh": "丹尼斯·理查兹承认，在混乱的离婚过程中，她正在寻找“有好处的朋友”"
     },
     {
-      "title": "John Wayne’s son shares where he wants ousted airport statue moved",
+      "title": "Mamdani brushes off 2028 chatter as allies reportedly hunt for a legal workaround",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "John Wayne’s son shares where he wants ousted airport statue moved"
+      "title_zh": "Mamdani 对 2028 年的讨论不予理睬，据报道盟友正在寻找法律解决办法"
     },
     {
-      "title": "Ella Langley goes viral again for her unconventional approach to clearing leaves",
+      "title": "Costco shoppers snatching up new bakery item as soon as it's put out for sale",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "艾拉·兰利（Ella Langley）因其非常规的清理树叶方法再次走红"
+      "title_zh": "Costco 的新烘焙产品一上市就被顾客抢购一空"
     },
     {
-      "title": "Passengers hold bathroom door shut for hours as smoke fills the cabin",
+      "title": "‘Shut it down,’ sheriff demands after child murderer allegedly kills nurse in prison",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Passengers hold bathroom door shut for hours as smoke fills the cabin"
+      "title_zh": "据称儿童凶手在监狱中杀害护士后，治安官要求“关闭它”"
     },
     {
-      "title": "Brittney Griner admits facing Sophie Cunningham is 'annoying as crap'",
+      "title": "‘Panicked aide’ and Secret Service end Biden’s impromptu train chat with reporter",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "布兰妮·格林纳承认面对索菲·坎宁安“很烦人”"
+      "title_zh": "“惊慌失措的助手”和特勤局结束了拜登与记者的即兴火车聊天"
     },
     {
-      "title": "'Ruthless' takes on Mayor Mamdani's big tax-the-rich pitch and socialist logic",
+      "title": "Iran's alleged murder plot could follow the ex-Trump adviser straight into prison",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《无情》挑战了马姆达尼市长向富人征税的大话和社会主义逻辑"
+      "title_zh": "伊朗涉嫌谋杀阴谋可能会导致前特朗普顾问直接入狱"
     },
     {
-      "title": "Officer who prayed with man in crisis gets an emotional surprise at Patriot Awards",
+      "title": "WEIGH IN:After celebrity passport hack, is your personal info safe?",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "与危机中的男子一起祈祷的警官在爱国者奖上获得了情感上的惊喜"
+      "title_zh": "权衡：名人护照被盗后，您的个人信息安全吗？"
     },
     {
-      "title": "Hannity sets the stage for the 2026 Patriot Awards",
+      "title": "'GUTFELD!':There could be something bigger happening…",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Hannity 为 2026 年爱国者奖奠定基础"
+      "title_zh": "“GUTFELD！”：可能会有更大的事情发生……"
     },
     {
-      "title": "Stephen A. Smith threatens to leave New York City in heated rant targeting Mamdani",
+      "title": "Luigi Mangione thrown in solitary after alleged smuggling attempt, report claims",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "史蒂芬·A·史密斯 (Stephen A. Smith) 威胁要离开纽约，对马姆达尼 (Mamdani) 进行激烈咆哮"
+      "title_zh": "报告称，路易吉·曼吉奥内 (Luigi Mangione) 因涉嫌走私未遂而被单独监禁"
     },
     {
-      "title": "Gifts for men who say they don't want anything (but really do)",
+      "title": "Amazon's best weekend deals: Save $100 on the latest Apple Watch, a $160 50-inch TV and more",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "送给那些声称不想要任何东西（但实际上想要任何东西）的男士的礼物"
+      "title_zh": "亚马逊周末最佳优惠：购买最新款 Apple Watch、售价 160 美元的 50 英寸电视等可节省 100 美元"
     },
     {
-      "title": "Patriot Awards honor two Utah students carrying on Charlie Kirk’s legacy",
+      "title": "Manager keeps his composure as customer loses her cool in viral video",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "爱国者奖授予两名继承查理·柯克遗产的犹他州学生"
+      "title_zh": "当顾客在病毒视频中失去冷静时，经理保持镇定"
     },
     {
-      "title": "Watch: Impact 'very real', says security analyst who says he exploited flaws",
+      "title": "Georgia great Buck Belue resigns as Heisman voter, calls process 'rigged'",
       "link": "",
-      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-      "published": "",
-      "title_zh": "观察：安全分析师表示，影响“非常真实”，他说他利用了漏洞",
-      "summary_zh": "网络安全分析师 Eaton Zveare 在 BBC 的 Today 节目中解释了他所说的发现。"
-    },
-    {
-      "title": "Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81",
-      "link": "",
-      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-      "published": "",
-      "title_zh": "观看：美国派歌手 Don McLean 职业生涯的关键时刻，81 岁去世",
-      "summary_zh": "美国民谣歌手唐·麦克莱恩 (Don McLean) 去世，享年 81 岁，他的歌曲包括 1971 年的热门歌曲《美国派》(American Pie)。"
-    },
-    {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "published": "",
-      "title_zh": "印度-孟加拉国水资源条约即将到期，目前尚未达成任何协议",
-      "summary_zh": "孟加拉国指责印度拖延本周到期的水资源共享条约的续签谈判。"
-    },
-    {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "link": "",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "published": "",
-      "title_zh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗",
-      "summary_zh": "美国总统邀请加迪·艾森科特在以色列新政府在驱逐本杰明·内塔尼亚胡后就职之际访问白宫。"
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "published": "",
-      "title_zh": "加迪·艾森科特 (Gadi Eisenkot) 成为以色列新总理 — — 他将如何改变这个国家？",
-      "summary_zh": "这位前军事首长领导了以色列历史上最多元化的联盟，将本杰明·内塔尼亚胡赶下台。"
-    },
-    {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "link": "",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "published": "",
-      "title_zh": "“我们不需要懦弱的公众人物”：敦促中国名人谴责纽约厨师被杀事件",
-      "summary_zh": "中国社交媒体用户希望名人为梁洁才发声，否则将面临中国利润丰厚的市场的制裁。"
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "link": "",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "published": "",
-      "title_zh": "随着军事征召的加剧，厄立特里亚人逃往山区",
-      "summary_zh": "当局正在加倍加大征兵力度——目标对象是辍学者和70多岁的人。"
-    },
-    {
-      "title": "What to know about the new US ban on popular hemp products",
-      "link": "",
-      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-      "published": "",
-      "title_zh": "关于美国对流行大麻产品的新禁令需要了解什么",
-      "summary_zh": "随着新的大麻禁令生效，全国范围内的软糖、饮料和电子烟将被下架。"
-    },
-    {
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "link": "",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-      "published": "",
-      "title_zh": "谁是《时代》年度人物达里奥·阿莫代？",
-      "summary_zh": "人工智能所取得的进步引发了人们对这项技术越来越多的担忧。"
-    },
-    {
-      "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
-      "link": "",
-      "summary": "The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape.",
-      "published": "",
-      "title_zh": "Justice：“我们为 GTA 6 制作的音乐比我们之前所有专辑的总和还要多”",
-      "summary_zh": "法国电子二人组表示 Dire Straits 和迈阿密风云帮助塑造了游戏的声音景观。"
-    },
-    {
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "link": "",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "published": "",
-      "title_zh": "美国封锁导致古巴人的心理健康状况濒临崩溃",
-      "summary_zh": "特朗普政府对古巴的“极限施压”政策加剧了本已严峻的能源危机。"
-    },
-    {
-      "title": "Should you always go to work socials?",
-      "link": "",
-      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-      "published": "",
-      "title_zh": "你应该经常参加工作社交活动吗？",
-      "summary_zh": "无论是非正式的饮料或膳食，还是有组织的工作社交或圣诞聚会，在工作之外与同事共度时光可能会产生意见分歧。"
-    },
-    {
-      "title": "Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?",
-      "link": "",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
-      "published": "",
-      "title_zh": "每周测验：戴安娜王妃的“复仇礼服”在拍卖会上卖了多少钱？",
-      "summary_zh": "过去7天里，你对世界上发生的事情有多少关注？"
-    },
-    {
-      "title": "Watch: Thomas Markle pleads not guilty at LA court",
-      "link": "",
-      "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-      "published": "",
-      "title_zh": "观看：托马斯·马克尔在洛杉矶法庭不认罪",
-      "summary_zh": "当苏塞克斯公爵夫人梅根的父亲因持有儿童性虐待图片而出庭受审时，BBC 的 Shaimaa Khalil 也在场。"
-    },
-    {
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "link": "",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-      "published": "",
-      "title_zh": "安东尼·艾博尼斯 (Anthony Albanese) 在备受瞩目的网络攻击后向澳大利亚人保证",
-      "summary_zh": "澳大利亚总理表示，他将在迈阿密举行的 G20 峰会上向科技领导人提出这个问题。"
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "link": "",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "published": "",
-      "title_zh": "黄仁勋表示，由于走私问题，英伟达将彻底改革芯片销售模式",
-      "summary_zh": "就在黄仁勋向美国议员发表上述言论的几天前，他承认该公司的人工智能芯片被走私到中国，引发了人们对国家安全的担忧。"
-    },
-    {
-      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-      "link": "",
-      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
-      "published": "",
-      "title_zh": "巴基斯坦警方称，冒充曲棍球运动员申请美国签证的男子承认从未打过曲棍球",
-      "summary_zh": "巴基斯坦警方逮捕了六名男子，称他们冒充曲棍球队前往美国，但在透露他们对这项运动知之甚少后遭到了轰动。"
-    },
-    {
-      "title": "Chris Mason: Five big moments for UK PM before Christmas break",
-      "link": "",
-      "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.",
-      "published": "",
-      "title_zh": "克里斯·梅森：圣诞假期前英国首相的五个重要时刻",
-      "summary_zh": "BBC 争端、曼城会议和社会关怀是安迪·伯纳姆下周面临的未解决问题。"
-    },
-    {
-      "title": "207, 77 or 42? Calculating how many points Man City could be deducted",
-      "link": "",
-      "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.",
-      "published": "",
-      "title_zh": "207、77 还是 42？计算曼城可以被扣多少分",
-      "summary_zh": "如果曼城对违反利润和可持续发展规则的上诉失败，他们可能会面临什么样的惩罚。"
-    },
-    {
-      "title": "Gadi Eisenkot’s next task: repairing ties with the U.S.",
-      "link": "https://www.nbcnews.com/politics/national-security/new-israeli-leader-expected-try-repair-countrys-image-us-rcna612191",
       "summary": "",
       "published": "",
-      "title_zh": "加迪·艾森科特的下一个任务：修复与美国的关系"
+      "title_zh": "佐治亚州伟大的巴克·贝卢辞去海斯曼选民职务，称选举过程“被操纵”"
     },
     {
-      "title": "‘Counterintelligence catastrophe’: Jensen Huang criticized by lawmakers after latest testimony",
-      "link": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005",
-      "summary": "",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
       "published": "",
-      "title_zh": "“反情报灾难”：黄仁勋在最新证词后受到立法者批评"
+      "title_zh": "密尔沃基清真寺“针对穆斯林社区的针对性袭击”造成一人死亡",
+      "summary_zh": "这名 19 岁嫌疑人被一名武装人员开枪打死，他身穿带有纳粹标志的防弹衣。"
     },
     {
-      "title": "Stocks tank after Fed hikes rates and signals more are on the way",
-      "link": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
-      "summary": "",
+      "title": "Move over, James Bond: Canada finally gets its own real-life spies",
+      "link": "",
+      "summary": "Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.",
       "published": "",
-      "title_zh": "美联储加息并发出更多信号即将加息后，股市下跌"
+      "title_zh": "詹姆斯·邦德，让开：加拿大终于有了自己的现实生活间谍",
+      "summary_zh": "到目前为止，加拿大是七国集团中唯一没有专门的外国情报机构的国家。"
     },
     {
-      "title": "Federal hemp ban induces high anxiety, sleepless nights among CBD users",
-      "link": "https://www.nbcnews.com/health/health-news/hemp-ban-cbd-thc-anxiety-sleep-pain-rcna613913",
-      "summary": "",
+      "title": "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished",
+      "link": "",
+      "summary": "Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.",
       "published": "",
-      "title_zh": "联邦大麻禁令导致 CBD 用户高度焦虑、失眠"
+      "title_zh": "这位杀手精神科医生通过冒充女儿越狱。然后她就消失了",
+      "summary_zh": "杰西卡·兰奇尼 (Jessica Lancini) 因谋杀丈夫而入狱 30 年，自周日以来一直在逃。"
     },
     {
-      "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
-      "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781",
-      "summary": "",
+      "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+      "link": "",
+      "summary": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
       "published": "",
-      "title_zh": "青少年被指控煽动厨师造成纽约地铁致命袭击，审判被推迟"
+      "title_zh": "约书亚击败富里，虎头蛇尾的对决以嘲笑结束",
+      "summary_zh": "在卡迪夫一个虎头蛇尾的夜晚，安东尼·约书亚击败了被压制的泰森·富里，成为三届重量级世界冠军。"
     },
     {
-      "title": "Punch the monkey, who gained global fame for cuddling orangutan stuffie, dies at 1",
-      "link": "https://www.nbcnews.com/world/japan/punch-monkey-gained-global-fame-cuddling-orangutan-stuffie-dies-1-rcna614036",
-      "summary": "",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "link": "",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
       "published": "",
-      "title_zh": "因拥抱猩猩玩偶而闻名全球的“拳打猴”去世，享年 1 岁"
+      "title_zh": "参议院通过拨款法案以避免美国政府关门",
+      "summary_zh": "参议院投票支持众议院已通过的支出法案，并将该法案发送给特朗普总统。"
     },
     {
-      "title": "Celebrity casting is making audiences question whether Broadway still ‘means something’",
-      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/reality-stars-can-bring-big-business-broadway-not-everyone-applauding-rcna613478",
-      "summary": "",
+      "title": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+      "link": "",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
       "published": "",
-      "title_zh": "名人选角让观众质疑百老汇是否仍然“有意义”"
+      "title_zh": "30 岁以下的 Stray Kids 表示，在韩国流行音乐领域呆了 9 年，我们感觉自己真的老了",
+      "summary_zh": "BBC 与八人小组坐下来讨论从排行榜冠军到迫在眉睫的义务兵役的所有事情。"
     },
     {
-      "title": "Chinese hackers use AI to target 290 organizations globally, cybersecurity firm says",
-      "link": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896",
-      "summary": "",
+      "title": "Why is India’s Modi visiting Canada for the first time in a decade?",
+      "link": "",
+      "summary": "The BBC’s Nadine Yousif spoke to supporters and protesters in Toronto where the Indian prime minister held a rally on Friday.",
       "published": "",
-      "title_zh": "网络安全公司称，中国黑客利用人工智能攻击全球 290 个组织"
+      "title_zh": "印度莫迪为何十年来首次访问加拿大？",
+      "summary_zh": "英国广播公司 (BBC) 的纳丁·优素福 (Nadine Yousif) 向多伦多的支持者和抗议者发表讲话，印度总理周五在多伦多举行了集会。"
     },
     {
-      "title": "Don McLean, ‘American Pie’ singer-songwriter, dies at 81",
-      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/don-mclean-wrote-masterpiece-eulogy-american-pie-dies-81-rcna613972",
+      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+      "link": "",
+      "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+      "published": "",
+      "title_zh": "Lyse Doucet：被赶下台并反对的内塔尼亚胡已经在谋划复出",
+      "summary_zh": "英国广播公司首席国际记者写道，在从政数十年后，“我们不辞职，我们战斗”的口号仍然定义了他的时代精神。"
+    },
+    {
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "link": "",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "published": "",
+      "title_zh": "尼日利亚的“服从”运动能否再次将网络能量转化为政治权力？",
+      "summary_zh": "彼得·奥比 (Peter Obi) 竞选总统时，运动支离破碎，国家面临经济压力。"
+    },
+    {
+      "title": "We said goodbye to our brothers and never saw them alive again",
+      "link": "",
+      "summary": "Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.",
+      "published": "",
+      "title_zh": "我们告别了我们的兄弟，再也没有见过他们活着",
+      "summary_zh": "十七人被爱尔兰共和军绑架、谋杀和秘密埋葬，但几十年过去了，他们的尸体仍未找到——时间已经不多了。"
+    },
+    {
+      "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+      "link": "",
+      "summary": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.",
+      "published": "",
+      "title_zh": "我尝试在 10 周内将我的生理年龄降低 10 岁 - 方法如下",
+      "summary_zh": "跟随英国广播公司 (BBC) 的克洛伊·海沃德 (Chloe Hayward) 一起了解她是否可以破解衰老过程。"
+    },
+    {
+      "title": "The 72-metre scroll that tells the story of an entire Indian epic",
+      "link": "",
+      "summary": "A 72m Mahabharata scroll, with 68 miniature paintings, offers a rare glimpse into India's storytelling traditions of the 18th century.",
+      "published": "",
+      "title_zh": "72米长的卷轴讲述了整部印度史诗的故事",
+      "summary_zh": "72m 长的《摩诃婆罗多》卷轴包含 68 幅微型画，让您得以难得一睹 18 世纪印度讲故事的传统。"
+    },
+    {
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "link": "",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "published": "",
+      "title_zh": "儿童获准保留在德国森林中发现的价值 28,000 欧元的金首饰",
+      "summary_zh": "五月份，孩子们发现这些珠宝藏在一个用两个塑料袋包裹的玻璃罐里。"
+    },
+    {
+      "title": "Clash over decision to film YouTuber MrBeast's game show in Rome's Colosseum",
+      "link": "",
+      "summary": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
+      "published": "",
+      "title_zh": "因决定在罗马斗兽场拍摄 YouTuber MrBeast 的游戏节目而发生冲突",
+      "summary_zh": "YouTuber MrBeast 的最新游戏节目将让参与者在古罗马圆形剧场进行比赛。"
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "published": "",
+      "title_zh": "泽伦斯基谴责俄罗斯对公共汽车的“疯狂”袭击，乌克兰袭击造成29人死亡",
+      "summary_zh": "基辅发生汽车爆炸，三名乌克兰高级军事人员身亡，一座城市的公交车罢工造成至少 25 人死亡"
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "link": "",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "published": "",
+      "title_zh": "基辅汽车炸弹袭击造成乌克兰军事首长死亡",
+      "summary_zh": "据乌克兰记者丹·约翰逊报道，基辅发生的这起明显有针对性的袭击造成四人死亡。"
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "link": "",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "published": "",
+      "title_zh": "热带气旋袭击马尔代夫并引发斯里兰卡洪水",
+      "summary_zh": "马尔代夫在飓风“卡尼”到来之前宣布进入国家灾难状态。"
+    },
+    {
+      "title": "Joshua beats Fury as Cardiff superfight ends in boos",
+      "link": "",
+      "summary": "Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.",
+      "published": "",
+      "title_zh": "约书亚击败富里，卡迪夫超级战以嘘声结束",
+      "summary_zh": "在卡迪夫的一个虎头蛇尾的夜晚，安东尼·约书亚击败了被压制的泰森·富里，成为三届重量级世界冠军，英国拳击界的现代竞争以一片嘲笑声结束。"
+    },
+    {
+      "title": "One dead after shooter bearing swastika targets mosque in Milwaukee",
+      "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
       "summary": "",
       "published": "",
-      "title_zh": "《美国派》创作歌手唐·麦克莱恩去世，享年 81 岁"
+      "title_zh": "持纳粹十字记号的枪手袭击密尔沃基清真寺，造成一人死亡"
+    },
+    {
+      "title": "Authorities investigating white nationalist note attributed to mosque shooter",
+      "link": "https://www.nbcnews.com/news/crime-courts/investigators-probing-white-nationalist-screed-attributed-milwaukee-mo-rcna614158",
+      "summary": "",
+      "published": "",
+      "title_zh": "当局正在调查清真寺枪手所写的白人民族主义笔记"
+    },
+    {
+      "title": "Senate votes to avert a shutdown, sending a short-term funding bill to Trump",
+      "link": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+      "summary": "",
+      "published": "",
+      "title_zh": "参议院投票避免政府关门，向特朗普发送短期融资法案"
+    },
+    {
+      "title": "‘Never seen this before’: Cyberattacks expected to get worse",
+      "link": "https://www.nbcnews.com/politics/national-security/never-seen-cyberattacks-expected-get-worse-rcna614116",
+      "summary": "",
+      "published": "",
+      "title_zh": "“以前从未见过这种情况”：网络攻击预计会变得更严重"
+    },
+    {
+      "title": "",
+      "link": "https://datawrapper.dwcdn.net/d2HXf/1/",
+      "summary": "",
+      "published": ""
+    },
+    {
+      "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
+      "link": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
+      "summary": "",
+      "published": "",
+      "title_zh": "CDC 在对死亡人数提出争议后承认各州报告的全部 17 例麻疹死亡病例"
+    },
+    {
+      "title": "Rare, ephemeral lake re-emerges in Death Valley",
+      "link": "https://www.nbcnews.com/science/environment/ephemeral-lake-manly-reemerges-death-valley-rcna614125",
+      "summary": "",
+      "published": "",
+      "title_zh": "罕见的、短暂的湖泊在死亡谷重新出现"
+    },
+    {
+      "title": "He spent 20 years in prison for his girlfriend’s murder. Her estranged husband plotted it.",
+      "link": "https://www.nbcnews.com/news/us-news/wristwatch-helped-convict-murder-also-set-free-rcna612695",
+      "summary": "",
+      "published": "",
+      "title_zh": "他因谋杀女友而入狱20年。这是她分居的丈夫策划的。"
+    },
+    {
+      "title": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "link": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+      "summary": "",
+      "published": "",
+      "title_zh": "“不寻常”的网络活动导致各州关闭健康保险市场"
     }
   ]
 }
