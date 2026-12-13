@@ -1,28 +1,8 @@
 {
-  "date": "20261212",
-  "total": 45,
+  "date": "20261213",
+  "total": 42,
   "sources": {
-    "fox": {
-      "status": "ok",
-      "entries": 0
-    },
-    "cnn": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
     "theguardian": {
-      "status": "ok",
-      "entries": 0
-    },
-    "reuters": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -30,342 +10,341 @@
       "status": "ok",
       "entries": 0
     },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
     "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
       "status": "ok",
       "entries": 0
     }
   },
   "entries": [
     {
-      "title": "21-year-old volunteer hailed for saving countless lives during deadly mosque attack",
-      "link": "https://www.nbcnews.com/news/us-news/volunteer-saved-lives-deadly-mosque-attack-rcna614228",
+      "title": "Chained, beaten and tortured: How two men enslaved to scam Americans escaped Myanmar",
+      "link": "https://www.nbcnews.com/world/asia/chained-beaten-electric-shocks-two-indians-enslaved-scam-americans-esc-rcna606064",
       "summary": "",
       "published": "",
-      "title_zh": "21 岁志愿者在致命的清真寺袭击中拯救了无数人的生命而受到赞扬"
+      "title_zh": "被锁链、殴打和折磨：两名被奴役以欺骗美国人的男子如何逃离缅甸"
     },
     {
-      "title": "Trump’s immigration crackdown is leading to population decline and leaving jobs unfilled",
-      "link": "https://www.nbcnews.com/news/us-news/trumps-immigration-policies-are-leading-population-decline-leaving-job-rcna612909",
+      "title": "Republicans win two House runoffs in Louisiana",
+      "link": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普的移民镇压导致人口下降并导致就业岗位空缺"
+      "title_zh": "共和党在路易斯安那州赢得两场众议院决选"
     },
     {
-      "title": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
-      "link": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
+      "title": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
+      "link": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
       "summary": "",
       "published": "",
-      "title_zh": "路易斯安那州深红色选区的两场决选为 2026 年选举画上句号"
+      "title_zh": "塞尔维亚哀悼毁灭性爆炸的遇难者，该爆炸造成 13 人死亡、1,700 人受伤"
     },
     {
-      "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-      "link": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
+      "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+      "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
       "summary": "",
       "published": "",
-      "title_zh": "塞尔维亚炸药厂发生大规模爆炸，造成至少11人死亡、1700人受伤"
+      "title_zh": "法官无限期阻止特朗普在华盛顿特区的高尔夫球场翻新工程"
     },
     {
-      "title": "‘I could be Jacky’: Thousands march for chef who died after Brooklyn subway beating",
-      "link": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+      "title": "Family of slain Brooklyn chef arrives for funeral after joint effort by Trump and Mamdani",
+      "link": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
       "summary": "",
       "published": "",
-      "title_zh": "“我可以成为杰基”：数千人为布鲁克林地铁袭击事件中丧生的厨师游行"
+      "title_zh": "在特朗普和马姆达尼的共同努力下，被杀的布鲁克林厨师的家人抵达葬礼"
     },
     {
-      "title": "California’s iconic coastal highways and railways are facing an existential threat",
-      "link": "https://www.nbcnews.com/news/us-news/el-nino-reshaping-californias-iconic-coastline-much-can-take-rcna612821",
+      "title": "Mick Jagger makes surprise ‘SNL’ appearance as the Virgin Mary’s mother",
+      "link": "https://www.nbcnews.com/pop-culture/tv/mick-jagger-snl-appearance-virgin-mary-mother-robert-de-niro-rcna614287",
       "summary": "",
       "published": "",
-      "title_zh": "加州标志性的沿海高速公路和铁路正面临生存威胁"
+      "title_zh": "米克·贾格尔 (Mick Jagger) 意外现身《SNL》，饰演圣母玛利亚的母亲"
     },
     {
-      "title": "How Israel’s new PM plans to navigate an ideologically divided Cabinet",
-      "link": "https://www.nbcnews.com/world/israel/israels-new-pm-plans-navigate-ideologically-divided-cabinet-rcna614032",
+      "title": "Social Security Administration cuts off some connections from states to protect from cyberattacks",
+      "link": "https://www.nbcnews.com/tech/tech-news/social-security-administration-cuts-computer-connections-states-protec-rcna614271",
       "summary": "",
       "published": "",
-      "title_zh": "以色列新总理计划如何驾驭意识形态分裂的内阁"
+      "title_zh": "社会保障管理局切断了与各州的一些联系以防止网络攻击"
     },
     {
-      "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-      "link": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931",
+      "title": "Why some lawmakers are pushing for firing squads instead of lethal injections",
+      "link": "https://www.nbcnews.com/news/us-news/lawmakers-are-pushing-firing-squad-executions-alternative-lethal-injec-rcna613416",
       "summary": "",
       "published": "",
-      "title_zh": "2028 年选举已成型，治疗长期新冠疫情的潜在突破：新闻测验"
+      "title_zh": "为什么一些立法者提倡行刑队而不是注射死刑"
     },
     {
-      "title": "Debt, despair and suicide",
-      "link": "https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631",
+      "title": "Billionaire bona fides",
+      "link": "https://www.nbcnews.com/politics/2028-election/progressives-are-hunting-2028-champion-billionaire-presidential-race-rcna613622",
       "summary": "",
       "published": "",
-      "title_zh": "债务、绝望和自杀"
+      "title_zh": "亿万富翁的诚意"
     },
     {
-      "title": "Gotye sues Doechii, says in $10M suit that he hasn’t been paid for sample on her ‘Anxiety’",
-      "link": "https://www.nbcnews.com/pop-culture/music/gotye-sues-doechii-hasnt-paid-sample-anxiety-rcna614257",
-      "summary": "",
-      "published": "",
-      "title_zh": "Gotye 起诉 Doechii，在价值 1000 万美元的诉讼中表示，他没有收到有关她“焦虑”的样品费用"
-    },
-    {
-      "title": "Christian fired for refusing to remove Bible verse from email signature: ‘I will not deny Him’",
+      "title": "Obama, Biden policies on race take major blow after White farmers score win in court",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "克里斯蒂安因拒绝从电子邮件签名中删除圣经经文而被解雇：“我不会否认他”"
+      "title_zh": "白人农民在法庭上获胜后，奥巴马和拜登的种族政策受到重大打击"
     },
     {
-      "title": "Chilling new details emerge about suspected gunman behind deadly shooting at Islamic center",
+      "title": "Rock star’s wife jumps out of window clutching infant as armed men storm $17M home",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊斯兰中心致命枪击案背后疑似枪手的令人震惊的新细节浮出水面"
+      "title_zh": "武装分子冲进价值 1700 万美元的家，摇滚明星的妻子抱着婴儿跳出窗外"
     },
     {
-      "title": "Ryan Lee, top golf prospect who verbally committed to Oklahoma State, dead at 17",
+      "title": "Trump shuts country out of Miami G20 just before major trade deadline",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "口头承诺加入俄克拉荷马州立大学的顶级高尔夫新星瑞恩·李 (Ryan Lee) 去世，享年 17 岁"
+      "title_zh": "特朗普在重要贸易截止日期前将美国排除在迈阿密 G20 之外"
     },
     {
-      "title": "Soaring airline bag fees fuel booming $250M trend that skips check-in lines",
+      "title": "Mamdani’s own words on jail deaths take on new meaning after deadly subway beating",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "飙升的航空行李费推动了 2.5 亿美元的蓬勃发展，无需排队办理登机手续"
+      "title_zh": "在致命的地铁殴打事件后，马姆达尼自己关于监狱死亡的言论有了新的含义"
     },
     {
-      "title": "Slain NYC chef's family sends powerful message to protesters after deadly subway attack",
+      "title": "Missing mother may have been pushed off bridge after crash, eaten by alligators: prosecutor",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "纽约遇害厨师的家人在致命的地铁袭击后向抗议者发出强烈信息"
+      "title_zh": "失踪母亲可能在事故后被推下桥，被鳄鱼吃掉：检察官"
     },
     {
-      "title": "DAVID MARCUS:Spanberger targets law-abiding West Virginians with latest liberal gun grab",
+      "title": "Mark Consuelos's accidental innuendo derails 'Live with Kelly and Mark' on air",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "大卫·马库斯：斯潘伯格以最新的自由派枪支抢夺行为为目标，瞄准了守法的西弗吉尼亚人"
+      "title_zh": "马克·康苏洛斯的意外影射破坏了《与凯利和马克同居》的播出"
     },
     {
-      "title": "'True Detective' actress gave up punishing workouts at 40, swears by one sweaty routine",
+      "title": "Convicted HOA president insists 'I didn't steal it' after draining neighbors dry: docs",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《真探》女演员在 40 岁时放弃了艰苦的锻炼，发誓坚持一种出汗的习惯"
+      "title_zh": "被定罪的 HOA 主席在把邻居的水排干后坚称“我没有偷”：文档"
     },
     {
-      "title": "Chicago moves to scrub a US president’s name from historic park after 145 years",
+      "title": "Chilling new details emerge about suspect behind deadly shooting at Islamic center",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "145年后，芝加哥采取行动，将一位美国总统的名字从历史公园中抹去"
+      "title_zh": "伊斯兰中心致命枪击事件嫌疑人的令人震惊的新细节浮出水面"
     },
     {
-      "title": "Cruise passengers slam guest using pool loungers to create private deck area",
+      "title": "American woman named world's oldest person, reveals secret to her longevity",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "游轮乘客用泳池躺椅打造私人甲板区来攻击客人"
+      "title_zh": "美国妇女被评为世界上最长寿的人，揭示了她的长寿秘诀"
     },
     {
-      "title": "Elizabeth Hurley leaves little to imagination in beach photos from recent getaway",
+      "title": "Secret code words uncovered as lawmakers launch sweeping hunt for hidden UFO records",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊丽莎白·赫尔利 (Elizabeth Hurley) 最近度假的海滩照片几乎没有留下任何想象空间"
+      "title_zh": "立法者发起全面搜寻隐藏的不明飞行物记录时发现了秘密密码"
     },
     {
-      "title": "District attorney says missing Texas mom likely eaten by alligators after bridge wreck",
+      "title": "Major US city moves to scrub a president’s name from historic park after 145 years",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "地区检察官称失踪的德克萨斯州妈妈可能在桥梁失事后被鳄鱼吃掉"
+      "title_zh": "145年后，美国主要城市采取行动，将总统的名字从历史公园中抹去"
     },
     {
-      "title": "Crowd erupts in cheers as Trump takes part in pregame coin toss at Army-Navy game",
+      "title": "Minnesota city faces legal fight after rejecting private Nativity display in public park",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普在陆军与海军比赛中参加赛前掷硬币，人群爆发出欢呼声"
+      "title_zh": "明尼苏达市拒绝在公园举办私人耶稣诞生展示后面临法律诉讼"
     },
     {
-      "title": "New program lets eligible Americans apply for passports entirely online",
+      "title": "Gates responds over whether his foundation receivers money from American taxpayers",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "新计划让符合资格的美国人完全在线申请护照"
+      "title_zh": "盖茨回应其基金会是否接受美国纳税人的资金"
     },
     {
-      "title": "Jennifer Lopez says her twins 'attacked' her and all three broke down sobbing",
+      "title": "Handel’s CEO says very few places reconnect people like ice cream shops",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "詹妮弗·洛佩兹说她的双胞胎“攻击”了她，三人都崩溃抽泣"
+      "title_zh": "亨德尔的首席执行官表示，很少有地方能像冰淇淋店那样让人们重新建立联系"
     },
     {
-      "title": "Expert uncovers $1.8B network behind Mamdani’s ‘Tax the Rich’ campaign",
+      "title": "Major Super El Niño storm to slam millions in 25 states with intense impacts",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "专家揭露 Mamdani 的“向富人征税”活动背后的 $1.8B 网络"
+      "title_zh": "超强厄尔尼诺风暴对 25 个州数百万人造成严重影响"
     },
     {
-      "title": "'Hate has no place here' crowd turns nasty after billionaire's Oval Office visit",
+      "title": "Retired cardiologist explains why blood pressure matters more than your bank balance",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "亿万富翁参观椭圆形办公室后，“仇恨在这里没有立足之地”人群变得令人厌恶"
+      "title_zh": "退休心脏病专家解释为什么血压比银行余额更重要"
     },
     {
-      "title": "AOC hasn’t quit the presidential race, she’s just found a smarter way to run in it",
+      "title": "Amazon gifts under $25 that will arrive before Christmas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "AOC 并没有退出总统竞选，她只是找到了一种更明智的竞选方式"
+      "title_zh": "25 美元以下的亚马逊礼品将在圣诞节前送达"
     },
     {
-      "title": "Catastrophic factory blasts kill 11, injure more than 1,600 and force evacuations",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
       "link": "",
-      "summary": "",
+      "summary": "The BBC's Europe correspondent Nick Beake reports from near the scene of the blast.",
       "published": "",
-      "title_zh": "灾难性工厂爆炸造成 11 人死亡、1,600 多人受伤并被迫疏散"
+      "title_zh": "塞尔维亚爆炸现场冒出浓烟，原因尚不清楚",
+      "summary_zh": "英国广播公司驻欧洲记者尼克·比克在爆炸现场附近进行报道。"
     },
     {
-      "title": "Fox News Deals holiday gift guide: Find gifts for every personality on your list",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
       "link": "",
-      "summary": "",
+      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
       "published": "",
-      "title_zh": "福克斯新闻优惠节日礼物指南：为您名单上的每个人寻找礼物"
+      "title_zh": "逃跑一周的老虎在印度被活捉",
+      "summary_zh": "逃跑的老虎引发了大象、武装突击队、热感无人机甚至活山羊的密集搜查。"
     },
     {
-      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
       "link": "",
-      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "summary": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out.",
       "published": "",
-      "title_zh": "“几乎是世界末日般的场景”：BBC记者在塞尔维亚爆炸现场",
-      "summary_zh": "塞尔维亚总理称，塞尔维亚炸药工厂发生大规模爆炸，已造成 11 人死亡、近 1,800 人受伤。"
+      "title_zh": "迈克尔·佩林“不确定是否有可能就约翰·克里斯和埃里克·艾德尔的不和休战”",
+      "summary_zh": "这两位喜剧演员曾在巨蟒剧团（Monty Python）中大获成功，但近年来有报道称两人闹翻了。"
     },
     {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
       "link": "",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
       "published": "",
-      "title_zh": "加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿",
-      "summary_zh": "最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。"
+      "title_zh": "路易斯安那州决选后，共和党赢得中期选举最后两个众议院席位",
+      "summary_zh": "周六的投票是在没有候选人在 11 月中期选举中赢得多数席位后触发的。"
     },
     {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
       "link": "",
-      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
       "published": "",
-      "title_zh": "加泰罗尼亚前总统流亡返回西班牙后再次呼吁独立",
-      "summary_zh": "2017 年地方政府组织独立公投后，卡莱斯·普伊格蒙特 (Carles Puigdemont) 逃往比利时以避免被捕。"
+      "title_zh": "白金汉宫对安德鲁银行家与朝鲜的联系发出警告",
+      "summary_zh": "白金汉宫向外国政府转发了有关前安德鲁王子商业伙伴的信息。"
     },
     {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "title": "What we know about the deadly shooting at an Islamic centre in Milwaukee",
       "link": "",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "summary": "Authorities say the shooter, who killed one victim and injured another, was motivated by hostility against Muslims.",
       "published": "",
-      "title_zh": "塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠",
-      "summary_zh": "该国地震调查局表示，在 15 分钟内记录到该地区发生了 10 多次爆炸。"
+      "title_zh": "我们对密尔沃基伊斯兰中心致命枪击事件的了解",
+      "summary_zh": "当局表示，枪手杀死了一名受害者，打伤了另一名受害者，其动机是对穆斯林怀有敌意。"
     },
     {
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
       "link": "",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "summary": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
       "published": "",
-      "title_zh": "500份申请却无缘：一名尖子生在中国的求职之战",
-      "summary_zh": "对于中国毕业生来说，学位会带来更好生活的信念在经济放缓的情况下正在崩溃。"
+      "title_zh": "“我们称之为早晨咖啡”：可卡因在日常生活中的致命增长",
+      "summary_zh": "可卡因死亡人数现已超过海洛因死亡人数，毒品慈善机构警告人们低估了其风险。"
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
       "link": "",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "summary": "\"Wrong, wrong, wrong,\" says one Austen biographer, as the new series faces backlash for rewriting some of the characters.",
       "published": "",
-      "title_zh": "预算谈判失败 比利时总理辞职",
-      "summary_zh": "巴特·德韦弗 (Bart De Wever) 在就国家预算进行数月谈判失败后辞职。"
+      "title_zh": "《傲慢与偏见》的粉丝们对“女权主义”场景感到愤怒——重塑经典时，多远才算太远？",
+      "summary_zh": "“错了，错了，错了，”一位奥斯汀传记作者说道，因为新系列因改写某些角色而面临强烈反对。"
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "link": "",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
       "published": "",
-      "title_zh": "被害厨师梁杰才的家人呼吁团结，在美国各地举行集会纪念他",
-      "summary_zh": "周六，至少 84 个城市举行了 100 多场集会，抗议者要求追究“Jacky”被杀的责任并改善公共安全。"
+      "title_zh": "黄仁勋不确定自己是否有安全许可。这怎么可能？",
+      "summary_zh": "这位英伟达老板向美国立法者提供的证词引发了人们对其处理国家安全问题的方式的更多质疑。"
     },
     {
-      "title": "What does Israel's new leader mean for the US and Trump?",
+      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
       "link": "",
-      "summary": "With Benjamin Netanyahu out of power, US President Donald Trump faces building a relationship with Israel's new leader. The BBC's Tom Bateman examines what comes next.",
+      "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
       "published": "",
-      "title_zh": "以色列新领导人对美国和特朗普意味着什么？",
-      "summary_zh": "随着本杰明·内塔尼亚胡下台，美国总统唐纳德·特朗普面临着与以色列新领导人建立关系的问题。BBC 的汤姆·贝特曼 (Tom Bateman) 探讨了接下来会发生什么。"
+      "title_zh": "“我从来没有想过要成为重男轻女”：25 岁的卡兰·乔哈 (Karan Johar) 谈 Kabhi Khushi Kabhie Gham",
+      "summary_zh": "BBC 在卡兰·乔哈尔 (Karan Johar) 的宝莱坞家庭史诗片庆祝上映 25 周年之际采访了他。"
     },
     {
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "link": "",
-      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
       "published": "",
-      "title_zh": "加拿大的卡尼和印度的莫迪如何修复破裂的关系",
-      "summary_zh": "随着莫迪开始十多年来首次对加拿大进行正式访问，两国领导人将贸易关系置于棘手的双边问题之上。"
+      "title_zh": "22 英镑的鸽子帽揭示了英国博物馆的变化以及拥抱“氛围”",
+      "summary_zh": "过去 20 年来，博物馆发生了变化，可以说更加注重派对、商店和体验。"
     },
     {
-      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "title": "Arrest made over Strictly Come Dancing lewd noises",
       "link": "",
-      "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+      "summary": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
       "published": "",
-      "title_zh": "BBC前老板表示，他的敌人“非常强大”，并敦促就资金问题进行“理性辩论”",
-      "summary_zh": "前总干事霍尔勋爵支持征收家庭税为公司提供资金的提议"
+      "title_zh": "因《舞动奇迹》发出猥亵噪音而被捕",
+      "summary_zh": "兰开夏郡警方称，一名来自肯特郡格雷夫森德的 38 岁男子已被捕。"
     },
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "title": "WSL: Crystal Palace punish Man City error to level, Le Tissier puts Man Utd ahead",
       "link": "",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "summary": "Listen to BBC Radio 5 Live commentary of Crystal Palace against Manchester City, plus live text updates of Manchester United v Brighton, with two further games to follow.",
       "published": "",
-      "title_zh": "乌克兰和俄罗斯表示支持特朗普支持的圣诞节和新年停火",
-      "summary_zh": "普京和泽伦斯基分别与特朗普通话，讨论计划中的囚犯交换和停火提案。"
+      "title_zh": "WSL：水晶宫惩罚曼城失误扳平比分，勒蒂西尔让曼联领先",
+      "summary_zh": "收听 BBC 广播 5 台直播水晶宫对阵曼城的解说，以及曼联对阵布莱顿的实时文字更新，以及接下来的两场比赛。"
     },
     {
-      "title": "Man City earn late draw with Chelsea in thriller",
+      "title": "Have Hayes' once-intimidating USA lost their aura?",
       "link": "",
-      "summary": "Manchester City and Chelsea fight out a controversial 3-3 draw in the Premier League at Etihad Stadium.",
+      "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
       "published": "",
-      "title_zh": "曼城在惊悚比赛中最终战平切尔西",
-      "summary_zh": "曼城和切尔西在伊蒂哈德球场进行了一场颇具争议的英超联赛，最终以3-3战平。"
+      "title_zh": "海耶斯曾经令人畏惧的美国失去光环了吗？",
+      "summary_zh": "美国队是女足强国，并以创纪录的四次夺冠纪录进军 2027 年女足世界杯，但她们是否失去了光环？"
     },
     {
-      "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+      "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
       "link": "",
-      "summary": "The prime minister is due to set out his long-term vision for the country next week.",
+      "summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
       "published": "",
-      "title_zh": "伯纳姆坚称十年计划将表明他能够面对决定",
-      "summary_zh": "总理将于下周阐述他对该国的长期愿景。"
+      "title_zh": "戏剧性、混乱和不确定性——一场总结曼城赛季的比赛",
+      "summary_zh": "曼城戏剧性地 3-3 战平切尔西，总结了恩佐·马雷斯卡球队混乱的赛季，101 分钟的比赛浓缩了他们在球场内外缺乏控制力的情况。"
     },
     {
-      "title": "Liverpool's goalscoring problems prove costly for Iraola",
+      "title": "Champions Cup: Exeter seek to kickstart season v Connacht - radio & text",
       "link": "",
-      "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+      "summary": "Follow live text updates as Exeter Chiefs host Connacht and Racing 92 play Gloucester in the Champions Cup.",
       "published": "",
-      "title_zh": "利物浦的进球问题让伊劳拉付出了高昂的代价",
-      "summary_zh": "在与利兹联的平局中，利物浦本赛季第四次在安菲尔德未能取得进球。他们的目标有问题吗？"
-    },
-    {
-      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-      "link": "",
-      "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-      "published": "",
-      "title_zh": "“可悲”和“羞辱”——输球后奥尼尔的压力增加",
-      "summary_zh": "伊普斯维奇对阵纽卡斯尔的防守被描述为“可悲的”和“羞辱的”，因为在最近的失利后主教练加里·奥尼尔的压力越来越大。"
-    },
-    {
-      "title": "Superb Sale beat Leinster in Dublin in Champions Cup thriller",
-      "link": "",
-      "summary": "Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin.",
-      "published": "",
-      "title_zh": "Superb Sale 在都柏林的冠军杯惊悚片中击败伦斯特",
-      "summary_zh": "在都柏林举行的一场激动人心的第一组比赛中，塞尔鲨鱼队以出色的表现震惊了伦斯特省，并让爱尔兰省在冠军杯小组赛阶段罕见地失利。"
+      "title_zh": "冠军杯：埃克塞特寻求对阵康诺特的新赛季 - 广播和短信",
+      "summary_zh": "关注埃克塞特酋长队主场迎战康诺特队、Racing 92 队在冠军杯中迎战格洛斯特队的实时文字更新。"
     }
   ]
 }
