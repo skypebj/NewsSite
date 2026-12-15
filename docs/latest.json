@@ -1,24 +1,8 @@
 {
-  "date": "20261214",
-  "total": 48,
+  "date": "20261215",
+  "total": 52,
   "sources": {
-    "theguardian": {
-      "status": "ok",
-      "entries": 0
-    },
-    "bbc": {
-      "status": "ok",
-      "entries": 0
-    },
     "fox": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
-    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -26,368 +10,415 @@
       "status": "ok",
       "entries": 0
     },
-    "apnews": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
       "status": "ok",
       "entries": 0
     },
     "reuters": {
       "status": "ok",
       "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
     }
   },
   "entries": [
     {
-      "title": "James Talarico makes claim about ‘baby Jesus’ and ICE during church remarks, drawing backlash",
+      "title": "With just days left in power, Republican Congress limps to the finish line",
+      "link": "https://www.nbcnews.com/politics/congress/republicans-days-left-control-congress-to-do-list-democrats-election-rcna614115",
+      "summary": "",
+      "published": "",
+      "title_zh": "共和党国会执政仅剩几天，步履蹒跚地到达终点线"
+    },
+    {
+      "title": "Judge tosses another Trump administration effort to charge James Comey",
+      "link": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
+      "summary": "",
+      "published": "",
+      "title_zh": "法官驳回了特朗普政府指控詹姆斯·科米的另一项努力"
+    },
+    {
+      "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
+      "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+      "summary": "",
+      "published": "",
+      "title_zh": "普京虚拟重返G20加剧紧张局势，特朗普敦促尊重，却没有提及泽连斯基"
+    },
+    {
+      "title": "Even six-figure incomes aren’t enough to afford the holidays this year",
+      "link": "https://www.nbcnews.com/news/us-news/middle-income-americans-stretching-afford-holidays-presents-inflation-rcna611337",
+      "summary": "",
+      "published": "",
+      "title_zh": "即使六位数的收入也不足以负担今年的假期"
+    },
+    {
+      "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules",
+      "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+      "summary": "",
+      "published": "",
+      "title_zh": "法官裁定，梁“Jacky”杰材被杀案中的 17 岁少年将作为成年人接受审判"
+    },
+    {
+      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+      "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+      "summary": "",
+      "published": "",
+      "title_zh": "俄亥俄州报告数十年来首例麻疹死亡病例，美国今年的死亡人数达到 18 人"
+    },
+    {
+      "title": "AI is creating languages humans cannot decipher. This Microsoft exec is concerned.",
+      "link": "https://www.nbcnews.com/tech/tech-news/microsoft-ai-chief-suleyman-mustafa-ceo-rcna613903",
+      "summary": "",
+      "published": "",
+      "title_zh": "人工智能正在创造人类无法破译的语言。这位微软高管很担心。"
+    },
+    {
+      "title": "Robot wolves and stealth jets: Inside China’s massive military air show",
+      "link": "https://www.nbcnews.com/world/china/china-zhuhai-air-show-robot-wolves-stealth-jets-military-terminator-rcna613860",
+      "summary": "",
+      "published": "",
+      "title_zh": "机器狼和隐形飞机：中国大型军事航空展的内部"
+    },
+    {
+      "title": "Drone warfare surged in 2026, hitting a quarter of the world’s countries",
+      "link": "https://www.nbcnews.com/tech/security/drone-warfare-surged-2026-strikes-seen-quarter-worlds-countries-rcna614477",
+      "summary": "",
+      "published": "",
+      "title_zh": "2026 年无人机战争激增，袭击全球四分之一国家"
+    },
+    {
+      "title": "StubHub changes its terms to make it harder for customers to dispute policies",
+      "link": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+      "summary": "",
+      "published": "",
+      "title_zh": "StubHub 更改条款，让客户更难对政策提出异议"
+    },
+    {
+      "title": "The next wave",
+      "link": "https://www.nbcnews.com/health/health-news/new-weight-loss-drugs-2027-cost-access-side-effects-rcna612824",
+      "summary": "",
+      "published": "",
+      "title_zh": "下一波"
+    },
+    {
+      "title": "North Korea to take ‘decisive’ steps toward bolstering its nuclear forces at upcoming meeting",
+      "link": "https://www.nbcnews.com/world/north-korea/north-korea-take-decisive-steps-bolstering-nuclear-forces-upcoming-mee-rcna614646",
+      "summary": "",
+      "published": "",
+      "title_zh": "朝鲜将在即将举行的会议上采取“决定性”步骤加强其核力量"
+    },
+    {
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "link": "",
+      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "published": "",
+      "title_zh": "G20峰会上外交与特朗普品牌的碰撞",
+      "summary_zh": "一年一度的 G20 峰会正在美国总统位于南佛罗里达州的高尔夫度假胜地迈阿密特朗普国家多拉尔球场举行。"
+    },
+    {
+      "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
+      "link": "",
+      "summary": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.",
+      "published": "",
+      "title_zh": "“我们经历过同样的故事，”吉赛尔·佩利科特在第一次见面时告诉乔安妮·杨",
+      "summary_zh": "英国广播公司《新闻之夜》在巴黎将这两名妇女召集在一起，讨论了她们在不知情的情况下被丈夫下药和虐待后为何要站出来说话的原因。"
+    },
+    {
+      "title": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
+      "link": "",
+      "summary": "BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.",
+      "published": "",
+      "title_zh": "拥抱、泪水和希望的讯息 - 观看乔安妮·杨 (Joanne Young) 和吉赛尔·佩利科特 (Gisèle Pelicot) 的情感邂逅",
+      "summary_zh": "BBC 新闻之夜组织两名虐待幸存者在巴黎会面并交谈。"
+    },
+    {
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "link": "",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "published": "",
+      "title_zh": "美国在G20峰会上与越南和印度签署贸易协议",
+      "summary_zh": "特朗普表示，这些协议将降低美国出口关税，并促进美国农业、国防和航空航天业的发展。"
+    },
+    {
+      "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+      "link": "",
+      "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+      "published": "",
+      "title_zh": "一名男学生杀死了一名女孩，然后被宣布精神失常。她的妈妈正在起诉寻求答案",
+      "summary_zh": "Apple Wong 目前正在起诉这名男孩、他的父母、学校官员和马来西亚政府。"
+    },
+    {
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "link": "",
+      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+      "published": "",
+      "title_zh": "古特雷斯告别联合国时哀叹冲突和分裂加剧",
+      "summary_zh": "秘书长仍没有继任者，他将于本月底卸任。"
+    },
+    {
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "link": "",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "published": "",
+      "title_zh": "“亚马逊守护者”——酋长 Raoni Metuktire 去世，享年 94 岁",
+      "summary_zh": "这位著名的巴西原住民领袖在 20 世纪 80 年代与斯汀一起巡演时，首次将他的亚马逊倡议推向世界。"
+    },
+    {
+      "title": "How India became the world's 'protest capital'",
+      "link": "",
+      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+      "published": "",
+      "title_zh": "印度如何成为世界“抗议之都”",
+      "summary_zh": "由于经济困境、政治不满和新一代活动人士的推动，2026 年印度的抗议活动比任何国家都多。"
+    },
+    {
+      "title": "US dictionary picks 'agency' as word of year, inspired by AI anxiety",
+      "link": "",
+      "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.",
+      "published": "",
+      "title_zh": "受人工智能焦虑的启发，美国词典将“agency”选为年度词汇",
+      "summary_zh": "美国语言学家表示，随着人工智能技术达到新的高度，代理现在是人类与机器共享的一种能力。"
+    },
+    {
+      "title": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+      "link": "",
+      "summary": "Following their third album in 2022, serious vocal problems left SOAK feeling \"cursed\" and delayed their next release by two years.",
+      "published": "",
+      "title_zh": "“我感觉被诅咒了”：声乐斗争如何塑造了 SOAK 最个人化的唱片",
+      "summary_zh": "在 2022 年推出第三张专辑后，严重的声乐问题让 SOAK 感到“被诅咒”，并将下一张专辑推迟了两年。"
+    },
+    {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "link": "",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "published": "",
+      "title_zh": "英伟达丑闻会帮助竞争对手的芯片制造商吗？",
+      "summary_zh": "随着英伟达首席执行官陷入丑闻，竞争对手的芯片制造商能否从其市场份额中分一杯羹？"
+    },
+    {
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "link": "",
+      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "published": "",
+      "title_zh": "图片中：拉各斯举办宠物嘉年华，力争吉尼斯世界纪录",
+      "summary_zh": "组织者试图打破非洲最大的宠物聚会记录。"
+    },
+    {
+      "title": "Trade wars, real wars and the economics of the G20",
+      "link": "",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "published": "",
+      "title_zh": "贸易战、真实战争和 G20 经济",
+      "summary_zh": "从贸易战到实际战争，再到人工智能带来的风险，BBC 的费萨尔·伊斯兰 (Faisal Islam) 解析了 G20 峰会上讨论的重大问题。"
+    },
+    {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "link": "",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "published": "",
+      "title_zh": "以色列新内阁批准对 2023 年 10 月 7 日袭击事件进行调查",
+      "summary_zh": "这是以色列首次调查当局的失误，导致哈马斯领导的致命袭击得以发生。"
+    },
+    {
+      "title": "UK equality body says it will not take action against Greens over 'Zionism is racism' motion",
+      "link": "",
+      "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.",
+      "published": "",
+      "title_zh": "英国平等机构表示不会就“犹太复国主义是种族主义”动议对绿党采取行动",
+      "summary_zh": "平等与人权委员会表示，该党已采取措施防止歧视。"
+    },
+    {
+      "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+      "link": "",
+      "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution.",
+      "published": "",
+      "title_zh": "美国最高法院批准法律要求学校展示十诫",
+      "summary_zh": "法院驳回了声称路易斯安那州和德克萨斯州法律违反美国宪法的案件。"
+    },
+    {
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "link": "",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "published": "",
+      "title_zh": "尼日利亚是仅次于乌克兰的世界第二大冲突国家——报告",
+      "summary_zh": "在 2027 年 1 月总统选举之前，暴力事件也引起了人们的担忧。"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "link": "",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "published": "",
+      "title_zh": "亿万富翁沃伦·巴菲特为长期员工留下了数百万美元",
+      "summary_zh": "这位传奇慈善家的妻子将获得 1 亿美元，他的三个孩子每人将继承 2000 万美元——不到他估计财富的 1%。"
+    },
+    {
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "link": "",
+      "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
+      "published": "",
+      "title_zh": "法官驳回针对前联邦调查局局长詹姆斯·科米的机密泄密案",
+      "summary_zh": "这起刑事案件是司法部针对特朗普的著名批评者科米提起的第三起刑事案件。总统表示将重新提交。"
+    },
+    {
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "link": "",
+      "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "published": "",
+      "title_zh": "托特纳姆前锋问题暴露，德泽尔比在一月份陷入困境",
+      "summary_zh": "托特纳姆热刺与签下一名前锋联系在一起，球迷们要求加强前锋线的呼声越来越高。"
+    },
+    {
+      "title": "Trump makes candid admission about his fellow world leaders at G20 dinner",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "詹姆斯·塔拉里科 (James Talarico) 在教堂演讲中声称“小耶稣”和 ICE，引起强烈反对"
+      "title_zh": "特朗普在 G20 晚宴上坦白承认他的世界领导人"
     },
     {
-      "title": "Democrats announce host city for 2028 convention, putting key battleground in spotlight",
+      "title": "New video appears to show harassment escalated before fatal subway beating",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "民主党宣布 2028 年大会主办城市，关键战场成为焦点"
+      "title_zh": "新视频似乎显示在致命的地铁殴打之前骚扰升级"
     },
     {
-      "title": "Georgia mayor escorted out after gavel standoff as council adopts 11 removal charges",
+      "title": "Judge issues pivotal ruling related to possible criminal charges in Ilhan Omar case",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "佐治亚州市长在木槌对峙后被护送出境，议会通过了 11 项驱逐指控"
+      "title_zh": "法官就伊尔汗·奥马尔案中可能的刑事指控做出关键裁决"
     },
     {
-      "title": "Trump bars nation from G20 as summit returns to US for first time in 17 years",
+      "title": "BOBBY BURACK:Future Hall of Fame NFL coach is becoming a real problem for the Chiefs",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普禁止该国参加 G20 峰会 17 年来首次重返美国"
+      "title_zh": "鲍比·布拉克：未来的NFL名人堂教练正在成为酋长队的一个真正的问题"
     },
     {
-      "title": "Drummer of iconic band dead at 62, days after stepping away from group over health concerns",
+      "title": "SEE IT:Caregiver sings as she pockets cash from man, 80, with family watching live",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "标志性乐队的鼓手因健康问题退出乐队几天后去世，享年 62 岁"
+      "title_zh": "看看：护理人员边唱歌边从 80 岁男子手中掏钱，家人在现场观看直播"
     },
     {
-      "title": "Ousted Netanyahu rallies faithful with 'we've only just begun' as Israel erupts",
+      "title": "Four sentenced in $250M COVID scheme prosecutors call the largest in US history",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "以色列爆发之际，被赶下台的内塔尼亚胡以“我们才刚刚开始”集结忠实信徒"
+      "title_zh": "四人在价值 2.5 亿美元的新冠计划中被判刑，检察官称这是美国历史上规模最大的一次"
     },
     {
-      "title": "Mamdani faces backlash after over $150M response to brutal killing of NYC chef",
+      "title": "'Never physically resist': US officials warn tourists at popular island hot spot",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Mamdani 斥资 1.5 亿美元应对纽约厨师惨遭杀害事件，面临强烈抵制"
+      "title_zh": "“切勿进行身体抵抗”：美国官员警告游客前往热门岛屿热点地区"
     },
     {
-      "title": "Nightmare honeymoon sparks urgent warning for Americans planning bucket-list trips",
+      "title": "US fends off Iran strike on American forces in Kuwait at dawn",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "噩梦般的蜜月引发了对计划遗愿清单旅行的美国人的紧急警告"
+      "title_zh": "美国黎明时分抵挡伊朗对驻科威特美军的袭击"
     },
     {
-      "title": "No, that halftime score from the Maryland women’s basketball game isn’t a typo",
+      "title": "Christmas appearance derailed as helicopter carrying Santa crashes on takeoff",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "不，马里兰州女子篮球比赛的半场得分不是拼写错误"
+      "title_zh": "载着圣诞老人的直升机在起飞时坠毁，圣诞亮相脱轨"
     },
     {
-      "title": "John Tesh says his wife's ultimatum led to revelation after grim cancer diagnosis",
+      "title": "Bikini-clad Sophie Cunningham sips wine by the pool and tunes out the haters",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "约翰·泰什 (John Tesh) 表示，他妻子的最后通牒在严峻的癌症诊断后揭开了真相"
+      "title_zh": "身穿比基尼的索菲·坎宁安 (Sophie Cunningham) 在泳池边喝着葡萄酒，排除了那些讨厌的人"
     },
     {
-      "title": "Sisters found buried under concrete days after dad's tearful plea for their return",
+      "title": "Warren Buffett’s will includes massive surprise for Berkshire Hathaway staffers",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "父亲含泪恳求她们回来几天后，姐妹们被发现埋在混凝土下"
+      "title_zh": "沃伦·巴菲特的遗嘱包括给伯克希尔·哈撒韦公司员工​​带来巨大惊喜"
     },
     {
-      "title": "Trump hits back after Chicago moves to scrub US president’s name from historic park",
+      "title": "'90s icon Tiffani Thiessen's sultry holiday cocktail video has fans losing their minds",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "芝加哥采取行动从历史公园中删除美国总统的名字后，特朗普进行了反击"
+      "title_zh": "90 年代偶像 Tiffani Thiessen 性感的假日鸡尾酒视频让粉丝们疯狂"
     },
     {
-      "title": "Man dead after shooting inside mall that prompted emergency alert at Indiana University",
+      "title": "Country music superstar shares humbling comments about her Christian faith",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "印第安纳大学商场内发生枪击事件，男子死亡，引发紧急警报"
+      "title_zh": "乡村音乐巨星分享了关于她的基督教信仰的谦卑评论"
     },
     {
-      "title": "Next James Bond star Robert Pattinson admits fiancée's request sparked 'masculinity crisis'",
+      "title": "Tyrus reacts to three wild headlines on the latest segment of 'News or Noise'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "詹姆斯·邦德明星罗伯特·帕丁森承认未婚妻的要求引发了“男子气概危机”"
+      "title_zh": "泰勒斯对“新闻或噪音”最新片段中的三个疯狂头条新闻做出反应"
     },
     {
-      "title": "SHARE YOUR THOUGHTS!Are you still buying Christmas gifts for friends or family right now?",
+      "title": "GREG GUTFELD:There aren’t any men like Lee Majors anymore",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "分享您的想法！您现在还在为朋友或家人购买圣诞礼物吗？"
+      "title_zh": "格雷格·古菲尔德：再也没有像李·梅杰斯这样的人了"
     },
     {
-      "title": "Iran lashes out across Middle East with direct strikes as US blockade cuts oil cash",
+      "title": "Bill Maher tells Kid Rock to pass apology to Trump after White House dinner fallout",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "由于美国的封锁削减了石油现金，伊朗对整个中东地区进行了直接打击"
+      "title_zh": "比尔·马赫 (Bill Maher) 告诉摇滚小子 (Kid Rock) 在白宫晚餐事件后向特朗普道歉"
     },
     {
-      "title": "WNBA star's viral football kicking video has the internet losing its mind",
+      "title": "Oklahoma police officer deploys pepper spray, taser on woman during traffic stop",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "WNBA球星的足球踢球视频在互联网上疯传"
+      "title_zh": "俄克拉荷马州警察在交通堵塞期间向一名女子喷洒胡椒喷雾和泰瑟枪"
     },
     {
-      "title": "Wrap up your holiday shopping early with Amazon deals for everyone on your list",
+      "title": "This is what kids are putting at the top of their Christmas wishlist this year",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "通过亚马逊优惠为您名单上的每个人提早结束您的假期购物"
+      "title_zh": "这是孩子们今年圣诞节愿望清单的首位"
     },
     {
-      "title": "Lori Loughlin gets ‘completely transparent’ about how she maintains her youthful look",
+      "title": "NASCAR's Natalie Decker turns heads in bikini as she puts her sense of humor on display",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "洛莉·路夫林 (Lori Loughlin) 对于如何保持年轻容貌“完全透明”"
+      "title_zh": "纳斯卡 (NASCAR) 选手娜塔莉·德克尔 (Natalie Decker) 身穿比基尼，展现幽默感，引人注目"
     },
     {
-      "title": "Ravens pull off one of the rarest scoring plays in football history in a loss",
+      "title": "Rudolph's arm fails Steelers as Jags' defense shuts down Pittsburgh to affect AFC race",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "乌鸦队在一场失利中完成了足球历史上最罕见的进球之一"
-    },
-    {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "link": "",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "published": "",
-      "title_zh": "中国地震已造成61人死亡 救援人员在寒冷天气中搜寻幸存者",
-      "summary_zh": "据信，甘肃地震导致建筑物和房屋倒塌，有数十人被困。"
-    },
-    {
-      "title": "Should India's bank customers be worried about their money?",
-      "link": "",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "published": "",
-      "title_zh": "印度的银行客户应该担心他们的钱吗？",
-      "summary_zh": "尽管贷款机构加强了保障措施，但全球性的攻击仍在加剧客户的恐惧。"
-    },
-    {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "link": "",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "published": "",
-      "title_zh": "塞尔维亚爆炸死亡人数上升至14人，数千人仍流离失所",
-      "summary_zh": "巴里奇爆炸造成 1,700 多人受伤，目前尚不清楚，官员警告不要进行猜测。"
-    },
-    {
-      "title": "UK MPs call for urgent review of Prince Harry's family security",
-      "link": "",
-      "summary": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\".",
-      "published": "",
-      "title_zh": "英国议员呼吁紧急审查哈里王子的家庭安全",
-      "summary_zh": "该组织认为，应该考虑对苏塞克斯公爵的保护，因为他是“世界上最知名的人之一”。"
-    },
-    {
-      "title": "Meta says some users 'having trouble' accessing platforms including Instagram, Facebook and WhatsApp",
-      "link": "",
-      "summary": "In a statement to the BBC, Meta said it was working to get things back to normal as quickly as possible.",
-      "published": "",
-      "title_zh": "Meta 表示，一些用户在访问 Instagram、Facebook 和 WhatsApp 等平台时“遇到困难”",
-      "summary_zh": "Meta 在给 BBC 的一份声明中表示，正在努力让事情尽快恢复正常。"
-    },
-    {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "link": "",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "published": "",
-      "title_zh": "邦迪枪击事件发生一年后，分裂的澳大利亚寻找希望",
-      "summary_zh": "澳大利亚的自身形象——一个和谐、安全的国家——仍然因这场悲剧而破碎。"
-    },
-    {
-      "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
-      "link": "",
-      "summary": "In an exclusive interview with BBC Newsnight, Joanne Young says she previously thought her 20-year marriage had been \"happy\".",
-      "published": "",
-      "title_zh": "一名女子在丈夫给她下药后被陌生人强奸，她告诉BBC这种事可能发生在任何人身上",
-      "summary_zh": "在接受 BBC Newsnight 独家采访时，乔安妮·杨 (Joanne Young) 表示，她之前认为自己 20 年的婚姻是“幸福的”。"
-    },
-    {
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "link": "",
-      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-      "published": "",
-      "title_zh": "赞比亚总统是否从民主宠儿变成了“无情的独裁者”？",
-      "summary_zh": "反对派被捕以及与天主教会的紧张关系加剧了人们对赞比亚民主未来的担忧。"
-    },
-    {
-      "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life in UK",
-      "link": "",
-      "summary": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
-      "published": "",
-      "title_zh": "“我们称之为早晨咖啡”：可卡因在英国日常生活中的致命增长",
-      "summary_zh": "可卡因死亡人数现已超过海洛因死亡人数，毒品慈善机构警告人们低估了其风险。"
-    },
-    {
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "link": "",
-      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "published": "",
-      "title_zh": "“我的世界崩溃了”——古巴移民被美国驱逐到中非共和国",
-      "summary_zh": "BBC 的汤姆·贝特曼探讨了特朗普政府所谓的第三国驱逐计划的影响，该计划将移民驱逐到与他们没有联系的国家。"
-    },
-    {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "link": "",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "published": "",
-      "title_zh": "以色列新外长称加沙人的苦难是“人类悲剧”",
-      "summary_zh": "亚伊尔·拉皮德在他的第一次重要演讲中表示，加沙地带巴勒斯坦人的困境“对以色列的安全没有任何贡献”。"
-    },
-    {
-      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-      "link": "",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-      "published": "",
-      "title_zh": "在纽约地铁袭击中丧生的厨师家人呼吁团结，美国各地举行集会纪念他",
-      "summary_zh": "周六，至少 84 个城市举行了 100 多场集会，抗议者要求追究杀害梁杰才（又名 Jacky）的责任。"
-    },
-    {
-      "title": "Archbishop of Westminster among seven to be appointed cardinals by Pope",
-      "link": "",
-      "summary": "Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.",
-      "published": "",
-      "title_zh": "威斯敏斯特大主教是教皇任命的七名红衣主教之一",
-      "summary_zh": "理查德·莫斯将成为教皇利奥任命的横跨欧洲、非洲和美国的七位新枢机主教之一。"
-    },
-    {
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "link": "",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "published": "",
-      "title_zh": "加拿大前总理保罗·马丁去世，享年 88 岁",
-      "summary_zh": "马克·卡尼总理表示，马丁“致力于他的国家，并留下了非凡的公共服务遗产”。"
-    },
-    {
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "link": "",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "published": "",
-      "title_zh": "Journey 鼓手 Deen Castronovo 去世，享年 62 岁",
-      "summary_zh": "在宣布退出美国摇滚乐队几天后，卡斯特罗诺沃在亚利桑那州的一次活动中遭遇了医疗紧急情况。"
-    },
-    {
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "link": "",
-      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
-      "published": "",
-      "title_zh": "凯恩荣获 2026 年 BBC 年度体育人物",
-      "summary_zh": "英格兰队队长哈里·凯恩被评为 BBC 年度体育人物和 2026 年度男子足球先生。"
-    },
-    {
-      "title": "Vonn has eyelid surgery to remove cancerous cells",
-      "link": "",
-      "summary": "American skiing great Lindsey Vonn has surgery on her eyelid after doctors discovered cancerous cells in a mole.",
-      "published": "",
-      "title_zh": "沃恩进行眼睑手术以去除癌细胞",
-      "summary_zh": "医生在一颗痣中发现癌细胞后，美国滑雪名将林赛·沃恩接受了眼睑手术。"
-    },
-    {
-      "title": "U.S.-China relations face new strains as Trump and Xi meet in Florida for G20",
-      "link": "https://www.nbcnews.com/world/asia/us-china-relations-face-new-strains-trump-xi-meet-florida-rcna613862",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普和习近平在佛罗里达州参加 G20 峰会之际，中美关系面临新的紧张"
-    },
-    {
-      "title": "Trump set to meet with new Israeli PM Gadi Eisenkot",
-      "link": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普将与以色列新总理加迪·艾森科特会面"
-    },
-    {
-      "title": "Trump suggests U.S. could intervene in Cuba before end of his term",
-      "link": "https://www.nbcnews.com/politics/trump-administration/trump-suggests-us-intervention-cuba-leadership-end-term-rcna614307",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普暗示美国可能在任期结束前干预古巴"
-    },
-    {
-      "title": "A year after his parents’ deaths, Jake Reiner takes up their fight to free a man in a Texas prison",
-      "link": "https://www.nbcnews.com/news/us-news/rob-reiner-michele-jake-nanon-williams-rcna608458",
-      "summary": "",
-      "published": "",
-      "title_zh": "父母去世一年后，杰克·雷纳开始为释放德克萨斯州监狱中的一名男子而奋斗"
-    },
-    {
-      "title": "Strong earthquake in China kills at least 61 and injures over 100",
-      "link": "https://www.nbcnews.com/world/asia/strong-earthquake-china-kills-least-37-rcna614442",
-      "summary": "",
-      "published": "",
-      "title_zh": "中国强烈地震已造成至少61人死亡、100多人受伤"
-    },
-    {
-      "title": "Who’s ahead in the 2028 Democratic presidential primary? Depends how you ask",
-      "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-      "summary": "",
-      "published": "",
-      "title_zh": "谁在 2028 年民主党总统初选中领先？取决于你如何询问"
-    },
-    {
-      "title": "Conservatives struggle to contest a key race in battleground Wisconsin",
-      "link": "https://www.nbcnews.com/politics/elections/conservatives-struggle-contest-key-race-battleground-wisconsin-rcna613697",
-      "summary": "",
-      "published": "",
-      "title_zh": "保守党在威斯康星州的战场上努力争夺关键竞选"
-    },
-    {
-      "title": "Poll: We asked Americans why they’re in their party. Big portions say it’s about the opposition.",
-      "link": "https://www.nbcnews.com/politics/2028-election/poll-americans-re-party-big-portions-say-s-opposition-rcna614120",
-      "summary": "",
-      "published": "",
-      "title_zh": "民意调查：我们询问美国人为什么加入他们的政党。很大一部分人说这是关于反对派的。"
-    },
-    {
-      "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
-      "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
-      "summary": "",
-      "published": "",
-      "title_zh": "《六百万美元的男人》明星李·梅杰斯去世，享年 87 岁"
-    },
-    {
-      "title": "Oklahoma police chief and all officers resign amid backlash over elderly woman’s arrest",
-      "link": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
-      "summary": "",
-      "published": "",
-      "title_zh": "俄克拉荷马州警察局长和所有警察因老年妇女被捕引发强烈抗议而辞职"
-    },
-    {
-      "title": "In a battle between Mahomes and Burrow, the Bengals’ new defense saved the day",
-      "link": "https://www.nbcnews.com/sports/nfl/mahomes-burrow-bengals-chiefs-defense-nfl-results-rcna614377",
-      "summary": "",
-      "published": "",
-      "title_zh": "在马霍姆斯和伯罗之间的战斗中，孟加拉虎队的新防守挽救了局面"
+      "title_zh": "钢人队鲁道夫手臂失灵，美洲虎防守关闭匹兹堡影响亚冠比赛"
     }
   ]
 }
