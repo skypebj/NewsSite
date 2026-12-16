@@ -1,6 +1,6 @@
 {
   "date": "20261216",
-  "total": 43,
+  "total": 47,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,320 +37,350 @@
   },
   "entries": [
     {
-      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-      "link": "",
-      "summary": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
-      "published": "",
-      "title_zh": "贝鲁特因真主党镇压威胁爆发冲突",
-      "summary_zh": "随着黎巴嫩政府发誓要解除真主党的武装，民兵和政党一直在动员其支持者，在首都贝鲁特引发街头抗议。"
-    },
-    {
-      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-      "link": "",
-      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
-      "published": "",
-      "title_zh": "印度西孟加拉邦被困矿工家属“痛苦等待”",
-      "summary_zh": "英国广播公司 (BBC) 南亚记者阿扎德·莫希里 (Azadeh Moshiri) 从现场报道，救援人员正试图营救其余被困矿工。"
-    },
-    {
-      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "link": "",
-      "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-      "published": "",
-      "title_zh": "最高法院同意审理特朗普对 E Jean Carroll 案的上诉",
-      "summary_zh": "2024 年，美国总统因诽谤作家 E Jean Carroll 被勒令支付 8330 万美元（6560 万英镑）。"
-    },
-    {
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "link": "",
-      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-      "published": "",
-      "title_zh": "他们建立了一个价值 2 亿美元的移民保释帝国 - 现在他们面临令人不安的虐待指控",
-      "summary_zh": "五名年轻男子对美国一家大型移民企业的前老板提出性侵犯指控。"
-    },
-    {
-      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-      "link": "",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "published": "",
-      "title_zh": "法国全国集会拒绝不参加奥斯维辛幸存者悼念活动的呼吁",
-      "summary_zh": "马琳·勒庞表示，在吉内特·科林卡的家人敦促不要参加全国集会后，全国向整个国家致敬。"
-    },
-    {
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "link": "",
-      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "published": "",
-      "title_zh": "Meta 在 180 亿美元和解后针对美国青少年推出变革",
-      "summary_zh": "青少年将被告知要休息一下屏幕，家长将能够部分控制他们的画面。"
-    },
-    {
-      "title": "Avengers: Doomsday receives scathing reviews from critics",
-      "link": "",
-      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-      "published": "",
-      "title_zh": "《复仇者联盟：世界末日》受到影评人的严厉批评",
-      "summary_zh": "批评者质疑漫威的多元宇宙跨界大片是否是该系列有史以来最糟糕的电影。"
-    },
-    {
-      "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
-      "link": "",
-      "summary": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
-      "published": "",
-      "title_zh": "“你的身体在说不”：减肥针如何改变圣诞节",
-      "summary_zh": "许多人表示，没有了对食物的渴望，他们的注意力就会转移到家庭上，但也有人承认，没有放纵的圣诞节会感觉很奇怪。"
-    },
-    {
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "link": "",
-      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "published": "",
-      "title_zh": "前俄亥俄州传教士因在海地性虐待儿童被判入狱 33 年",
-      "summary_zh": "45 岁的杰里亚·韦斯特 (Jeriah West) 告诉警方，15 年来他在海地猥亵了 30 多名男孩。"
-    },
-    {
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "link": "",
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "published": "",
-      "title_zh": "肯尼亚五人因食用感染炭疽病的河马肉而死亡",
-      "summary_zh": "当局敦促人们避免在家屠宰牲畜，并宣布了检疫措施。"
-    },
-    {
-      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says UK PM",
-      "link": "",
-      "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
-      "published": "",
-      "title_zh": "英国首相表示，大使特朗普备忘录的泄露可能会导致刑事制裁",
-      "summary_zh": "英国驻华盛顿大使撰写的备忘录泄露之际，正值世界领导人齐聚 G20 峰会之际。"
-    },
-    {
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "link": "",
-      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "published": "",
-      "title_zh": "据报道，考特尼·卡戴珊·巴克 (Kourtney Kardashian Barker) 的 Lemme 补充剂品牌价值 10 亿美元",
-      "summary_zh": "四年前，这位真人秀明星与他人共同创立了 Lemme，为女性生产保健品和膳食补充剂。"
-    },
-    {
-      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "link": "",
-      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-      "published": "",
-      "title_zh": "“无稽之谈”——俱乐部对曼城一月份的潜在转会感到沮丧",
-      "summary_zh": "其他英超俱乐部对曼城能否在今年一月的转会窗口开展业务表示失望。"
-    },
-    {
-      "title": "McIlroy to co-design course to host 2031 Ryder Cup",
-      "link": "",
-      "summary": "Rory McIlroy will help design the 2031 Ryder Cup course at Camiral alongside architect Gil Hanse and his partner Jim Wagner.",
-      "published": "",
-      "title_zh": "麦克罗伊将共同设计举办 2031 年莱德杯的球场",
-      "summary_zh": "罗里·麦克罗伊 (Rory McIlroy) 将与建筑师吉尔·汉斯 (Gil Hanse) 及其合作伙伴吉姆·瓦格纳 (Jim Wagner) 一起帮助设计卡米拉尔 2031 年莱德杯球场。"
-    },
-    {
-      "title": "Five sports added to Ahmedabad Commonwealth Games",
-      "link": "",
-      "summary": "Archery, badminton, shooting, squash and wrestling are confirmed for the 2030 Commonwealth Games, with the full line-up to be announced next year.",
-      "published": "",
-      "title_zh": "艾哈迈达巴德英联邦运动会新增五项比赛项目",
-      "summary_zh": "射箭、羽毛球、射击、壁球和摔跤已确定参加 2030 年英联邦运动会，完整阵容将于明年公布。"
-    },
-    {
-      "title": "Trump’s Iran blockade nears critical deadline as Tehran scrambles for financial lifeline",
+      "title": "Michelle Obama says on podcast she got self-pleasure advice alongside her daughters",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "随着德黑兰争夺金融生命线，特朗普对伊朗的封锁已接近关键期限"
+      "title_zh": "米歇尔·奥巴马在播客上表示，她和女儿们一起得到了自我愉悦的建议"
     },
     {
-      "title": "Socialist mayor’s first speech backfires when she calls out ‘greatest danger’ facing city",
+      "title": "AOC’s admission about late-night subway rides exposes glaring contrast with her past",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "社会党市长的第一次演讲适得其反，她呼吁城市面临“最大的危险”"
+      "title_zh": "AOC承认深夜乘坐地铁，这与她的过去形成鲜明对比"
     },
     {
-      "title": "Emergency agency tells families to keep food, cash on hand in wake of cyberattacks",
+      "title": "US axes another country's temporary protected status after 29 years",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "紧急机构告诉家庭在网络攻击后保留食物和现金"
+      "title_zh": "美国取消另一个国家29年后的临时保护地位"
     },
     {
-      "title": "HOA battle lands 78-year-old attorney in jail for protecting anonymous homeowners",
+      "title": "Pledge of Allegiance turns into major controversy after socialist official's bold move",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "HOA 之争导致 78 岁律师因保护匿名房主而入狱"
+      "title_zh": "社会主义官员大胆举动后，效忠誓言引发重大争议"
     },
     {
-      "title": "Study's viral claim about illegal immigration falls apart when critics spot big problem",
+      "title": "Left-wing mayor ousted after massive influx of Somalis stirred controversy",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "当批评者发现大问题时，有关非法移民的研究的病毒式主张就站不住脚了"
+      "title_zh": "索马里人大量涌入引发争议，左翼市长被罢免"
     },
     {
-      "title": "Mayor apologizes for ordering flags raised after they were lowered for slain police officer",
+      "title": "Teacher caught on dashcam spewing threats at border agent before deadly shooting",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "市长为因遇害警察而降旗而下令升旗道歉"
+      "title_zh": "枪击案发生前，老师被行车记录仪拍到向边防人员发出威胁"
     },
     {
-      "title": "Trump’s reunion with world leader strikes different tone after months of clashes",
+      "title": "Fans say they're 'disappointed' after beloved condensed soup is discontinued",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "经过数月的冲突后，特朗普与世界领导人的重聚呈现出不同的基调"
+      "title_zh": "粉丝们表示，他们对心爱的浓缩汤停产感到“失望”"
     },
     {
-      "title": "Husband found shot to death inside home as cops uncover wife's 'situationship': sheriff",
+      "title": "Cruise guests barred from using common item under strict new rule, effective immediately",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "警察发现妻子的“情况”后，发现丈夫在家中被枪杀：治安官"
+      "title_zh": "根据严格的新规定，邮轮客人禁止使用普通物品，立即生效"
     },
     {
-      "title": "JACKSON THOMPSON:Girls’ sports push hits breaking point after SCOTUS ruling on wrestler",
+      "title": "Teacher charged after teen driver allegedly blocked by vehicle with police lights",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杰克逊·汤普森：最高法院对摔跤运动员做出裁决后，女孩们的体育运动达到了临界点"
+      "title_zh": "青少年司机涉嫌被装有警灯的车辆挡住，老师被指控"
     },
     {
-      "title": "1,000-year-old canoe carved with fire and bear fat found intact in Midwestern lake",
+      "title": "Legendary ’70s rocker rushed to hospital before scheduled performance",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "中西部湖中发现完好无损的1000年前用火和熊脂雕刻的独木舟"
+      "title_zh": "70 年代传奇摇滚歌手在预定演出前被送往医院"
     },
     {
-      "title": "Diners face hidden restaurant fees before even sitting down: How to avoid them",
+      "title": "US warns citizens to avoid glass doors, brace for flight disruptions as threats escalate in Gulf nation",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "食客在坐下之前就面临隐藏的餐厅费用：如何避免它们"
+      "title_zh": "随着海湾国家威胁升级，美国警告公民避免使用玻璃门，做好应对航班中断的准备"
     },
     {
-      "title": "DEI agenda at city transit meeting in wake of fatal subway beating sparks fury",
+      "title": "JD Vance’s 9-year-old son bags trophy buck as proud dad highlights hunting adventure",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "致命地铁殴打事件引发愤怒后，DEI在城市交通会议上的议程"
+      "title_zh": "JD 万斯 9 岁的儿子赢得了奖杯，自豪的父亲强调狩猎冒险"
     },
     {
-      "title": "Powerful storm could ruin Christmas week travel, plans for millions of Americans",
+      "title": "Israeli forces fire into Syria compound 'by mistake' killing four UN peacekeepers",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "强大的风暴可能会破坏圣诞节周的旅行和数百万美国人的计划"
+      "title_zh": "以色列军队“错误地”向叙利亚大院开火，造成四名联合国维和人员死亡"
     },
     {
-      "title": "Tech executive allegedly stabbed to death by his teenage son inside their upscale home",
+      "title": "Musk urges parents to sign up for Trump Accounts before share rollout",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "据称，科技高管在高档住宅内被十几岁的儿子刺死"
+      "title_zh": "马斯克敦促家长在推出股票之前注册特朗普账户"
     },
     {
-      "title": "Share your take on SCOTUS ruling for competing against trans athletes",
+      "title": "16-foot python shatters quarter-inch glass, escapes enclosure at breeding facility",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "分享您对最高法院关于与跨性别运动员竞争的裁决的看法"
+      "title_zh": "16英尺长的蟒蛇打破了四分之一英寸的玻璃，逃离了繁殖设施的围栏"
     },
     {
-      "title": "Conservatives reveal top changes they want in how Republicans run the economy",
+      "title": "Son of illegal immigrants in US custody in connection with attempted bombing",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "保守派透露了他们希望共和党如何管理经济的最重要改变"
+      "title_zh": "非法移民之子因爆炸未遂被美国拘留"
     },
     {
-      "title": "Troy Aikman's next career move takes shape ahead of Super Bowl",
+      "title": "Get ready for holiday hosting with these Amazon deals, all 40% off or more",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特洛伊·艾克曼的下一步职业生涯在超级碗之前成型"
+      "title_zh": "享受这些亚马逊优惠，为度假托管做好准备，全部享受 40% 或更多折扣"
     },
     {
-      "title": "Illegal immigrants nabbed as police recover $200M in stolen chips from tech giant",
+      "title": "Former ‘super mayor’ arrested as feds say she funded lavish lifestyle on public dime",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "警方追回被盗科技巨头价值 2 亿美元的芯片 非法移民被捕"
+      "title_zh": "前“超级市长”因联邦调查局称她用公共资金资助奢华生活方式而被捕"
     },
     {
-      "title": "Olivia Dunne shreds 'hit piece' on boyfriend Paul Skenes as long MLB winter continues",
+      "title": "Country music star exposes double standard in outrage over Ella Langley's hunting photos",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "随着美国职业棒球大联盟(MLB)漫长冬季的继续，奥利维亚·邓恩(Olivia Dunne)撕碎了男友保罗·斯基内斯(Paul Skenes)的“热门作品”"
+      "title_zh": "乡村音乐明星揭露双重标准，对艾拉·兰利的狩猎照片感到愤怒"
     },
     {
-      "title": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
-      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230",
-      "summary": "",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "published": "",
-      "title_zh": "最高法院同意听取特朗普推翻 E. Jean Carroll 8300 万美元判决的提议"
+      "title_zh": "美国特使库什纳和威特科夫出席乌克兰与俄罗斯最大规模的囚犯交换",
+      "summary_zh": "周二至周三，白俄罗斯交换了 2,000 多名战俘，这是自俄罗斯战争开始以来最大规模的此类交换。"
     },
     {
-      "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-      "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
-      "summary": "",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "published": "",
-      "title_zh": "特朗普特使监督战争中最大规模的战俘交换，尽管美国对俄罗斯的热情令乌克兰感到沮丧"
+      "title_zh": "美国各州起诉 OpenAI、Anthropic 和谷歌，要求阻止“极其危险”的人工智能",
+      "summary_zh": "他们希望强制执行一系列安全措施，例如人工智能公司对其模型造成的损害承担责任。"
     },
     {
-      "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
-      "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
-      "summary": "",
+      "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
+      "link": "",
+      "summary": "In his year-end remarks, Prime Minister Mark Carney vowed to hold Iran accountable and praised his government's handling of challenges to Canada's sovereignty, including US tariffs.",
       "published": "",
-      "title_zh": "奇普斯和台湾：中国说特朗普在 G20 晚宴上对习近平说的话"
+      "title_zh": "加拿大将伊朗与多伦多犹太教堂和美国领事馆枪击事件联系起来",
+      "summary_zh": "加拿大总理马克·卡尼在年终讲话中发誓要追究伊朗的责任，并赞扬加拿大政府处理加拿大主权挑战（包括美国关税）的方式。"
     },
     {
-      "title": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
-      "link": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
-      "summary": "",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "link": "",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
       "published": "",
-      "title_zh": "报道称，黄仁勋在秘密证词中承认与更多外国人发生性关系"
+      "title_zh": "英伟达老板黄在闭门听证会上承认与外国人发生更多性接触",
+      "summary_zh": "在黄仁勋重新担任这家人工智能巨头首席执行官几周后，可能会加强对他的审查。"
     },
     {
-      "title": "How Edible Arrangements is dealing with the cost of tariffs",
-      "link": "https://www.nbcnews.com/business/ceo-interviews/edible-arrangements-dealing-cost-tariffs-rcna612883",
-      "summary": "",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "link": "",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "published": "",
-      "title_zh": "Edible Arrangements 如何应对关税成本"
+      "title_zh": "明尼苏达州寻求逮捕因亚历克斯·普雷蒂之死而被指控的移民代理",
+      "summary_zh": "赫苏斯·奥乔亚 (Jesus Ochoa) 已在全国范围内发出逮捕令，他被控谋杀美国公民。"
     },
     {
-      "title": "Democrats’ bill calls for ban on electric shock gloves by ICE, other federal officers",
-      "link": "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698",
-      "summary": "",
+      "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
+      "link": "",
+      "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
       "published": "",
-      "title_zh": "民主党法案呼吁禁止 ICE 和其他联邦官员佩戴电击手套"
+      "title_zh": "班克斯透露他是威尔士笑脸黄色气球艺术品的幕后黑手",
+      "summary_zh": "这件被班克斯命名为“办公室派对”的艺术品出现在纽波特的斯金纳街。"
     },
     {
-      "title": "Four states sue to halt major tech companies from developing dangerous AI",
-      "link": "https://www.nbcnews.com/tech/tech-news/four-states-sue-halt-major-tech-companies-developing-dangerous-ai-rcna614484",
-      "summary": "",
+      "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+      "link": "",
+      "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
       "published": "",
-      "title_zh": "四个州提起诉讼，要求阻止大型科技公司开发危险的人工智能"
+      "title_zh": "“我们聊得很开心”：新哈利·波特谈会见丹尼尔·雷德克里夫",
+      "summary_zh": "新版《哈利·波特》的前两集将于圣诞节上映。"
     },
     {
-      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a headset outage",
-      "link": "https://www.nbcnews.com/sports/nfl/nfl-headset-outage-walk-talkies-cleveland-browns-rcna614824",
-      "summary": "",
+      "title": "BBC funding is changing - how do other countries pay for public service broadcasting?",
+      "link": "",
+      "summary": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
       "published": "",
-      "title_zh": "手势、对讲机和四分卫争夺：NFL 球队如何应对耳机故障"
+      "title_zh": "BBC 的资金来源正在发生变化 - 其他国家如何支付公共服务广播费用？",
+      "summary_zh": "公共服务广播公司通过电视、广播和数字频道制作新闻、教育和娱乐节目。"
     },
     {
-      "title": "Automation for hackers",
-      "link": "https://www.nbcnews.com/tech/security/ai-program-artex-supercharging-cyberattacks-world-rcna611305",
+      "title": "What's behind Marvel's Avengers: Doomsday's bad reviews?",
+      "link": "",
+      "summary": "Film critics have delivered a stinging assessment of blockbuster Avengers: Doomsday following months of promotional hype.",
+      "published": "",
+      "title_zh": "漫威《复仇者联盟：世界末日》差评背后的原因是什么？",
+      "summary_zh": "经过几个月的宣传炒作后，影评人对大片《复仇者联盟：世界末日》做出了尖锐的评价。"
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "link": "",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "published": "",
+      "title_zh": "以色列总理谴责反政府抗议中针对阿拉伯人的“种族主义”袭击",
+      "summary_zh": "加迪·艾森科特说，耶路撒冷的示威者袭击路人和驾车者，越过了“红​​线”。"
+    },
+    {
+      "title": "New BBC licence fee plan for every household set out by UK government",
+      "link": "",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "published": "",
+      "title_zh": "英国政府为每个家庭制定新的 BBC 许可费计划",
+      "summary_zh": "BBC 总干事马特·布里廷 (Matt Brittin) 对这一计划表示欢迎，称 BBC 现在需要“重塑”向公众提供服务的方式。"
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "link": "",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "published": "",
+      "title_zh": "佛罗里达夫妇在托儿所宠物浣熊杀死婴儿后被指控",
+      "summary_zh": "警方称，这只即将被安乐死的浣熊被留在家庭经营的托儿所“自由漫步”。"
+    },
+    {
+      "title": "Falling ceiling panel at G20 interrupts Australia prime minister's press conference",
+      "link": "",
+      "summary": "The ceiling panel came loose during an event on Tuesday hosted by Prime Minister Anthony Albanese at Trump National Doral Miami.",
+      "published": "",
+      "title_zh": "G20天花板坠落中断澳大利亚总理新闻发布会",
+      "summary_zh": "周二，总理安东尼·阿尔巴内塞在迈阿密特朗普国家多拉尔举办的一场活动中，天花板出现松动。"
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "link": "",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "published": "",
+      "title_zh": "美国最高法院将审查 E Jean Carroll 对特朗普的判决",
+      "summary_zh": "2024 年，美国总统因诽谤作家 E Jean Carroll 被勒令支付 8300 万美元（6600 万英镑）。"
+    },
+    {
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "link": "",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
+      "published": "",
+      "title_zh": "前高盛银行家因行贿加纳官员在美国被判入狱 10 年",
+      "summary_zh": "美国法院没有透露涉案官员的名字，加纳也没有人因此事受到指控。"
+    },
+    {
+      "title": "Russo hits hat-trick as Arsenal thrash Inter Milan",
+      "link": "",
+      "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still must settle for a place in the Women's Champions League knockout play-offs.",
+      "published": "",
+      "title_zh": "阿森纳大胜国际米兰 鲁索上演帽子戏法",
+      "summary_zh": "阿莱西娅·鲁索 (Alessia Russo) 上演帽子戏法，帮助阿森纳在意大利击败国际米兰，但她们仍然必须在女子冠军联赛淘汰赛中获得一席之地。"
+    },
+    {
+      "title": "Palace into semis as Timber strike sees off Sunderland",
+      "link": "",
+      "summary": "Quinten Timber scores his first Crystal Palace goal as they beat Sunderland to reach the EFL Cup semi-finals for the first time since 2012.",
+      "published": "",
+      "title_zh": "森林队击球击败桑德兰，水晶宫进入半决赛",
+      "summary_zh": "昆腾·蒂伯 (Quinten Timber) 攻入了他在水晶宫的第一个进球，帮助水晶宫击败桑德兰，自 2012 年以来首次进入联赛杯半决赛。"
+    },
+    {
+      "title": "How Vance is charting a course to stand on his own without alienating Trump",
+      "link": "https://www.nbcnews.com/politics/jd-vance/vance-charting-course-alienating-trump-rcna614543",
       "summary": "",
       "published": "",
-      "title_zh": "黑客自动化"
+      "title_zh": "万斯如何在不疏远特朗普的情况下制定一条独立之路"
+    },
+    {
+      "title": "New York Attorney General Letitia James investigating Nvidia, source says",
+      "link": "https://www.nbcnews.com/business/business-news/new-york-attorney-general-letitia-james-investigating-nvidia-source-sa-rcna614967",
+      "summary": "",
+      "published": "",
+      "title_zh": "消息人士称，纽约总检察长 Letitia James 正在调查 Nvidia"
+    },
+    {
+      "title": "Howard Lutnick to face grilling similar to Huang’s Senate hearing, Warren says",
+      "link": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-ukraine-china-ai-iran-fisa-congress-live-updates-rcna614823",
+      "summary": "",
+      "published": "",
+      "title_zh": "沃伦表示，霍华德·卢特尼克将面临与黄的参议院听证会类似的拷问"
+    },
+    {
+      "title": "Agent charged in Alex Pretti killing changed after he joined agency, ex-wife says in court document",
+      "link": "https://www.nbcnews.com/news/us-news/border-patrol-agent-charged-alex-pretti-killing-changed-joined-agency-rcna614931",
+      "summary": "",
+      "published": "",
+      "title_zh": "前妻在法庭文件中称，被控谋杀亚历克斯·普雷蒂的特工在加入代理机构后发生了变化"
+    },
+    {
+      "title": "Google backs down on forcing AI search on student devices",
+      "link": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+      "summary": "",
+      "published": "",
+      "title_zh": "谷歌放弃在学生设备上强制进行人工智能搜索"
+    },
+    {
+      "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
+      "link": "https://www.nbcnews.com/politics/congress/sen-mark-kelly-introduces-sweeping-ai-safeguards-rcna614742",
+      "summary": "",
+      "published": "",
+      "title_zh": "参议员马克·凯利 (Mark Kelly) 引入了全面的人工智能保护措施，因为他认为人工智能可能会造成“严重伤害”"
+    },
+    {
+      "title": "‘I started wailing’: Ukrainian mother reunites with son after historic POW swap",
+      "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-prisoner-exchange-mother-reunited-son-rcna614893",
+      "summary": "",
+      "published": "",
+      "title_zh": "“我开始哭泣”：乌克兰母亲在历史性战俘交换后与儿子团聚"
+    },
+    {
+      "title": "Trump’s handpicked emissaries struggle to end the Russia-Ukraine war",
+      "link": "https://www.nbcnews.com/politics/trump-administration/trump-picks-steve-witkoff-jared-kushner-struggle-russia-ukraine-war-rcna613497",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普精心挑选的特使努力结束俄罗斯-乌克兰战争"
+    },
+    {
+      "title": "Disney’s Marvel faces its own ‘doomsday’ as some critics pan latest ‘Avengers’",
+      "link": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016",
+      "summary": "",
+      "published": "",
+      "title_zh": "迪士尼漫威面临自己的“世界末日”，一些评论家批评最新的《复仇者联盟》"
+    },
+    {
+      "title": "Texas Tech’s QB will play vs. Miami even if CFP rules team must forfeit, board chair says",
+      "link": "https://www.nbcnews.com/sports/college-football/texas-tech-thomas-castellanos-miami-college-football-playoff-rcna614969",
+      "summary": "",
+      "published": "",
+      "title_zh": "董事会主席表示，即使 CFP 规定球队必须放弃，德州理工大学的四分卫仍将与迈阿密队比赛"
+    },
+    {
+      "title": "Golden State’s playbook",
+      "link": "https://www.nbcnews.com/sports/wnba/golden-state-valkyries-wnba-champions-nba-rcna612738",
+      "summary": "",
+      "published": "",
+      "title_zh": "金州勇士队的战术手册"
     }
   ]
 }
