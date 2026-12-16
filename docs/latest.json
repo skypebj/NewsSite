@@ -1,6 +1,6 @@
 {
   "date": "20261216",
-  "total": 49,
+  "total": 43,
   "sources": {
     "theguardian": {
       "status": "ok",
@@ -37,366 +37,320 @@
   },
   "entries": [
     {
-      "title": "SCOTUS makes ruling in trans sports case, Alito offers blistering dissent",
+      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+      "link": "",
+      "summary": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
+      "published": "",
+      "title_zh": "贝鲁特因真主党镇压威胁爆发冲突",
+      "summary_zh": "随着黎巴嫩政府发誓要解除真主党的武装，民兵和政党一直在动员其支持者，在首都贝鲁特引发街头抗议。"
+    },
+    {
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "link": "",
+      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+      "published": "",
+      "title_zh": "印度西孟加拉邦被困矿工家属“痛苦等待”",
+      "summary_zh": "英国广播公司 (BBC) 南亚记者阿扎德·莫希里 (Azadeh Moshiri) 从现场报道，救援人员正试图营救其余被困矿工。"
+    },
+    {
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "",
+      "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+      "published": "",
+      "title_zh": "最高法院同意审理特朗普对 E Jean Carroll 案的上诉",
+      "summary_zh": "2024 年，美国总统因诽谤作家 E Jean Carroll 被勒令支付 8330 万美元（6560 万英镑）。"
+    },
+    {
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "link": "",
+      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "published": "",
+      "title_zh": "他们建立了一个价值 2 亿美元的移民保释帝国 - 现在他们面临令人不安的虐待指控",
+      "summary_zh": "五名年轻男子对美国一家大型移民企业的前老板提出性侵犯指控。"
+    },
+    {
+      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+      "link": "",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "published": "",
+      "title_zh": "法国全国集会拒绝不参加奥斯维辛幸存者悼念活动的呼吁",
+      "summary_zh": "马琳·勒庞表示，在吉内特·科林卡的家人敦促不要参加全国集会后，全国向整个国家致敬。"
+    },
+    {
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "link": "",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "published": "",
+      "title_zh": "Meta 在 180 亿美元和解后针对美国青少年推出变革",
+      "summary_zh": "青少年将被告知要休息一下屏幕，家长将能够部分控制他们的画面。"
+    },
+    {
+      "title": "Avengers: Doomsday receives scathing reviews from critics",
+      "link": "",
+      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "published": "",
+      "title_zh": "《复仇者联盟：世界末日》受到影评人的严厉批评",
+      "summary_zh": "批评者质疑漫威的多元宇宙跨界大片是否是该系列有史以来最糟糕的电影。"
+    },
+    {
+      "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
+      "link": "",
+      "summary": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
+      "published": "",
+      "title_zh": "“你的身体在说不”：减肥针如何改变圣诞节",
+      "summary_zh": "许多人表示，没有了对食物的渴望，他们的注意力就会转移到家庭上，但也有人承认，没有放纵的圣诞节会感觉很奇怪。"
+    },
+    {
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "link": "",
+      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "published": "",
+      "title_zh": "前俄亥俄州传教士因在海地性虐待儿童被判入狱 33 年",
+      "summary_zh": "45 岁的杰里亚·韦斯特 (Jeriah West) 告诉警方，15 年来他在海地猥亵了 30 多名男孩。"
+    },
+    {
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "link": "",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "published": "",
+      "title_zh": "肯尼亚五人因食用感染炭疽病的河马肉而死亡",
+      "summary_zh": "当局敦促人们避免在家屠宰牲畜，并宣布了检疫措施。"
+    },
+    {
+      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says UK PM",
+      "link": "",
+      "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+      "published": "",
+      "title_zh": "英国首相表示，大使特朗普备忘录的泄露可能会导致刑事制裁",
+      "summary_zh": "英国驻华盛顿大使撰写的备忘录泄露之际，正值世界领导人齐聚 G20 峰会之际。"
+    },
+    {
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "link": "",
+      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "published": "",
+      "title_zh": "据报道，考特尼·卡戴珊·巴克 (Kourtney Kardashian Barker) 的 Lemme 补充剂品牌价值 10 亿美元",
+      "summary_zh": "四年前，这位真人秀明星与他人共同创立了 Lemme，为女性生产保健品和膳食补充剂。"
+    },
+    {
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "link": "",
+      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "published": "",
+      "title_zh": "“无稽之谈”——俱乐部对曼城一月份的潜在转会感到沮丧",
+      "summary_zh": "其他英超俱乐部对曼城能否在今年一月的转会窗口开展业务表示失望。"
+    },
+    {
+      "title": "McIlroy to co-design course to host 2031 Ryder Cup",
+      "link": "",
+      "summary": "Rory McIlroy will help design the 2031 Ryder Cup course at Camiral alongside architect Gil Hanse and his partner Jim Wagner.",
+      "published": "",
+      "title_zh": "麦克罗伊将共同设计举办 2031 年莱德杯的球场",
+      "summary_zh": "罗里·麦克罗伊 (Rory McIlroy) 将与建筑师吉尔·汉斯 (Gil Hanse) 及其合作伙伴吉姆·瓦格纳 (Jim Wagner) 一起帮助设计卡米拉尔 2031 年莱德杯球场。"
+    },
+    {
+      "title": "Five sports added to Ahmedabad Commonwealth Games",
+      "link": "",
+      "summary": "Archery, badminton, shooting, squash and wrestling are confirmed for the 2030 Commonwealth Games, with the full line-up to be announced next year.",
+      "published": "",
+      "title_zh": "艾哈迈达巴德英联邦运动会新增五项比赛项目",
+      "summary_zh": "射箭、羽毛球、射击、壁球和摔跤已确定参加 2030 年英联邦运动会，完整阵容将于明年公布。"
+    },
+    {
+      "title": "Trump’s Iran blockade nears critical deadline as Tehran scrambles for financial lifeline",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "最高法院对跨性别运动案件做出裁决，阿利托提出强烈异议"
+      "title_zh": "随着德黑兰争夺金融生命线，特朗普对伊朗的封锁已接近关键期限"
     },
     {
-      "title": "White House draws attention to one notable omission from historic G20 declaration",
+      "title": "Socialist mayor’s first speech backfires when she calls out ‘greatest danger’ facing city",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "白宫提请注意历史性 G20 宣言中的一个显着遗漏"
+      "title_zh": "社会党市长的第一次演讲适得其反，她呼吁城市面临“最大的危险”"
     },
     {
-      "title": "Trump responds to Zelenskyy’s remarks on ending the war and leaving office",
+      "title": "Emergency agency tells families to keep food, cash on hand in wake of cyberattacks",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普回应泽伦斯基关于结束战争和卸任的言论"
+      "title_zh": "紧急机构告诉家庭在网络攻击后保留食物和现金"
     },
     {
-      "title": "Iranian military ordered to break US blockade as Tehran warns of retaliation",
+      "title": "HOA battle lands 78-year-old attorney in jail for protecting anonymous homeowners",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗军方下令打破美国封锁，德黑兰警告称将进行报复"
+      "title_zh": "HOA 之争导致 78 岁律师因保护匿名房主而入狱"
     },
     {
-      "title": "Nvidia CEO reportedly admits to more affairs as lawmakers revisit past testimony",
+      "title": "Study's viral claim about illegal immigration falls apart when critics spot big problem",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "据报道，随着立法者重新审视过去的证词，英伟达首席执行官承认了更多的风流韵事"
+      "title_zh": "当批评者发现大问题时，有关非法移民的研究的病毒式主张就站不住脚了"
     },
     {
-      "title": "Nationwide arrest warrant issued for Border Patrol agent charged in Alex Pretti’s death",
+      "title": "Mayor apologizes for ordering flags raised after they were lowered for slain police officer",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "对涉嫌杀害亚历克斯·普雷蒂的边境巡逻人员发出全国逮捕令"
+      "title_zh": "市长为因遇害警察而降旗而下令升旗道歉"
     },
     {
-      "title": "Senate blocks bid to let states keep Daylight Saving Time year-round",
+      "title": "Trump’s reunion with world leader strikes different tone after months of clashes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "参议院否决让各州全年保留夏令时的提议"
+      "title_zh": "经过数月的冲突后，特朗普与世界领导人的重聚呈现出不同的基调"
     },
     {
-      "title": "Beloved '90s drink mix flavor returns to store shelves after disappearing for decades",
+      "title": "Husband found shot to death inside home as cops uncover wife's 'situationship': sheriff",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "深受喜爱的 90 年代混合饮料口味在消失数十年后重返商店货架"
+      "title_zh": "警察发现妻子的“情况”后，发现丈夫在家中被枪杀：治安官"
     },
     {
-      "title": "Sheriff stuns with unexpected conclusion in fatal campsite shooting of politician's son",
+      "title": "JACKSON THOMPSON:Girls’ sports push hits breaking point after SCOTUS ruling on wrestler",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "政客儿子露营地遭枪击身亡，治安官得出意外结论，令人震惊"
+      "title_zh": "杰克逊·汤普森：最高法院对摔跤运动员做出裁决后，女孩们的体育运动达到了临界点"
     },
     {
-      "title": "Rock star snaps, shoves fan during chaotic hotel clash caught on camera",
+      "title": "1,000-year-old canoe carved with fire and bear fat found intact in Midwestern lake",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "摇滚明星在混乱的酒店冲突中推搡粉丝"
+      "title_zh": "中西部湖中发现完好无损的1000年前用火和熊脂雕刻的独木舟"
     },
     {
-      "title": "Two LaGuardia controllers fired for leaving early on night of fatal crash",
+      "title": "Diners face hidden restaurant fees before even sitting down: How to avoid them",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "两名拉瓜迪亚机场管制员因在致命事故当晚提前离开而被解雇"
+      "title_zh": "食客在坐下之前就面临隐藏的餐厅费用：如何避免它们"
     },
     {
-      "title": "Forever chemical fears force major equipment overhaul at popular food chain",
+      "title": "DEI agenda at city transit meeting in wake of fatal subway beating sparks fury",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "永远的化学恐惧迫使流行食物链的主要设备进行检修"
+      "title_zh": "致命地铁殴打事件引发愤怒后，DEI在城市交通会议上的议程"
     },
     {
-      "title": "Shooting at busy shopping center leaves 2 men dead and 2 seriously injured",
+      "title": "Powerful storm could ruin Christmas week travel, plans for millions of Americans",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "繁忙购物中心发生枪击事件，造成 2 人死亡、2 人重伤"
+      "title_zh": "强大的风暴可能会破坏圣诞节周的旅行和数百万美国人的计划"
     },
     {
-      "title": "Cliff Barackman plays real Sasquatch audio and shares a 2026 DNA study",
+      "title": "Tech executive allegedly stabbed to death by his teenage son inside their upscale home",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Cliff Barackman 播放真实的大脚野人音频并分享 2026 年 DNA 研究"
+      "title_zh": "据称，科技高管在高档住宅内被十几岁的儿子刺死"
     },
     {
-      "title": "SOUND OFF:What do you think about former President Bush's tribute to Pelosi?",
+      "title": "Share your take on SCOTUS ruling for competing against trans athletes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "声音关闭：您如何看待前总统布什向佩洛西致敬？"
+      "title_zh": "分享您对最高法院关于与跨性别运动员竞争的裁决的看法"
     },
     {
-      "title": "LAURA INGRAHAM:Liberals in charge must end their ‘pro-criminal’ policies",
+      "title": "Conservatives reveal top changes they want in how Republicans run the economy",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "劳拉·英格拉汉姆：执政的自由党必须结束他们的“支持犯罪”政策"
+      "title_zh": "保守派透露了他们希望共和党如何管理经济的最重要改变"
     },
     {
-      "title": "High school teacher's mugshot shows smile after alleged student sex act",
+      "title": "Troy Aikman's next career move takes shape ahead of Super Bowl",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "高中老师在涉嫌学生性行为后的照片中露出微笑"
+      "title_zh": "特洛伊·艾克曼的下一步职业生涯在超级碗之前成型"
     },
     {
-      "title": "Give a bag that 'looks like a million bucks' this Christmas starting at $79 at Kate Spade Outlet",
+      "title": "Illegal immigrants nabbed as police recover $200M in stolen chips from tech giant",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "今年圣诞节，在 Kate Spade Outlet 赠送一款“看起来价值百万美元”的包包，起价 79 美元"
+      "title_zh": "警方追回被盗科技巨头价值 2 亿美元的芯片 非法移民被捕"
     },
     {
-      "title": "Ilhan Omar probe developments suggest ‘very serious smoke,’ Guy Benson says",
+      "title": "Olivia Dunne shreds 'hit piece' on boyfriend Paul Skenes as long MLB winter continues",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊尔汗·奥马尔探测器的进展表明“烟雾非常严重”，盖伊·本森说"
+      "title_zh": "随着美国职业棒球大联盟(MLB)漫长冬季的继续，奥利维亚·邓恩(Olivia Dunne)撕碎了男友保罗·斯基内斯(Paul Skenes)的“热门作品”"
     },
     {
-      "title": "Colombia seeks US extradition of four suspects in alleged drone attack on president",
-      "link": "",
+      "title": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
+      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230",
       "summary": "",
       "published": "",
-      "title_zh": "哥伦比亚寻求美国引渡涉嫌无人机袭击总统的四名嫌疑人"
+      "title_zh": "最高法院同意听取特朗普推翻 E. Jean Carroll 8300 万美元判决的提议"
     },
     {
-      "title": "Divisions over Ukraine overshadow Trump's G20 summit",
-      "link": "",
-      "summary": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.",
-      "published": "",
-      "title_zh": "乌克兰问题的分歧给特朗普的G20峰会蒙上阴影",
-      "summary_zh": "BBC 北美编辑莎拉·史密斯 (Sarah Smith) 写道，特朗普在迈阿密举行的 G20 峰会的主要特点不是全球经济增长，而是俄罗斯乌克兰战争的分歧。"
-    },
-    {
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "link": "",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "published": "",
-      "title_zh": "特朗普同意在 BBC 诽谤诉讼中宣誓回答问题",
-      "summary_zh": "周二律师达成协议后，美国总统预计将从 1 月 19 日起出庭作证。"
-    },
-    {
-      "title": "New Zealand lays manslaughter charges over Pike River mine disaster",
-      "link": "",
-      "summary": "Police say a man has been arrested overseas and is awaiting extradition to face 29 manslaughter charges.",
-      "published": "",
-      "title_zh": "新西兰对派克河矿难提出过失杀人罪",
-      "summary_zh": "警方称，一名男子已在海外被捕，正在等待引渡，面临 29 项过失杀人指控。"
-    },
-    {
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "link": "",
-      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
-      "published": "",
-      "title_zh": "美国移民代理因亚历克斯·普雷蒂枪击案被控谋杀",
-      "summary_zh": "边境巡逻人员耶稣·奥乔亚因杀害美国公民普雷蒂而面临两项谋杀罪，普雷蒂的死引发了全国范围的抗议活动。"
-    },
-    {
-      "title": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want'",
-      "link": "",
+      "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+      "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871",
       "summary": "",
       "published": "",
-      "title_zh": "《复仇者联盟：世界末日》评论：“懒惰”的漫威超级英雄超级大片给了“粉丝们他们想要的东西”"
+      "title_zh": "特朗普特使监督战争中最大规模的战俘交换，尽管美国对俄罗斯的热情令乌克兰感到沮丧"
     },
     {
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "link": "",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "published": "",
-      "title_zh": "观看：乌克兰与俄罗斯重大囚犯交换中人群越境",
-      "summary_zh": "周二大约有 1,000 名囚犯被交换，预计未来几天还会有更多囚犯被交换。"
-    },
-    {
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "link": "",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "published": "",
-      "title_zh": "观看：尝试韩国免费的官方人工智能聊天机器人",
-      "summary_zh": "首尔记者 Jake Kwon 尝试了政府支持的“全民人工智能”服务。"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "published": "",
-      "title_zh": "G20暴露特朗普与盟友在俄罗斯问题上的分歧",
-      "summary_zh": "英国广播公司 (BBC) 的莎拉·史密斯 (Sarah Smith) 重点介绍了峰会的关键时刻，以及美国与其最亲密伙伴之间出现的分歧。"
-    },
-    {
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "link": "",
-      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "published": "",
-      "title_zh": "为什么特朗普在 G20 新闻发布会上的讲话对乌克兰很重要",
-      "summary_zh": "佛罗里达州的最后一天即将结束时，英国广播公司 (BBC) 的汤姆·贝特曼 (Tom Bateman) 正在房间里参加美国总统的新闻发布会。"
-    },
-    {
-      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-      "link": "",
-      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-      "published": "",
-      "title_zh": "伯纳姆坚称英国在“战略失败”争端后对俄罗斯在乌克兰问题上的立场不变",
-      "summary_zh": "前首相鲍里斯·约翰逊批评伯纳姆称英国不寻求“战略性击败俄罗斯”。"
-    },
-    {
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "link": "",
-      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-      "published": "",
-      "title_zh": "芭蕾舞帮助内罗毕最大贫民窟的孩子们实现梦想",
-      "summary_zh": "犯罪、少女怀孕和儿童缺乏安全空间是基贝拉贫民窟家庭面临的挑战。"
-    },
-    {
-      "title": "The teen sprinter whose unusual style went viral",
-      "link": "",
-      "summary": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
-      "published": "",
-      "title_zh": "这位青少年短跑运动员的不同寻常的风格迅速走红",
-      "summary_zh": "青少年布朗森·赫恩-史密斯不同寻常的跑步风格已经广为人知，但这种风格也为他赢得了奖牌，并吸引了一些体育界大腕的注意。"
-    },
-    {
-      "title": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
-      "link": "",
-      "summary": "Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.",
-      "published": "",
-      "title_zh": "曲棍球和马术自动失去 2032 年奥运会参赛资格",
-      "summary_zh": "曲棍球、高尔夫和所有三项马术比赛都将自动错过 2032 年布里斯班奥运会的参赛资格。"
-    },
-    {
-      "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
-      "link": "",
-      "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
-      "published": "",
-      "title_zh": "印美贸易协议：双方从5000亿美元的协议中获得了什么？",
-      "summary_zh": "印度和美国宣布达成 5000 亿美元的贸易协议，但关税、市场准入和利益的关键细节仍不清楚。"
-    },
-    {
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "link": "",
-      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "published": "",
-      "title_zh": "一名男学生杀死了一名女孩，后来因精神错乱而被无罪释放。现在她妈妈正在起诉",
-      "summary_zh": "Apple Wong 正在起诉这名男孩、他的父母、学校官员和马来西亚政府。"
-    },
-    {
-      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-      "link": "",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-      "published": "",
-      "title_zh": "曼城的上诉是结束的开始还是开始的结束？",
-      "summary_zh": "这个故事似乎没有明确的终点——但我们什么时候才能最终知道曼城会发生什么？"
-    },
-    {
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "link": "",
-      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "published": "",
-      "title_zh": "以色列和欧盟高级外交官承诺修复紧张关系",
-      "summary_zh": "当欧盟外交政策负责人和以色列外交部长讨论加沙战争和约旦河西岸定居者暴力时，气氛积极。"
-    },
-    {
-      "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-      "link": "",
-      "summary": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
-      "published": "",
-      "title_zh": "哈利和梅根在家里与阿奇和莉莉贝特分享圣诞贺卡",
-      "summary_zh": "这对夫妇的婚礼摄影师克里斯·阿勒顿在他们英国的新家拍摄了这张圣诞照片。"
-    },
-    {
-      "title": "Uganda arrests former army commander for 'subversive activities'",
-      "link": "",
-      "summary": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
-      "published": "",
-      "title_zh": "乌干达因“颠覆活动”逮捕前陆军司令",
-      "summary_zh": "格雷戈里·穆吉沙·蒙图 (Gregory Mugisha Muntu) 在今年的总统选举中以 0.5% 的得票率排名第四。"
-    },
-    {
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "link": "",
-      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "published": "",
-      "title_zh": "俄克拉荷马镇警察因暴力交通堵塞而退出",
-      "summary_zh": "一名警察对一名 70 岁的妇女使用电击枪，造成的后果导致活动被取消。"
-    },
-    {
-      "title": "Praise for Putin and MAGA goodie bags: Trump wraps G20 summit at his golf club",
-      "link": "https://www.nbcnews.com/politics/donald-trump/praise-putin-maga-goodie-bags-trump-wraps-hosting-g20-summit-golf-club-rcna614751",
+      "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+      "link": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
       "summary": "",
       "published": "",
-      "title_zh": "对普京和 MAGA 礼包的赞扬：特朗普在他的高尔夫俱乐部结束了 G20 峰会"
+      "title_zh": "奇普斯和台湾：中国说特朗普在 G20 晚宴上对习近平说的话"
     },
     {
-      "title": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-      "link": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781",
+      "title": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+      "link": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
       "summary": "",
       "published": "",
-      "title_zh": "移民代理因在明尼阿波利斯枪击亚历克斯·普雷蒂而被控谋杀"
+      "title_zh": "报道称，黄仁勋在秘密证词中承认与更多外国人发生性关系"
     },
     {
-      "title": "U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
-      "link": "https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743",
+      "title": "How Edible Arrangements is dealing with the cost of tariffs",
+      "link": "https://www.nbcnews.com/business/ceo-interviews/edible-arrangements-dealing-cost-tariffs-rcna612883",
       "summary": "",
       "published": "",
-      "title_zh": "随着古巴压力加大，美国军方计划向关塔那摩湾派遣部队"
+      "title_zh": "Edible Arrangements 如何应对关税成本"
     },
     {
-      "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
-      "link": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
+      "title": "Democrats’ bill calls for ban on electric shock gloves by ICE, other federal officers",
+      "link": "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698",
       "summary": "",
       "published": "",
-      "title_zh": "官员称，大陪审团拒绝在法官驳回的司法部案件中起诉詹姆斯·科米"
+      "title_zh": "民主党法案呼吁禁止 ICE 和其他联邦官员佩戴电击手套"
     },
     {
-      "title": "U.S. Army specialist testifies he committed no crimes in Polymarket bet on Maduro’s capture",
-      "link": "https://www.nbcnews.com/news/us-news/us-army-specialist-testifies-committed-no-crimes-polymarket-bet-maduro-rcna614816",
+      "title": "Four states sue to halt major tech companies from developing dangerous AI",
+      "link": "https://www.nbcnews.com/tech/tech-news/four-states-sue-halt-major-tech-companies-developing-dangerous-ai-rcna614484",
       "summary": "",
       "published": "",
-      "title_zh": "美国陆军专家证实他在Polymarket押注马杜罗被捕时没有犯下任何罪行"
+      "title_zh": "四个州提起诉讼，要求阻止大型科技公司开发危险的人工智能"
     },
     {
-      "title": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
-      "link": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+      "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a headset outage",
+      "link": "https://www.nbcnews.com/sports/nfl/nfl-headset-outage-walk-talkies-cleveland-browns-rcna614824",
       "summary": "",
       "published": "",
-      "title_zh": "消费者在社交媒体上强烈反对后，Chipotle 将移除不粘烤架盖"
+      "title_zh": "手势、对讲机和四分卫争夺：NFL 球队如何应对耳机故障"
     },
     {
-      "title": "Hundreds of oil-covered birds found along California’s coastline",
-      "link": "https://www.nbcnews.com/video/hundreds-of-sick-oil-covered-birds-appear-on-california-coast-275325509532",
+      "title": "Automation for hackers",
+      "link": "https://www.nbcnews.com/tech/security/ai-program-artex-supercharging-cyberattacks-world-rcna611305",
       "summary": "",
       "published": "",
-      "title_zh": "加州海岸线发现数百只被石油覆盖的鸟类"
-    },
-    {
-      "title": "25+ last-minute gifts that don’t look like you left shopping until now",
-      "link": "https://www.nbcnews.com/select/shopping/best-last-minute-gifts-rcna613965",
-      "summary": "",
-      "published": "",
-      "title_zh": "超过 25 件最后一刻的礼物，看起来不像您现在才离开购物的样子"
-    },
-    {
-      "title": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
-      "link": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
-      "summary": "",
-      "published": "",
-      "title_zh": "被指控谋杀亚历克斯·普雷蒂的移民代理将抗议活动称为“资金充足的犯罪阴谋”"
+      "title_zh": "黑客自动化"
     }
   ]
 }
