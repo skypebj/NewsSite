@@ -1,12 +1,16 @@
 {
   "date": "20261217",
-  "total": 35,
+  "total": 41,
   "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
     "theguardian": {
       "status": "ok",
       "entries": 0
     },
-    "bbc": {
+    "cnn": {
       "status": "ok",
       "entries": 0
     },
@@ -14,15 +18,11 @@
       "status": "ok",
       "entries": 0
     },
-    "nbcnews": {
-      "status": "ok",
-      "entries": 0
-    },
     "nytimes": {
       "status": "ok",
       "entries": 0
     },
-    "cnn": {
+    "bbc": {
       "status": "ok",
       "entries": 0
     },
@@ -37,267 +37,303 @@
   },
   "entries": [
     {
-      "title": "Amazon warns it will move NYC delivery operations if Mamdani-backed bill becomes law",
+      "title": "Howard Lutnick faces Senate questions on Nvidia chip exports",
+      "link": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075",
+      "summary": "",
+      "published": "",
+      "title_zh": "霍华德·卢特尼克 (Howard Lutnick) 面临参议院有关 Nvidia 芯片出口的质询"
+    },
+    {
+      "title": "Key Democrat presses DOJ, FBI on impact of Nvidia’s donations to Trump projects",
+      "link": "https://www.nbcnews.com/politics/congress/key-democrat-presses-doj-fbi-impact-nvidias-donations-trump-projects-rcna614961",
+      "summary": "",
+      "published": "",
+      "title_zh": "主要民主党人就英伟达向特朗普项目捐款的影响向司法部和联邦调查局施压"
+    },
+    {
+      "title": "Congress set to vote on overriding Trump’s Epstein bill veto",
+      "link": "https://www.nbcnews.com/politics/donald-trump/live-blog/live-updates-trump-vetoes-epstein-files-bill-setting-showdown-congress-rcna615138",
+      "summary": "",
+      "published": "",
+      "title_zh": "国会将投票推翻特朗普对爱泼斯坦法案的否决"
+    },
+    {
+      "title": "Britain will abolish unelected House of Lords by 2030, prime minister says",
+      "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+      "summary": "",
+      "published": "",
+      "title_zh": "英国首相表示，英国将在2030年之前废除非选举产生的上议院"
+    },
+    {
+      "title": "AI gadgets want to listen to your entire life. What about everyone else’s?",
+      "link": "https://www.nbcnews.com/tech/gadgets/ai-gadgets-want-listen-entire-life-everyone-elses-rcna615010",
+      "summary": "",
+      "published": "",
+      "title_zh": "人工智能小工具想要倾听你的整个生活。那其他人的呢？"
+    },
+    {
+      "title": "Minnesota charged a federal immigration agent with murder. What comes next?",
+      "link": "https://www.nbcnews.com/news/us-news/minnesota-charged-federal-immigration-agent-murder-comes-rcna614938",
+      "summary": "",
+      "published": "",
+      "title_zh": "明尼苏达州指控一名联邦移民代理人犯有谋杀罪。接下来会发生什么？"
+    },
+    {
+      "title": "A Holocaust survivor’s memorial threatens the far right’s bid to shake off its dark past in France",
+      "link": "https://www.nbcnews.com/world/france/holocaust-survivors-memorial-threatens-le-pens-image-rehab-france-rcna614875",
+      "summary": "",
+      "published": "",
+      "title_zh": "大屠杀幸存者纪念碑威胁极右翼摆脱法国黑暗过去的努力"
+    },
+    {
+      "title": "Their homes appeared in ads for an AI surveillance tool. They had no idea.",
+      "link": "https://www.nbcnews.com/tech/internet/homes-appeared-ads-ai-surveillance-tool-no-idea-rcna614482",
+      "summary": "",
+      "published": "",
+      "title_zh": "他们的家出现在人工智能监控工具的广告中。他们不知道。"
+    },
+    {
+      "title": "2026 zeitgeist",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380",
+      "summary": "",
+      "published": "",
+      "title_zh": "2026年时代精神"
+    },
+    {
+      "title": "A heavy burden",
+      "link": "https://www.nbcnews.com/news/education/trump-student-loan-overhaul-save-borrowers-higher-bills-grim-choices-rcna613377",
+      "summary": "",
+      "published": "",
+      "title_zh": "沉重的负担"
+    },
+    {
+      "title": "Amazon warns of big impact before Christmas if Mamdani-backed bill becomes law",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "亚马逊警告称，如果马姆达尼支持的法案成为法律，它将转移纽约市的送货业务"
+      "title_zh": "亚马逊警告称，如果马姆达尼支持的法案成为法律，圣诞节前将产生重大影响"
     },
     {
-      "title": "Former first lady opens up about learning self-pleasure tips with her daughters",
+      "title": "HAPPENING NOW: Commerce Sec Lutnick testifies on Nvidia scandal in fiery Senate hearing",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "前第一夫人公开与女儿们学习自我愉悦技巧"
+      "title_zh": "正在发生的事情：商务部长卢特尼克在激烈的参议院听证会上就英伟达丑闻作证"
     },
     {
-      "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'",
+      "title": "NTSB details what happened just before private jet plunged into Florida neighborhood",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国警告某一国家的美国人遭受空袭威胁：“远离玻璃门”"
+      "title_zh": "美国国家运输安全委员会详细介绍了私人飞机坠入佛罗里达州社区之前发生的事情"
     },
     {
-      "title": "State worker fired over Charlie Kirk posts after his death gets six-figure settlement",
+      "title": "US service member spin-kicks subway attacker who yelled ‘Go back to your country’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "查理·柯克（Charlie Kirk）去世后，州工作人员因帖子被解雇，并获得六位数的赔偿"
+      "title_zh": "美国军人旋转踢地铁袭击者，后者大喊“滚回你的国家去”"
     },
     {
-      "title": "Major banks accused of denying services based on political and religious beliefs",
+      "title": "Nations urge citizens to stockpile food, water and cash for potential tech outages",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "各大银行被指控基于政治和宗教信仰拒绝提供服务"
+      "title_zh": "各国敦促公民储备食物、水和现金，以应对可能出现的技术中断"
     },
     {
-      "title": "Trump vetoes bipartisan bill seeking to force release of unredacted Epstein files",
+      "title": "California advocates push property tax to fund cash payments for Black students",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普否决了寻求强制公布未经编辑的爱泼斯坦文件的两党法案"
+      "title_zh": "加州倡导者推动征收财产税，为黑人学生支付现金"
     },
     {
-      "title": "Traded QB on track to set an NFL record no full-time starter has ever reached",
+      "title": "Samuel L Jackson shares his reaction to Texas' open-carry policy while filming new role",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "交易 QB 有望创造 NFL 全职首发球员从未达到的纪录"
+      "title_zh": "塞缪尔·杰克逊在拍摄新角色时分享了他对德克萨斯州开放携带政策的反应"
     },
     {
-      "title": "'Landman' fans erupt over season 3 first look as Ali Larter, Billy Bob Thornton return",
+      "title": "Iconic diner chain's mandatory 20% carryout fee sparks fierce debate online",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "艾丽·拉特、比利·鲍勃·松顿回归，《兰德曼》第三季首映粉丝爆发"
+      "title_zh": "标志性餐饮连锁店强制收取 20% 的外卖费在网上引发激烈争论"
     },
     {
-      "title": "Big volleyball star calls online hate 'disgusting' after sharing vile messages",
+      "title": "Rory McIlroy uses putter on par 3 to hit one of the craziest golf shots ever",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "大排球明星在分享恶意信息后称网上仇恨“令人恶心”"
+      "title_zh": "罗里·麦克罗伊 (Rory McIlroy) 在三杆洞使用推杆击出史上最疯狂的高尔夫击球之一"
     },
     {
-      "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+      "title": "ASRA NOMANI:Report warns foreign adversaries waging war on American women's minds",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "基辅猛烈抨击特朗普的乌克兰战时选举要求，敢于“独裁者普京”先行"
+      "title_zh": "ASRA NOMANI：报告警告外国对手对美国妇女的思想发动战争"
     },
     {
-      "title": "New NTSB findings paint picture of final moments before Florida Learjet crash",
+      "title": "Hillary Clinton says people approached her about a 2028 VP bid but she said no",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国国家运输安全委员会的新调查结果描绘了佛罗里达里尔喷气机坠毁前的最后时刻"
+      "title_zh": "希拉里·克林顿 (Hillary Clinton) 表示，有人就 2028 年副总统竞选事宜与她接洽，但她拒绝了"
     },
     {
-      "title": "Hair loss pill showed strong growth and little side effects, drugmaker announces",
+      "title": "Trump vetoes new Epstein files bill minutes before it would become law",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "制药商宣布，脱发药显示出强劲的生长力和很少的副作用"
+      "title_zh": "特朗普在新的爱泼斯坦文件法案成为法律前几分钟否决了该法案"
     },
     {
-      "title": "Kylie Kelce's reaction to her NFL great husband's gift for their girls is priceless",
+      "title": "Wealthy Texans set their sights on another tax-free haven after state turns blue",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "凯莉·凯尔斯 (Kylie Kelce) 对她的 NFL 伟大丈夫送给女儿们的礼物的反应是无价的"
+      "title_zh": "德克萨斯州变蓝后，富裕的德克萨斯人将目光投向另一个免税天堂"
     },
     {
-      "title": "CFP agrees Texas Tech could forfeit game if Castellanos plays against Miami",
+      "title": "Sophie Cunningham has simple request for Santa Claus this Christmas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "CFP同意如果卡斯特拉诺斯对阵迈阿密，德州理工可能会输掉比赛"
+      "title_zh": "索菲·坎宁安 (Sophie Cunningham) 今年圣诞节对圣诞老人有一个简单的请求"
     },
     {
-      "title": "Philippines Senate to vote on whether to impeach vice-president Sara Duterte",
+      "title": "Socialism vs capitalism in Amazon-Mamdani battle: Weigh in with your comments",
       "link": "",
-      "summary": "A guilty verdict will upend Duterte's ambitions to run for president in 2028 and ban her from public office.",
-      "published": "",
-      "title_zh": "Philippines Senate to vote on whether to impeach vice-president Sara Duterte",
-      "summary_zh": "有罪判决将颠覆杜特尔特 2028 年竞选总统的雄心，并禁止她担任公职。"
-    },
-    {
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "link": "",
-      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
-      "published": "",
-      "title_zh": "两首朗朗上口的歌曲，一首熟悉的曲调和一场价值 1000 万美元的纠纷",
-      "summary_zh": "BBC 的 Shaimaa Khalil 详细分析了 Gotye 和 Doechii 之间因使用他的歌曲《Somebody That I Once to Know》而提起的诉讼的最新情况。"
-    },
-    {
-      "title": "Trump administration change allows guns inside US national parks facilities",
-      "link": "",
-      "summary": "Visitors still cannot use or discharge a firearm in a national park unless specifically authorised by law.",
-      "published": "",
-      "title_zh": "特朗普政府改变允许枪支进入美国国家公园设施",
-      "summary_zh": "除非法律特别授权，否则游客仍然不能在国家公园内使用或开枪。"
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "link": "",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "published": "",
-      "title_zh": "泽伦斯基表示，特朗普表示乌克兰不希望和平协议是“无稽之谈”",
-      "summary_zh": "乌克兰总统表示，特朗普在迈阿密G20峰会上的言论表明他“站在俄罗斯一边”。"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "published": "",
-      "title_zh": "机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死",
-      "summary_zh": "以色列军方表示，炮火“无意中”击中戈兰高地的联合国阵地，造成尼泊尔维和人员死亡。"
-    },
-    {
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "link": "",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "published": "",
-      "title_zh": "俄罗斯培养弱势女孩毒害乌克兰士兵",
-      "summary_zh": "警方称，大约 60 名乌克兰士兵成为这一策略的受害者，其中一些嫌疑人是儿童。"
-    },
-    {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "published": "",
-      "title_zh": "美国商务部长卢特尼克可能因英伟达丑闻而面临的关键问题",
-      "summary_zh": "预计参议员们将向特朗普的亲密盟友卢特尼克施压，询问他的部门何时首次意识到英伟达的先进芯片正在进入中国。"
-    },
-    {
-      "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
-      "link": "",
-      "summary": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
-      "published": "",
-      "title_zh": "英国的自来水绝对安全。那么为什么有些人会担心呢？",
-      "summary_zh": "据信，对自来水的担忧加剧了英国对瓶装水的渴望。他们有道理吗？"
-    },
-    {
-      "title": "Young Africans hired to play video games for Chinese players",
-      "link": "",
-      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "published": "",
-      "title_zh": "聘请非洲年轻人为中国玩家玩电子游戏",
-      "summary_zh": "中国的三角洲特种部队玩家付钱给年轻的非洲玩家，让他们玩游戏中的无聊部分。"
-    },
-    {
-      "title": "'I panic at parties': How to cope with social anxiety at Christmas",
-      "link": "",
-      "summary": "While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.",
-      "published": "",
-      "title_zh": "“我在聚会上感到恐慌”：如何应对圣诞节的社交焦虑",
-      "summary_zh": "虽然圣诞节通常是一个令人兴奋的时刻，但对于那些有社交焦虑的人来说，度过圣诞节可能会带来压力。"
-    },
-    {
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "link": "",
-      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-      "published": "",
-      "title_zh": "拉迪卡 10 岁时，新冠疫情扰乱了她的学业。五年过去了，她赶上了吗？",
-      "summary_zh": "2021 年，BBC 在印度贾坎德邦第一次见到拉迪卡时，她只有 10 岁。五年过去了，她的阅读能力仍然很困难。"
-    },
-    {
-      "title": "US plans to end deportation protections for Sudanese nationals",
-      "link": "",
-      "summary": "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
-      "published": "",
-      "title_zh": "美国计划终止对苏丹国民的驱逐保护",
-      "summary_zh": "尽管苏丹内战和人道主义危机仍在持续，但该决定于二月生效。"
-    },
-    {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "link": "",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "published": "",
-      "title_zh": "谷歌因向儿童和学校“推广”人工智能工具而支付创纪录的 10 亿美元",
-      "summary_zh": "谷歌还表示，即使学校禁止人工智能，学校也将被允许使用其搜索引擎——这与 11 月份的声明发生了重大逆转。"
-    },
-    {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "link": "",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "published": "",
-      "title_zh": "拉脱维亚保安因为俄罗斯从事间谍活动被判入狱",
-      "summary_zh": "伊戈尔·安德烈耶夫斯因收集有关乌克兰支持者和边境防御的信息而被判入狱八年。"
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "published": "",
-      "title_zh": "微软和亚马逊加入特朗普的人工智能协议，科技巨头警告网络攻击日益增多",
-      "summary_zh": "微软总裁布拉德史密斯告诉英国广播公司，科技行业正在“与网络攻击作斗争”。"
-    },
-    {
-      "title": "UK interest rate vote on knife-edge ahead of decision",
-      "link": "",
-      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-      "published": "",
-      "title_zh": "英国利率投票决定前夕",
-      "summary_zh": "大多数分析师预计周四利率将从 4% 上调至 4.25%，但加息尚未确定。"
-    },
-    {
-      "title": "Canada's PM Carney fined $100 for not disclosing close friendship with CEO",
-      "link": "",
-      "summary": "Telesat is Canada's largest satellite company and was awarded a $2.3 billion government contract last year.",
-      "published": "",
-      "title_zh": "加拿大总理卡尼因未透露与首席执行官的亲密友谊而被罚款 100 美元",
-      "summary_zh": "Telesat 是加拿大最大的卫星公司，去年获得了价值 23 亿美元的政府合同。"
-    },
-    {
-      "title": "After slow revolution, England run the Bullring",
-      "link": "",
-      "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
-      "published": "",
-      "title_zh": "经过缓慢的革命后，英国开始经营斗牛场",
-      "summary_zh": "斯蒂芬·谢米尔特写道，在即将到来的一年里，英格兰的新时代将面临比卫冕世界冠军南非队对阵令人生畏的流浪者队更艰难的开局。"
-    },
-    {
-      "title": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
-      "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普否决爱泼斯坦提交的法案，与国会展开推翻摊牌"
+      "title_zh": "亚马逊-马姆达尼之战中的社会主义与资本主义：发表您的评论"
     },
     {
-      "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
-      "link": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+      "title": "GREG GUTFELD:If diversity works, why isn't this true?",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "英伟达丑闻威胁特朗普第二任期，卢特尼克将面临棘手问题"
+      "title_zh": "GREG GUTFELD：如果多样性有效，为什么事实并非如此？"
     },
     {
-      "title": "National park visitors can now carry firearms into sites’ public facilities",
-      "link": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036",
+      "title": "Christmas gifts she'll actually use (and love)",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "国家公园游客现在可以携带枪支进入公园的公共设施"
+      "title_zh": "Christmas gifts she'll actually use (and love)"
+    },
+    {
+      "title": "Powerful storm could ruin Christmas week vacations for millions of Americans",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "Powerful storm could ruin Christmas week vacations for millions of Americans"
+    },
+    {
+      "title": "Minnesota DA's controversial record resurfaces after charging Border Patrol agent",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "明尼苏达州地方检察官在指控边境巡逻人员后，有争议的记录再次浮出水面"
+    },
+    {
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "link": "",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "published": "",
+      "title_zh": "新的爱泼斯坦法案中有什么内容以及特朗普为何试图阻止它？",
+      "summary_zh": "美国立法者正在努力迫使公布更多与已故性犯罪者爱泼斯坦有关的文件。"
+    },
+    {
+      "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+      "link": "",
+      "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+      "published": "",
+      "title_zh": "《复仇者联盟》导演告诉粉丝在收到差评后“形成自己的意见”",
+      "summary_zh": "乔·罗素告诉粉丝，备受期待的《复仇者联盟：世界末日》并不是一部“安全电影”。"
+    },
+    {
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "link": "",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "published": "",
+      "title_zh": "以色列新政府因推进 3,000 套定居者住房计划而受到谴责",
+      "summary_zh": "巴勒斯坦人和以色列和平组织批评以色列新任国防部长，后者表示政府“致力于加强定居点”。"
+    },
+    {
+      "title": "Suspected Chinese spy who had affair with Nvidia boss could be indicted soon, US commerce secretary says",
+      "link": "",
+      "summary": "Howard Lutnick mentions the former Megaspeed boss Alice Huang while testifying in the Senate about chip exports.",
+      "published": "",
+      "title_zh": "美国商务部长称，与英伟达老板有染的中国间谍嫌疑人可能很快就会被起诉",
+      "summary_zh": "Howard Lutnick 在参议院就芯片出口作证时提到了 Megaspeed 前老板 Alice Huang。"
+    },
+    {
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "link": "",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "published": "",
+      "title_zh": "萨拉·杜特尔特 (Sara Duterte) 被解除菲律宾副总统职务并被禁止从政",
+      "summary_zh": "参议院弹劾法庭以不明财富罪判处这位 48 岁的人有罪。"
+    },
+    {
+      "title": "House of Lords to be scrapped says PM, as he sets out 10-year plan covering transport, housing and AI",
+      "link": "",
+      "summary": "Kemi Badenoch says the plan should have focused more on defence - adding the country needs a \"serious plan for today\" not \"10 years of tax rises\".",
+      "published": "",
+      "title_zh": "英国首相称上议院将被废除，他制定了涵盖交通、住房和人工智能的十年计划",
+      "summary_zh": "凯米·巴德诺克表示，该计划应该更多地关注国防，并补充说该国需要“今天的认真计划”，而不是“十年的增税”。"
+    },
+    {
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "link": "",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "published": "",
+      "title_zh": "观看：特朗普在最后一刻否决爱泼斯坦法案的时刻被宣读给众议院",
+      "summary_zh": "总统在一封信中宣布了否决权，该法案定于周三成为法律前 20 分钟。"
+    },
+    {
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "link": "",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "published": "",
+      "title_zh": "前战斗机飞行员从澳大利亚引渡到美国面临指控",
+      "summary_zh": "这名澳大利亚公民被指控训练中国战斗机飞行员，违反了美国军备控制法。"
+    },
+    {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
+      "published": "",
+      "title_zh": "前澳大利亚单身汉明星承认勒死妻子",
+      "summary_zh": "山姆·伍德 (Sam Wood) 于 2015 年因电视真人秀节目而出名，10 月被指控犯有两项家庭暴力罪。"
+    },
+    {
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "link": "",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "published": "",
+      "title_zh": "米奇·麦康奈尔肖像揭幕，资深参议员退出政坛",
+      "summary_zh": "这位 84 岁的老人自 1985 年以来一直在美国参议院行使权力，但近年来一直在与健康问题作斗争。"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "link": "",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "published": "",
+      "title_zh": "英伟达老板黄向美国国会议员承认与外国人发生更多性接触",
+      "summary_zh": "在黄仁勋重新担任这家人工智能巨头首席执行官几周后，可能会加强对他的审查。"
+    },
+    {
+      "title": "McIlroy goes close to hole-in-one with putter",
+      "link": "",
+      "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+      "published": "",
+      "title_zh": "麦克罗伊推杆接近一杆进洞",
+      "summary_zh": "在佛罗里达州朱庇特举行的 Optum 高尔夫频道比赛中，罗里·麦克罗伊 (Rory McIlroy) 在 150 码外用推杆差点打进一记精彩击球。"
     }
   ]
 }
