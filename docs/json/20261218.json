@@ -1,0 +1,351 @@
+{
+  "date": "20261218",
+  "total": 42,
+  "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Trump faces two rebellions in the last days of the Republican-led Congress",
+      "link": "https://www.nbcnews.com/politics/donald-trump/trump-two-rebellions-republican-congress-epstein-lutnick-china-rcna615156",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普在共和党领导的国会最后几天面临两次叛乱"
+    },
+    {
+      "title": "Rep. Ro Khanna set to spotlight Epstein files as part of a likely presidential campaign",
+      "link": "https://www.nbcnews.com/politics/2028-election/rep-ro-khanna-epstein-files-new-mexico-trip-presidential-rcna615229",
+      "summary": "",
+      "published": "",
+      "title_zh": "众议员罗·卡纳将重点关注爱泼斯坦的文件，作为可能的总统竞选的一部分"
+    },
+    {
+      "title": "New documentary raises scrutiny over then-Prince Andrew’s role in Jeffrey Epstein scandal",
+      "link": "https://www.nbcnews.com/world/united-kingdom/prince-andrew-jeffrey-epstein-files-documentary-scrutiny-royal-family-rcna615120",
+      "summary": "",
+      "published": "",
+      "title_zh": "新纪录片引发了对当时安德鲁王子在杰弗里·爱泼斯坦丑闻中所扮演角色的审查"
+    },
+    {
+      "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+      "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+      "summary": "",
+      "published": "",
+      "title_zh": "殴打梁杰蔡致死的15岁嫌疑人被释放"
+    },
+    {
+      "title": "A father of three has waited months for crucial repairs to his wheelchair. What’s taking so long?",
+      "link": "https://www.nbcnews.com/health/health-news/broken-wheelchair-wait-months-repairs-rcna614611",
+      "summary": "",
+      "published": "",
+      "title_zh": "一位三个孩子的父亲已经等待了几个月，等待对他的轮椅进行重要维修。什么事要花这么长时间？"
+    },
+    {
+      "title": "Texas governor-elect says she’d help extradite agent charged with Alex Pretti’s murder",
+      "link": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270",
+      "summary": "",
+      "published": "",
+      "title_zh": "德克萨斯州当选州长表示，她将帮助引渡被控谋杀亚历克斯·普雷蒂的特工"
+    },
+    {
+      "title": "FDA approves new combination weight loss drug from Novo Nordisk",
+      "link": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209",
+      "summary": "",
+      "published": "",
+      "title_zh": "FDA 批准诺和诺德新组合减肥药"
+    },
+    {
+      "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
+      "link": "https://www.nbcnews.com/news/us-news/parents-baby-girl-killed-pet-raccoon-florida-daycare-say-are-heartbrok-rcna615213",
+      "summary": "",
+      "published": "",
+      "title_zh": "佛罗里达日托中心被宠物浣熊杀死的女婴的父母表示他们“心碎”"
+    },
+    {
+      "title": "Seeing red",
+      "link": "https://www.nbcnews.com/tech/tech-news/new-tech-turning-chess-eye-contact-sport-rcna613552",
+      "summary": "",
+      "published": "",
+      "title_zh": "见红"
+    },
+    {
+      "title": "Lukashenko threatens to fire Russian Oreshnik missile hours after US envoys’ Belarus exit",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美国特使离开白俄罗斯数小时后，卢卡申科威胁要发射俄罗斯奥列什尼克导弹"
+    },
+    {
+      "title": "Illegal immigrant teen accused of nearly decapitating Michigan girl in her bedroom",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "非法移民青少年被指控在卧室里差点斩首密歇根女孩"
+    },
+    {
+      "title": "Ilhan Omar gives telling response in latest clash over criminal investigation",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊尔汗·奥马尔在最新的刑事调查冲突中给出了有力的回应"
+    },
+    {
+      "title": "NYC objected to release of 15-year-old girl charged in Jacky Liang case",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "纽约市反对释放因梁学友案而受到指控的 15 岁女孩"
+    },
+    {
+      "title": "NBC Sports NFL hosts unleash profanity-filled screaming match on live TV",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "NBC Sports NFL 在电视直播中举办充满脏话的尖叫比赛"
+    },
+    {
+      "title": "President Trump suffers a defeat that hasn’t been seen since the Carter presidency",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普总统遭受了自卡特总统任期以来从未见过的失败"
+    },
+    {
+      "title": "Erika Kirk challenges GOP to rethink strategy or risk losing the next generation",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "埃里卡·柯克 (Erika Kirk) 挑战共和党重新思考战略，否则就有失去下一代的风险"
+    },
+    {
+      "title": "Erectile dysfunction may be an early warning of deadly condition, guidelines say",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "指南称，勃起功能障碍可能是致命疾病的早期预警"
+    },
+    {
+      "title": "Texas Tech QB Thomas Castellanos goes from ineligible to CFP starter",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "德克萨斯理工大学四分卫托马斯·卡斯特拉诺斯从无资格成为 CFP 首发球员"
+    },
+    {
+      "title": "What 'Narnia' director Greta Gerwig has actually said about Jesus and faith",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "《纳尼亚传奇》导演格蕾塔·葛韦格实际上对耶稣和信仰说了些什么"
+    },
+    {
+      "title": "NYC passes bill targeting Amazon despite warnings of extra fees, job losses",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "纽约市通过针对亚马逊的法案，尽管有额外费用和失业的警告"
+    },
+    {
+      "title": "Ex-NFL player reportedly resigns as high school coach after prostitution sting arrest",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "据报道，前 NFL 球员因卖淫被捕而辞去高中教练职务"
+    },
+    {
+      "title": "Former US Navy SEAL recounts historic mission that killed Osama bin Laden",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "前美国海豹突击队讲述击毙奥萨马·本·拉登的历史性任务"
+    },
+    {
+      "title": "Former Texas congresswoman fires back at ICE critics after unusual arrest video",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "前德克萨斯州女议员在不寻常的逮捕视频后回击 ICE 批评者"
+    },
+    {
+      "title": "30 last-minute Christmas gifts you can still grab on Amazon",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "您仍然可以在亚马逊上购买 30 件最后一刻的圣诞礼物"
+    },
+    {
+      "title": "'The View' co-hosts react to Michelle Obama, daughters learning about sex toys",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "“观点”联合主持人对米歇尔·奥巴马和女儿们学习性玩具的反应"
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "link": "",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "published": "",
+      "title_zh": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "summary_zh": "英国广播公司 (BBC) 的安东尼·祖彻 (Anthony Zurcher) 写道，在对爱泼斯坦法案的猛烈谴责和商务部长长达数小时的盘问之间，特朗普预感到了下个月敌对的国会将会是什么样子。"
+    },
+    {
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "link": "",
+      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "published": "",
+      "title_zh": "Watch: Why is the US population growing at its lowest rate in history?",
+      "summary_zh": "英国广播公司 (BBC) 的斯蒂芬妮·赫加蒂 (Stephanie Hegarty) 探讨了下降趋势背后的因素及其对未来的影响。"
+    },
+    {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "link": "",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "published": "",
+      "title_zh": "警方派往西班牙极右翼 Vox 党总部进行欧盟欺诈调查",
+      "summary_zh": "与此同时，Vox 仍在就作为初级合作伙伴组建潜在的联合政府进行谈判。"
+    },
+    {
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "link": "",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "published": "",
+      "title_zh": "反犹太主义调查称，额外的反恐资源无法阻止邦迪袭击",
+      "summary_zh": "去年 12 月，两名枪手在犹太节日杀害 15 人，随后成立了皇家委员会。"
+    },
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "published": "",
+      "title_zh": "“网络安全的混乱阶段已经到来”——一种人工智能工具如何增强黑客攻击",
+      "summary_zh": "过去两个月，黑客攻击激增，对服务和大品牌造成了同样的打击。"
+    },
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "link": "",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "published": "",
+      "title_zh": "路易吉·曼吉奥内 (Luigi Mangione) 周五宣判，他将面临终身监禁",
+      "summary_zh": "这一判决将为两年来占据美国头条新闻的法律传奇画上一个圆满的句号。"
+    },
+    {
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "link": "",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "published": "",
+      "title_zh": "西班牙社交媒体管理员的悲剧及其家人争取正义的斗争",
+      "summary_zh": "伊内斯·门多萨的家人表示，她因担任主持人而遭受创伤而死亡。"
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "link": "",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "published": "",
+      "title_zh": "为什么有些骑自行车的人闯红灯 - 以及什么可以阻止他们",
+      "summary_zh": "证据告诉我们如何最好地解决这个问题——包括行为科学的潜在作用。"
+    },
+    {
+      "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+      "link": "",
+      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "published": "",
+      "title_zh": "每周测验：哪条高速公路激发了赢得今年特纳奖的诗歌的灵感？",
+      "summary_zh": "过去7天里，你对世界上发生的事情有多少关注？"
+    },
+    {
+      "title": "Have yourself a whimsical Christmas with these cheap and cheerful decor tips",
+      "link": "",
+      "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
+      "published": "",
+      "title_zh": "用这些便宜又令人愉快的装饰技巧让自己度过一个异想天开的圣诞节",
+      "summary_zh": "异想天开的圣诞节是 2026 年最大的节日装饰趋势之一 - 以下是您如何创造它。"
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "published": "",
+      "title_zh": "亚马逊与沃尔玛——更快送货的竞赛",
+      "summary_zh": "两家零售巨头正在投资数十亿美元来加快配送速度。谁会赢？"
+    },
+    {
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "link": "",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "published": "",
+      "title_zh": "“他的死仍然在我的脑海中”——幸存者讲述尼日利亚公共袭击的恐怖",
+      "summary_zh": "最近的袭击加剧了涉及土地、放牧权、农业和偷牛等方面的长期冲突。"
+    },
+    {
+      "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+      "link": "",
+      "summary": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump.",
+      "published": "",
+      "title_zh": "罕见的谴责：国会推翻特朗普对爱泼斯坦提交法案的否决",
+      "summary_zh": "众议院和参议院已投票推翻美国总统的否决。英国广播公司 (BBC) 的莎拉·史密斯 (Sarah Smith) 解释了这对特朗普意味着什么。"
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "published": "",
+      "title_zh": "五个国家率先从联合国损失和损害气候基金中获得现金",
+      "summary_zh": "亚美尼亚、科特迪瓦、牙买加、索马里和瓦努阿图是由联合国基金从 119 个国家中选出的。"
+    },
+    {
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "link": "",
+      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "published": "",
+      "title_zh": "尼日利亚电网崩溃后全国停电",
+      "summary_zh": "多日内发生的两次倒塌暴露了该国电力行业长期存在的挑战。"
+    },
+    {
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "link": "",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "published": "",
+      "title_zh": "西西里岛每月提供 500 欧元以阻止年轻人离开",
+      "summary_zh": "该措施是旨在阻止意大利最贫困地区之一移民的最新激励措施。"
+    },
+    {
+      "title": "How UK's MI5 stopped an Iran 'assassination' plot in London",
+      "link": "",
+      "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+      "published": "",
+      "title_zh": "英国军情五处如何在伦敦阻止伊朗“暗杀”阴谋",
+      "summary_zh": "41 岁的穆斯塔法·塞帕万德 (Mostafa Sepahvand) 和 46 岁的法哈德·贾瓦迪·马内什 (Farhad Javadi Manesh) 因在英国协助伊朗伊斯兰革命卫队而被定罪。"
+    }
+  ]
+}
