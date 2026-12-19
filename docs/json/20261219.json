@@ -37,96 +37,7 @@
   },
   "entries": [
     {
-      "title": "Judge orders Trump administration to reinstate grants targeting blue state",
-      "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
-      "summary": "",
-      "published": "",
-      "title_zh": "法官命令特朗普政府恢复针对蓝州的拨款"
-    },
-    {
-      "title": "Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
-      "link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
-      "summary": "",
-      "published": "",
-      "title_zh": "选民解释了民主党在南卡罗来纳州和堪萨斯州的胜利——以及他们下一步想要什么"
-    },
-    {
-      "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
-      "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
-      "summary": "",
-      "published": "",
-      "title_zh": "押注马杜罗被捕的士兵被判犯有电信欺诈罪，并被无罪释放"
-    },
-    {
-      "title": "As measles cases close in on 10,000, CDC begins work to regain control of the virus",
-      "link": "https://www.nbcnews.com/health/health-news/cdc-plans-measles-elimination-efforts-rcna615142",
-      "summary": "",
-      "published": "",
-      "title_zh": "随着麻疹病例接近 10,000 例，CDC 开始努力重新控制病毒"
-    },
-    {
-      "title": "Trump administration considering intelligence-led mission against Cuba",
-      "link": "https://www.nbcnews.com/world/cuba/trump-administration-considering-intelligence-led-mission-cuba-rcna615433",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普政府考虑以情报为主导的针对古巴的任务"
-    },
-    {
-      "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-      "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
-      "summary": "",
-      "published": "",
-      "title_zh": "英伟达提供了白宫施压活动的新细节，以恢复首席执行官黄仁勋的职位"
-    },
-    {
-      "title": "U.N. approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
-      "link": "https://www.nbcnews.com/world/lebanon/un-approves-conditions-drawdown-nearly-50-year-peacekeeping-force-leba-rcna615441",
-      "summary": "",
-      "published": "",
-      "title_zh": "联合国批准缩编驻黎巴嫩近50年维和部队的条件"
-    },
-    {
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "link": "",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "published": "",
-      "title_zh": "情感证词和道歉：路易吉·曼吉奥内的判决内部",
-      "summary_zh": "Luigi Mangione 在承认 2024 年在纽约杀害医疗保健老板 Brian Thompson 后被判处 35 年以上监禁。"
-    },
-    {
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-      "link": "",
-      "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-      "published": "",
-      "title_zh": "剑桥大学校长在大学调查后否认对学生有不当行为",
-      "summary_zh": "该大学表示，已就工党同僚克里斯·史密斯勋爵的“不当师生关系”展开调查，但他否认了这一说法。"
-    },
-    {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "link": "",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "published": "",
-      "title_zh": "美军士兵押注40万美元押注马杜罗下台，被判电汇诈骗罪",
-      "summary_zh": "甘农·肯·范·戴克 (Gannon Ken Van Dyke) 因其他四项指控被无罪释放，其中包括非法使用机密信息押注委内瑞拉领导人被捕。"
-    },
-    {
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "link": "",
-      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "published": "",
-      "title_zh": "我们的活动家朋友又被判入狱 10 年，现在他担心我们会忘记他",
-      "summary_zh": "香港活动家黄之锋写给朋友的信已成为他的世界停止运转时坚守这座城市的一种方式。"
-    },
-    {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "published": "",
-      "title_zh": "“精神刚刚从我的身体里掉下来”——蕾哈娜在新证词中详细描述了当枪声袭击洛杉矶家时她在地板上爬行的情况",
-      "summary_zh": "新公布的法庭记录还详细介绍了嫌疑人可能的动机以及当局提供的证据，指控她使用 ChatGPT 策划袭击。"
-    },
-    {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "link": "",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "published": "",
@@ -134,181 +45,269 @@
       "summary_zh": "特朗普政府威胁要就新的爱泼斯坦法案展开法律斗争，法律专家表示，这可能会推迟该案的任何新披露。"
     },
     {
-      "title": "Could Netflix's World Cup deal change the sports broadcasting landscape?",
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
       "link": "",
-      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
       "published": "",
-      "title_zh": "Netflix 的世界杯交易能否改变体育转播格局？",
-      "summary_zh": "BBC 体育频道关注 Netflix 斥资 31 亿英镑在美国转播 2030 年和 2034 年男子世界杯的协议。"
+      "title_zh": "拉努夫·费因斯爵士的继子表示，法庭裁决后，无数人渴望见到他",
+      "summary_zh": "这位探险家的继子告诉英国广播公司，他预计任何重聚都会“令人激动不已”。"
     },
     {
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "link": "",
-      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "published": "",
-      "title_zh": "图卢姆的“赤脚奢华”旅游热潮是如何破灭的",
-      "summary_zh": "新冠疫情期间，千禧一代纷纷涌入墨西哥度假胜地，但当地人表示，游客数量的下降可能有助于图卢姆回归本源。"
+      "title_zh": "活动家黄之锋被判入狱 10 年——他的朋友说他担心他们会忘记他",
+      "summary_zh": "香港活动人士黄之锋写给朋友的信已成为他的世界停止运转时坚守这座城市的一种方式。"
     },
     {
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "link": "",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
       "published": "",
-      "title_zh": "“我感觉自己像个乞丐”——肯尼亚癌症患者面临的经济负担",
-      "summary_zh": "提供更便宜药物的协议将帮助一些患者，但专家表示这还不够。"
+      "title_zh": "悉尼将于 2027 年主办威廉环境地球挑战奖",
+      "summary_zh": "威尔士亲王表示，该地区“处于我们星球面临的众多挑战的最前线”。"
     },
     {
-      "title": "'I can’t stop vaping': How one puff on a vape affects your body",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
       "link": "",
-      "summary": "It's overtaken smoking in the UK, but research into the long-term effects is just beginning to emerge.",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "published": "",
-      "title_zh": "“我无法停止吸电子烟”：吸一口电子烟如何影响你的身体",
-      "summary_zh": "在英国，它已经超过了吸烟，但对其长期影响的研究才刚刚开始出现。"
+      "title_zh": "《沙丘》为中国首映取消后服装设计师的言论道歉",
+      "summary_zh": "中国多个城市的电影院也取消了提前放映。"
     },
     {
-      "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+      "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
       "link": "",
-      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+      "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
       "published": "",
-      "title_zh": "你爱你的伴侣，但谁会赢得圣诞节去哪儿的斗争呢？",
-      "summary_zh": "从家庭轮流到分道扬镳——夫妻们告诉我们他们是如何度过的。"
+      "title_zh": "“一个自恋的被宠坏的孩子”——布莱恩·汤普森在法庭上泪流满面地向曼吉奥内的家人致辞",
+      "summary_zh": "这位 2024 年在纽约遇害的首席执行官的家人在周五的听证会上发表了情感丰富的受害者影响声明。"
     },
     {
-      "title": "The top 10 albums and singles of 2026",
+      "title": "The best albums and songs of 2026",
       "link": "",
-      "summary": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
+      "summary": "Critics pick the year’s best new music, from Olivia Rodrigo to Slayyyter.",
       "published": "",
-      "title_zh": "2026 年十大专辑和单曲",
-      "summary_zh": "我们编制了 40 多个年终名单来创建最终排名，其中包括从奥利维亚·罗德里戈 (Olivia Rodrigo) 到麦当娜 (Madonna) 的艺术家。"
+      "title_zh": "2026 年最佳专辑和歌曲",
+      "summary_zh": "评论家们选出了年度最佳新音乐，从奥利维亚·罗德里戈到 Slayyyter。"
     },
     {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "link": "",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "published": "",
-      "title_zh": "智利消防员和林业工人因引发致命火灾而被判长期监禁",
-      "summary_zh": "7 名被告因在 2024 年纵火导致 138 人死亡，每人被判处 20 至 38 年监禁。"
+      "title_zh": "我用童工时使用的工具制作了令人不安的尖刺服装",
+      "summary_zh": "阿巴斯·曼德加 (Abbas Mandegar) 小时候摆脱贫困后，今年在巴黎时装周上展示了他的作品。"
     },
     {
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
       "link": "",
-      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
       "published": "",
-      "title_zh": "意大利岛屿附近小艇触礁 至少15名移民死亡",
-      "summary_zh": "其中八名是妇女，七名是儿童。另有 32 人获救，另有数人失踪。"
+      "title_zh": "一个小男孩的感谢信让这部印度电影获得了奥斯卡奖",
+      "summary_zh": "这位 10 岁的孩子在拉达克偏远村庄的一所严格的寄宿学校里读书，很难给他的西班牙赞助商写信。"
     },
     {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "title": "German states back commission to assess possible ban of far-right AfD",
       "link": "",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
       "published": "",
-      "title_zh": "联合国维和人员明年逐步停止从黎巴嫩撤军",
-      "summary_zh": "联合国安理会投票通过一项决议，允许驻黎巴嫩维和特派团在部队任务结束后继续开展部分活动。"
+      "title_zh": "德国各州支持委员会评估极右翼德国选择党的禁令",
+      "summary_zh": "德国 16 个州中有 12 个州支持审查是否可以根据宪法禁止德国选择党的举措。"
     },
     {
-      "title": "What we know about the judge behind the release of 15-year-old Jacky Liang suspect",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "link": "",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "published": "",
+      "title_zh": "日本批准大幅增加国防开支以应对“强烈危机感”",
+      "summary_zh": "该计划称中国是日本“最大的战略挑战”，促使北京指责东京威胁地区和平。"
+    },
+    {
+      "title": "Premier League: Newcastle hit four at Brentford after Kelleher dismissed",
+      "link": "",
+      "summary": "Follow live text commentary, score updates, build-up, team news and match stats from from across the Premier League.",
+      "published": "",
+      "title_zh": "英超联赛：凯莱赫下场后，纽卡斯尔在布伦特福德打进四球",
+      "summary_zh": "关注来自英超联赛的实时文字评论、比分更新、比赛进展、球队新闻和比赛统计数据。"
+    },
+    {
+      "title": "Beauden who? Russell shows off Prem star quality",
+      "link": "",
+      "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
+      "published": "",
+      "title_zh": "博登是谁？拉塞尔展示了 Prem 明星品质",
+      "summary_zh": "芬恩·拉塞尔在巴斯以 77-17 战胜纽卡斯尔红牛队的比赛中拿下 32 分，展现了“世界级”的表现。"
+    },
+    {
+      "title": "WSL: Brighton hit bar against Chelsea, Earps saves penalty for London City v Villa",
+      "link": "",
+      "summary": "Follow live text commentary, score updates and match stats as Aston Villa host London City Lionesses and Brighton take on Chelsea in the WSL.",
+      "published": "",
+      "title_zh": "WSL：布莱顿对阵切尔西的比赛中击中横梁，厄普斯在伦敦城对阵维拉的比赛中扑出点球",
+      "summary_zh": "关注实时文字评论、比分更新和比赛统计数据，阿斯顿维拉将在 WSL 中主场迎战伦敦城狮队，布莱顿将迎战切尔西。"
+    },
+    {
+      "title": "MICHAEL RUIZ:Luigi Mangione scraps sentencing speech after rebuke from slain CEO’s brother",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "我们对释放 15 岁嫌疑人梁学友背后的法官了解多少"
+      "title_zh": "迈克尔·鲁伊斯：​​路易吉·曼吉奥内在遭到被杀首席执行官兄弟的斥责后取消了量刑演讲"
     },
     {
-      "title": "State legislature names Eid and Passover breaks but erases Easter from calendar",
+      "title": "Trump threatens US troop withdrawal from South Korea: 'We have no choice'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "州立法机构命名开斋节和逾越节，但将复活节从日历中删除"
+      "title_zh": "特朗普威胁从韩国撤军：“我们别无选择”"
     },
     {
-      "title": "Thousands of Somali refugees in US face deportation after Rubio invokes law",
+      "title": "State legislature drops Easter from official calendar while keeping Eid, Passover breaks",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "卢比奥援引法律后，数千名在美国的索马里难民面临被驱逐出境"
+      "title_zh": "州议会将复活节从官方日历中剔除，同时保留开斋节和逾越节休息时间"
     },
     {
-      "title": "Cruise guests who skip dinner face surprise fee under tightened dining rule",
+      "title": "How a major city's economic lifeblood may be gutted if baseball doesn't reverse course",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "根据严格的用餐规定，不吃晚餐的游轮乘客将面临意外费用"
+      "title_zh": "如果棒球运动不扭转颓势，一座大城市的经济命脉可能会被摧毁"
     },
     {
-      "title": "Judge sentences Luigi Mangione to 35+ years in prison in healthcare CEO assassination",
+      "title": "Early Christian writing challenges long-held view of Christmas Day, scholar argues",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "法官因医疗保健首席执行官刺杀案判处 Luigi Mangione 35 年以上监禁"
+      "title_zh": "学者认为，早期基督教写作挑战了长期以来对圣诞节的看法"
     },
     {
-      "title": "Confessed Natalee Holloway killer Joran van der Sloot could face new charges",
+      "title": "Hacker on federal supervision slips across border, leaving rented plane abandoned",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "已认罪的纳塔莉·霍洛威杀手乔兰·范德斯洛特可能面临新指控"
+      "title_zh": "联邦监管黑客越境，导致租用飞机被遗弃"
     },
     {
-      "title": "Soldier who helped capture Maduro faces 20 years in prison over $400K Polymarket bets",
+      "title": "BYU Cougars make program history with first College Football Playoff win",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "帮助抓获马杜罗的士兵因在 Polymarket 下注 40 万美元面临 20 年监禁"
+      "title_zh": "杨百翰大学美洲狮队首次在大学橄榄球季后赛中获胜，创造了项目历史"
     },
     {
-      "title": "Trump predicts ‘very dramatic and positive’ changes in Cuba as Rubio unveils sanctions",
+      "title": "K-pop superstars pay tribute to slain NYC chef as outrage over subway beating goes global",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普预测卢比奥宣布制裁后古巴将发生“非常戏剧性和积极的”变化"
+      "title_zh": "韩国流行音乐巨星向被杀的纽约厨师致敬，地铁殴打事件的愤怒蔓延到全球"
     },
     {
-      "title": "Oklahoma fast food manager accused of spitting on food says it's not a felony",
+      "title": "ICE arrests previously deported sex offender after release from Dem-led county",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "俄克拉荷马州快餐店经理被控向食物吐口水，称这不是重罪"
+      "title_zh": "ICE 逮捕了从民主党领导的县释放后被驱逐出境的性犯罪者"
     },
     {
-      "title": "Two Michigan deputies shot during welfare check; suspect killed in standoff",
+      "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "两名密歇根州议员在福利检查期间被枪杀；嫌疑人在对峙中被杀"
+      "title_zh": "亚马逊刚刚推出了最后一刻礼物促销活动，所有物品都将在圣诞节前送达"
     },
     {
-      "title": "TELL US:What’s your favorite holiday movie of all time and why?",
+      "title": "TIM GRAHAM:Networks reluctant to mention Christ in Christmas, unless it helps the left",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "告诉我们：您最喜欢的节日电影是什么？为什么？"
+      "title_zh": "蒂姆·格雷厄姆：网络不愿在圣诞节提及基督，除非这对左派有帮助"
     },
     {
-      "title": "'GUTFELD!':We need a Second Amendment for AI",
+      "title": "Thousands of Army trainees head home for the holidays in annual wellness tradition",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "“GUTFELD！”：我们需要人工智能第二修正案"
+      "title_zh": "数千名陆军学员按照年度健康传统回家度假"
     },
     {
-      "title": "Roberto Martínez poised to become US men's national team coach after Pochettino exit",
+      "title": "Popular payment options could leave Christmas shoppers reeling come Spring",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "波切蒂诺退出后，罗伯托·马丁内斯准备成为美国男足国家队主教练"
+      "title_zh": "流行的支付方式可能会让圣诞节购物者在春季感到震惊"
     },
     {
-      "title": "Best Amazon deals this weekend: Score $100 off AirPods and a $90 TV",
+      "title": "Automaker issues major recall over defect that could send dashboard fragments flying",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "本周末亚马逊最佳优惠：AirPods 立减 100 美元，电视立减 90 美元"
+      "title_zh": "汽车制造商因可能导致仪表板碎片飞溅的缺陷而进行重大召回"
     },
     {
-      "title": "Christina Haack’s sunny bikini photo sparks heated debate over California cost of living",
+      "title": "GREG GUTFELD:We need a Second Amendment for AI",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "克里斯蒂娜·哈克 (Christina Haack) 阳光明媚的比基尼照片引发了关于加州生活成本的激烈争论"
+      "title_zh": "GREG GUTFELD：我们需要人工智能第二修正案"
+    },
+    {
+      "title": "NFL team gets booed as it takes the field at home on national TV",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "NFL 球队在国家电视台主场比赛时遭到嘘声"
+    },
+    {
+      "title": "Christmas week storm threatens holiday vacations, travel in dozens of states",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "圣诞节周风暴威胁数十个州的假期和旅行"
+    },
+    {
+      "title": "Last-minute gift? 8 creative ways to make a gift card feel thoughtful",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "最后一刻的礼物？8 种创意方式让礼品卡感觉贴心"
+    },
+    {
+      "title": "Trump will meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+      "link": "https://www.nbcnews.com/world/north-korea/trump-says-ll-meet-kim-jong-un-sometime-year-threatens-pull-troops-sou-rcna615459",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普将于“明年某个时候”会见金正恩，威胁从韩国撤军"
+    },
+    {
+      "title": "Germany’s first far-right state premier since Nazi era sets out hard-line plans",
+      "link": "https://www.nbcnews.com/world/germany/germanys-first-far-right-state-premier-nazi-era-sets-hardline-plans-rcna614696",
+      "summary": "",
+      "published": "",
+      "title_zh": "德国自纳粹时代以来第一位极右翼国家总理制定了强硬计划"
+    },
+    {
+      "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+      "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+      "summary": "",
+      "published": "",
+      "title_zh": "对特朗普的大规模谴责和麦肯齐·斯科特的巨额捐款：新闻测验"
+    },
+    {
+      "title": "He skipped dinner with his mom. When he came home, she was gone.",
+      "link": "https://www.nbcnews.com/dateline/video/dateline-weekend-mystery-preview-the-ultimate-betrayal-275130949965",
+      "summary": "",
+      "published": "",
+      "title_zh": "他没有和妈妈一起吃晚饭。当他回到家时，她已经走了。"
+    },
+    {
+      "title": "China cancels ‘Dune: Part Three’ screenings after costume designer credits Dalai Lama inspiration",
+      "link": "https://www.nbcnews.com/world/china/china-cancels-dune-part-three-premiere-screenings-costume-designer-cre-rcna615462",
+      "summary": "",
+      "published": "",
+      "title_zh": "服装设计师相信达赖喇嘛的灵感后，中国取消了《沙丘：第三部分》的放映"
     }
   ]
 }
