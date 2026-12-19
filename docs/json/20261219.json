@@ -1,0 +1,314 @@
+{
+  "date": "20261219",
+  "total": 37,
+  "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Judge orders Trump administration to reinstate grants targeting blue state",
+      "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+      "summary": "",
+      "published": "",
+      "title_zh": "法官命令特朗普政府恢复针对蓝州的拨款"
+    },
+    {
+      "title": "Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
+      "link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
+      "summary": "",
+      "published": "",
+      "title_zh": "选民解释了民主党在南卡罗来纳州和堪萨斯州的胜利——以及他们下一步想要什么"
+    },
+    {
+      "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+      "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+      "summary": "",
+      "published": "",
+      "title_zh": "押注马杜罗被捕的士兵被判犯有电信欺诈罪，并被无罪释放"
+    },
+    {
+      "title": "As measles cases close in on 10,000, CDC begins work to regain control of the virus",
+      "link": "https://www.nbcnews.com/health/health-news/cdc-plans-measles-elimination-efforts-rcna615142",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着麻疹病例接近 10,000 例，CDC 开始努力重新控制病毒"
+    },
+    {
+      "title": "Trump administration considering intelligence-led mission against Cuba",
+      "link": "https://www.nbcnews.com/world/cuba/trump-administration-considering-intelligence-led-mission-cuba-rcna615433",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普政府考虑以情报为主导的针对古巴的任务"
+    },
+    {
+      "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+      "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+      "summary": "",
+      "published": "",
+      "title_zh": "英伟达提供了白宫施压活动的新细节，以恢复首席执行官黄仁勋的职位"
+    },
+    {
+      "title": "U.N. approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
+      "link": "https://www.nbcnews.com/world/lebanon/un-approves-conditions-drawdown-nearly-50-year-peacekeeping-force-leba-rcna615441",
+      "summary": "",
+      "published": "",
+      "title_zh": "联合国批准缩编驻黎巴嫩近50年维和部队的条件"
+    },
+    {
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "link": "",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "published": "",
+      "title_zh": "情感证词和道歉：路易吉·曼吉奥内的判决内部",
+      "summary_zh": "Luigi Mangione 在承认 2024 年在纽约杀害医疗保健老板 Brian Thompson 后被判处 35 年以上监禁。"
+    },
+    {
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "link": "",
+      "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+      "published": "",
+      "title_zh": "剑桥大学校长在大学调查后否认对学生有不当行为",
+      "summary_zh": "该大学表示，已就工党同僚克里斯·史密斯勋爵的“不当师生关系”展开调查，但他否认了这一说法。"
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "link": "",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "published": "",
+      "title_zh": "美军士兵押注40万美元押注马杜罗下台，被判电汇诈骗罪",
+      "summary_zh": "甘农·肯·范·戴克 (Gannon Ken Van Dyke) 因其他四项指控被无罪释放，其中包括非法使用机密信息押注委内瑞拉领导人被捕。"
+    },
+    {
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "link": "",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "published": "",
+      "title_zh": "我们的活动家朋友又被判入狱 10 年，现在他担心我们会忘记他",
+      "summary_zh": "香港活动家黄之锋写给朋友的信已成为他的世界停止运转时坚守这座城市的一种方式。"
+    },
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "link": "",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "published": "",
+      "title_zh": "“精神刚刚从我的身体里掉下来”——蕾哈娜在新证词中详细描述了当枪声袭击洛杉矶家时她在地板上爬行的情况",
+      "summary_zh": "新公布的法庭记录还详细介绍了嫌疑人可能的动机以及当局提供的证据，指控她使用 ChatGPT 策划袭击。"
+    },
+    {
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "link": "",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "published": "",
+      "title_zh": "法律专家称，即使有新法律，爱泼斯坦新文件的发布也面临不确定的道路",
+      "summary_zh": "特朗普政府威胁要就新的爱泼斯坦法案展开法律斗争，法律专家表示，这可能会推迟该案的任何新披露。"
+    },
+    {
+      "title": "Could Netflix's World Cup deal change the sports broadcasting landscape?",
+      "link": "",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "published": "",
+      "title_zh": "Netflix 的世界杯交易能否改变体育转播格局？",
+      "summary_zh": "BBC 体育频道关注 Netflix 斥资 31 亿英镑在美国转播 2030 年和 2034 年男子世界杯的协议。"
+    },
+    {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "link": "",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "published": "",
+      "title_zh": "图卢姆的“赤脚奢华”旅游热潮是如何破灭的",
+      "summary_zh": "新冠疫情期间，千禧一代纷纷涌入墨西哥度假胜地，但当地人表示，游客数量的下降可能有助于图卢姆回归本源。"
+    },
+    {
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "link": "",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "published": "",
+      "title_zh": "“我感觉自己像个乞丐”——肯尼亚癌症患者面临的经济负担",
+      "summary_zh": "提供更便宜药物的协议将帮助一些患者，但专家表示这还不够。"
+    },
+    {
+      "title": "'I can’t stop vaping': How one puff on a vape affects your body",
+      "link": "",
+      "summary": "It's overtaken smoking in the UK, but research into the long-term effects is just beginning to emerge.",
+      "published": "",
+      "title_zh": "“我无法停止吸电子烟”：吸一口电子烟如何影响你的身体",
+      "summary_zh": "在英国，它已经超过了吸烟，但对其长期影响的研究才刚刚开始出现。"
+    },
+    {
+      "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+      "link": "",
+      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+      "published": "",
+      "title_zh": "你爱你的伴侣，但谁会赢得圣诞节去哪儿的斗争呢？",
+      "summary_zh": "从家庭轮流到分道扬镳——夫妻们告诉我们他们是如何度过的。"
+    },
+    {
+      "title": "The top 10 albums and singles of 2026",
+      "link": "",
+      "summary": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
+      "published": "",
+      "title_zh": "2026 年十大专辑和单曲",
+      "summary_zh": "我们编制了 40 多个年终名单来创建最终排名，其中包括从奥利维亚·罗德里戈 (Olivia Rodrigo) 到麦当娜 (Madonna) 的艺术家。"
+    },
+    {
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "link": "",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "published": "",
+      "title_zh": "智利消防员和林业工人因引发致命火灾而被判长期监禁",
+      "summary_zh": "7 名被告因在 2024 年纵火导致 138 人死亡，每人被判处 20 至 38 年监禁。"
+    },
+    {
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "link": "",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "published": "",
+      "title_zh": "意大利岛屿附近小艇触礁 至少15名移民死亡",
+      "summary_zh": "其中八名是妇女，七名是儿童。另有 32 人获救，另有数人失踪。"
+    },
+    {
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "link": "",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "published": "",
+      "title_zh": "联合国维和人员明年逐步停止从黎巴嫩撤军",
+      "summary_zh": "联合国安理会投票通过一项决议，允许驻黎巴嫩维和特派团在部队任务结束后继续开展部分活动。"
+    },
+    {
+      "title": "What we know about the judge behind the release of 15-year-old Jacky Liang suspect",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "我们对释放 15 岁嫌疑人梁学友背后的法官了解多少"
+    },
+    {
+      "title": "State legislature names Eid and Passover breaks but erases Easter from calendar",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "州立法机构命名开斋节和逾越节，但将复活节从日历中删除"
+    },
+    {
+      "title": "Thousands of Somali refugees in US face deportation after Rubio invokes law",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "卢比奥援引法律后，数千名在美国的索马里难民面临被驱逐出境"
+    },
+    {
+      "title": "Cruise guests who skip dinner face surprise fee under tightened dining rule",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "根据严格的用餐规定，不吃晚餐的游轮乘客将面临意外费用"
+    },
+    {
+      "title": "Judge sentences Luigi Mangione to 35+ years in prison in healthcare CEO assassination",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "法官因医疗保健首席执行官刺杀案判处 Luigi Mangione 35 年以上监禁"
+    },
+    {
+      "title": "Confessed Natalee Holloway killer Joran van der Sloot could face new charges",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "已认罪的纳塔莉·霍洛威杀手乔兰·范德斯洛特可能面临新指控"
+    },
+    {
+      "title": "Soldier who helped capture Maduro faces 20 years in prison over $400K Polymarket bets",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "帮助抓获马杜罗的士兵因在 Polymarket 下注 40 万美元面临 20 年监禁"
+    },
+    {
+      "title": "Trump predicts ‘very dramatic and positive’ changes in Cuba as Rubio unveils sanctions",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普预测卢比奥宣布制裁后古巴将发生“非常戏剧性和积极的”变化"
+    },
+    {
+      "title": "Oklahoma fast food manager accused of spitting on food says it's not a felony",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "俄克拉荷马州快餐店经理被控向食物吐口水，称这不是重罪"
+    },
+    {
+      "title": "Two Michigan deputies shot during welfare check; suspect killed in standoff",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "两名密歇根州议员在福利检查期间被枪杀；嫌疑人在对峙中被杀"
+    },
+    {
+      "title": "TELL US:What’s your favorite holiday movie of all time and why?",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "告诉我们：您最喜欢的节日电影是什么？为什么？"
+    },
+    {
+      "title": "'GUTFELD!':We need a Second Amendment for AI",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "“GUTFELD！”：我们需要人工智能第二修正案"
+    },
+    {
+      "title": "Roberto Martínez poised to become US men's national team coach after Pochettino exit",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "波切蒂诺退出后，罗伯托·马丁内斯准备成为美国男足国家队主教练"
+    },
+    {
+      "title": "Best Amazon deals this weekend: Score $100 off AirPods and a $90 TV",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "本周末亚马逊最佳优惠：AirPods 立减 100 美元，电视立减 90 美元"
+    },
+    {
+      "title": "Christina Haack’s sunny bikini photo sparks heated debate over California cost of living",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "克里斯蒂娜·哈克 (Christina Haack) 阳光明媚的比基尼照片引发了关于加州生活成本的激烈争论"
+    }
+  ]
+}
