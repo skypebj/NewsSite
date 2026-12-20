@@ -1,6 +1,6 @@
 {
   "date": "20261220",
-  "total": 33,
+  "total": 31,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,245 +37,231 @@
   },
   "entries": [
     {
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "link": "",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "published": "",
-      "title_zh": "马尔代夫称其拥有文件显示历史上对查戈斯群岛拥有主权",
-      "summary_zh": "其政府公布了可追溯至 16 世纪的文件，称其支持了这一历史性主张。"
-    },
-    {
-      "title": "William dragging tree with family among festive images as Christmas card released",
-      "link": "",
-      "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
-      "published": "",
-      "title_zh": "圣诞贺卡发布时，威廉与家人拖着树出现在节日图像中",
-      "summary_zh": "这张照片是这家人拍摄的六张照片之一，照片显示他们正准备庆祝即将到来的假期。"
-    },
-    {
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "link": "",
-      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "published": "",
-      "title_zh": "这个家庭与年轻罪犯同住——他们说这里比普通监狱更难",
-      "summary_zh": "如果一些年轻人经历家庭生活而不是监狱生活，是否可以阻止他们再次犯罪？"
-    },
-    {
-      "title": "The remarkable science of birdsong - and how it helped me through a painful year",
-      "link": "",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "published": "",
-      "title_zh": "鸟鸣的非凡科学——以及它如何帮助我度过痛苦的一年",
-      "summary_zh": "英国广播公司 (BBC) 的维多利亚·吉尔 (Victoria Gill) 反思了鸟鸣如何为人类带来舒适感背后的科学。"
-    },
-    {
-      "title": "Father and son held after British man's death in Pakistan",
-      "link": "",
-      "summary": "Police say any formal charges against the two men will depend on the outcome of their investigation.",
-      "published": "",
-      "title_zh": "英国男子在巴基斯坦死亡后父子被关押",
-      "summary_zh": "警方表示，对这两人的任何正式指控将取决于调查结果。"
-    },
-    {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "link": "",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "published": "",
-      "title_zh": "英美资源集团智利铜矿发生泄漏事故后被勒令暂停运营",
-      "summary_zh": "智利环境监管机构已下令位于首都东部的矿山停工 10 天。"
-    },
-    {
-      "title": "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland",
-      "link": "",
-      "summary": "Follow live text commentary, score updates and match stats as Brighton host Ipswich, Nottingham Forest face Everton and Sunderland take on Crystal Palace",
-      "published": "",
-      "title_zh": "英超联赛：水晶宫在三场比赛中力争在桑德兰爬下积分榜垫底",
-      "summary_zh": "关注实时文字评论、比分更新和比赛统计数据，布莱顿主场迎战伊普斯维奇，诺丁汉森林对阵埃弗顿，桑德兰对阵水晶宫"
-    },
-    {
-      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "link": "",
-      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-      "published": "",
-      "title_zh": "曼联一月引援需要“保级战的心态”",
-      "summary_zh": "托尼·普利斯解释了曼联主帅毛里西奥·波切蒂诺在一月份的引援中需要什么，以及为什么比赛风格也需要调整。"
-    },
-    {
-      "title": "New Zealand declare to set up thrilling finish v Australia",
-      "link": "",
-      "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "published": "",
-      "title_zh": "新西兰宣布将对阵澳大利亚",
-      "summary_zh": "在第二次测试的最后一天，东道主队设定了 351 分的目标，新西兰队希望在阿德莱德赢得一场著名的胜利。"
-    },
-    {
-      "title": "WSL: Liverpool lead Palace, West Ham host Birmingham",
-      "link": "",
-      "summary": "Earlier, Arsenal beat winless Charlton 3-0 and Manchester City thrashed Everton 5-1 in Women's Super League. Three games follow including Manchester United against Tottenham Hotspur.",
-      "published": "",
-      "title_zh": "WSL：利物浦领先水晶宫，西汉姆联主场迎战伯明翰",
-      "summary_zh": "此前，女超联赛中，阿森纳3-0击败未尝一胜的查尔顿，曼城5-1大胜埃弗顿。接下来的三场比赛包括曼联对阵托特纳姆热刺。"
-    },
-    {
-      "title": "US military kills 4 in Caribbean strike as anti-cartel death toll hits 257",
+      "title": "Senate sends FISA surveillance extension to Trump without warrant protections",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美军在加勒比海空袭中造成4人死亡 反卡特尔死亡人数达257人"
+      "title_zh": "参议院在没有授权保护的情况下向特朗普发出 FISA 监视延期"
     },
     {
-      "title": "Dems derail 65-year defense tradition as Trump's military agenda faces uncertainty",
+      "title": "Blackhawks’ Stanley Cup champion goalie ‘passed away accidentally’ at 43, wife says",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "由于特朗普的军事议程面临不确定性，民主党破坏了 65 年的国防传统"
+      "title_zh": "妻子称黑鹰队斯坦利杯冠军守门员“意外去世”，享年 43 岁"
     },
     {
-      "title": "Republican inspired by legacy of Reagan eyes 2028 run, plans visit to four early primary states",
+      "title": "Popular prepared food priced at $4.99 wins gold medal in recent Costco taste test",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "共和党人受到里根遗产的启发，着眼于2028年竞选，计划访问四个早期初选州"
+      "title_zh": "售价 4.99 美元的热门预制食品在最近的 Costco 口味测试中荣获金奖"
     },
     {
-      "title": "Senate passes historic Protect College Sports Act and sends it to President Trump's desk",
+      "title": "Trump faces legal backlash over decision to rename well-known body of water",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "参议院通过历史性的保护大学体育法案并将其发送到特朗普总统的办公桌上"
+      "title_zh": "特朗普因重新命名著名水体的决定而面临法律强烈反对"
     },
     {
-      "title": "‘Lavender marriage’ trend gains traction among Americans tired of ‘dating fatigue’",
+      "title": "Chalamet goes off-script on ‘SNL’ with expletive-laced AI-related plea to the powerful",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "“薰衣草婚姻”趋势在厌倦“约会疲劳”的美国人中受到关注"
+      "title_zh": "查拉梅在《周六夜现场》中脱口而出，用脏话向有权势的人工智能相关请求"
     },
     {
-      "title": "Socialist official sits for Pledge of Allegiance — gets challenged by immigrant in crowd",
+      "title": "Ex-pastor to the stars entered rehab for 'sexual brokenness' after affair",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "社会主义官员宣誓效忠——受到人群中移民的挑战"
+      "title_zh": "前明星牧师在婚外情后因“性破碎”进入康复中心"
     },
     {
-      "title": "College Football Playoff goes completely off the rails with historic weekend",
+      "title": "Cruise passengers face losing entire fare under popular line’s strict new rules",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "大学橄榄球季后赛因历史性周末而完全脱轨"
+      "title_zh": "根据热门航线严格的新规定，游轮乘客将面临全额票价损失"
     },
     {
-      "title": "MATT CALKINS:Sports pundit keeps accusing Clark's fan base of racism with zero examples",
+      "title": "Nicole Saphier confirmed as surgeon general in overnight Senate race against the clock",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "马特·卡尔金斯：体育专家不断指责克拉克的球迷群体存在种族主义，但例子为零"
+      "title_zh": "妮可·萨菲尔 (Nicole Saphier) 在参议院隔夜争分夺秒的比赛中被确认为卫生局局长"
     },
     {
-      "title": "Mom’s disappearance haunted community for nearly 20 years — then pastor had a dream",
+      "title": "Speaker Johnson explains why he voted to override Trump’s Epstein files veto",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "妈妈的失踪困扰了社区近 20 年——然后牧师做了一个梦"
+      "title_zh": "约翰逊议长解释为何他投票推翻特朗普对爱泼斯坦的否决"
     },
     {
-      "title": "Pastor dubbed ‘New Age Moses’ stole $2M from flock for beach homes and Teslas: feds",
+      "title": "Alleged Bigfoot sighting left shocked truck driver hoping to ‘see it again’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "被称为“新时代摩西”的牧师从羊群中偷了200万美元买海滩别墅和特斯拉：联邦调查局"
+      "title_zh": "据称大脚怪的目击事件让卡车司机感到震惊，希望“再次看到它”"
     },
     {
-      "title": "Military pilots warned midair UFO crash was only a matter of time in new files",
+      "title": "Best Amazon deals to shop during Amazon's gifting sale this weekend: Score $100 off AirPods and a $90 TV",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "新文件中军事飞行员警告空中不明飞行物坠毁只是时间问题"
+      "title_zh": "本周末亚马逊礼品特卖期间最划算的购物优惠：AirPods 立减 100 美元，电视立减 90 美元"
     },
     {
-      "title": "Professor who called looting 'morally neutral' now advising LA's new city attorney",
+      "title": "College football star taunts Miami, performs mock arrest after CFP touchdown",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "称抢劫为“道德中立”的教授现在为洛杉矶新任城市检察官提供建议"
+      "title_zh": "大学橄榄球明星嘲笑迈阿密，在 CFP 达阵后进行模拟逮捕"
     },
     {
-      "title": "Rubio opens up about the Trump admin's plans against Iran's rogue regime",
+      "title": "Sydney Sweeney’s racy ad comes under fire at New York City council hearing",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "卢比奥公开谈论特朗普政府针对伊朗流氓政权的计划"
+      "title_zh": "悉尼·斯威尼 (Sydney Sweeney) 的色情广告在纽约市议会听证会上受到抨击"
     },
     {
-      "title": "5 warning signs of cognitive decline to watch for when visiting aging parents",
+      "title": "Young conservatives look for love at AmericaFest speed dating event focused on marriage",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "拜访年迈父母时需要注意的 5 个认知能力下降的警告信号"
+      "title_zh": "年轻保守派在以婚姻为主题的美国节快速约会活动中寻找爱情"
     },
     {
-      "title": "Still need gifts? Amazon extends its sale on items that arrive by Christmas—up to 78% off",
+      "title": "Reality TV star is sober, engaged and pregnant after leaving Playboy life behind",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "还需要礼物吗？亚马逊延长圣诞节前到货商品的促销活动，最高可享受 78% 的折扣"
+      "title_zh": "真人秀明星在告别《花花公子》生活后清醒、订婚并怀孕"
     },
     {
-      "title": "NFL legend offers personal cash to help Cowboys land Bill Belichick as coach",
+      "title": "Simple kitchen habit just once a week linked to 25% lower dementia risk in aging adults",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "NFL 传奇人物提供个人现金帮助牛仔队聘请比尔·贝利切克担任教练"
+      "title_zh": "每周一次的简单厨房习惯可使老年人患痴呆症的风险降低 25%"
     },
     {
-      "title": "William rejects Charles, Diana playbook by embracing Kate's popularity: expert",
+      "title": "Wealthy Texans are suddenly fleeing for a booming Florida hotspot",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "威廉拒绝查尔斯和戴安娜的剧本，拥抱凯特的受欢迎程度：专家"
+      "title_zh": "富有的德克萨斯人突然逃往蓬勃发展的佛罗里达热点地区"
     },
     {
-      "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-      "link": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+      "title": "Apple's newest AirPods drop to $89 in rare Christmas sale",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Timothée Chalamet 在主持《周六夜现场》时呼吁人工智能护栏"
+      "title_zh": "苹果最新款 AirPods 圣诞节罕见降价至 89 美元"
     },
     {
-      "title": "Years before women’s remains were found, judges denied protective orders against person of interest",
-      "link": "https://www.nbcnews.com/news/us-news/years-womens-remains-found-judges-denied-protective-orders-person-inte-rcna615370",
-      "summary": "",
+      "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+      "link": "",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "published": "",
-      "title_zh": "在发现女性遗体前几年，法官拒绝对相关人士发出保护令"
+      "title_zh": "观看：BBC 报道贝鲁特真主党抗议活动",
+      "summary_zh": "法新社援引未透露姓名的安全消息人士的话报道称，超过 15 万真主党支持者参加了抗议活动。"
     },
     {
-      "title": "Holiday facts: White Christmas maps, tree trends and increasingly pricey dinners",
-      "link": "https://www.nbcnews.com/data-graphics/ho-ho-holiday-facts-rcna612069",
-      "summary": "",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "published": "",
-      "title_zh": "节日事实：白色圣诞节地图、树木趋势和日益昂贵的晚餐"
+      "title_zh": "乌克兰称，普京克里米亚大桥的新一轮袭击导致铁路交通中断",
+      "summary_zh": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。"
     },
     {
-      "title": "FOR SUBSCRIBERSDrugs, hallucinations and a half-marathon: What officials didn’t disclose after runners fell ill",
-      "link": "https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255",
-      "summary": "",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "link": "",
+      "summary": "It's going to be a white Christmas for some, but this week's storm is likely to create travel chaos.",
       "published": "",
-      "title_zh": "致订阅者药物、幻觉和半程马拉松：跑步者生病后官方没有透露的内容"
+      "title_zh": "风暴将在美国造成“圣诞旅行问题”",
+      "summary_zh": "对于一些人来说，这将是一个白色圣诞节，但本周的风暴可能会造成旅行混乱。"
     },
     {
-      "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s ‘red lines’",
-      "link": "https://www.nbcnews.com/world/china/dune-part-three-cancellations-chinas-political-red-lines-rcna615590",
-      "summary": "",
+      "title": "Jordan executes three men over deadly church shooting",
+      "link": "",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "published": "",
-      "title_zh": "关于《沙丘：第三部分》取消和中国的“红线”需要了解什么"
+      "title_zh": "约旦因教堂枪击事件而处决三名男子",
+      "summary_zh": "他们与其他六人一起被处决，这是该国近十年来最大规模的处决。"
     },
     {
-      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-      "link": "https://www.nbcnews.com/world/europe/romanian-president-blames-russia-drone-attacks-3-ships-black-sea-rcna615589",
+      "title": "Root leads England to statement win in first Test against South Africa",
+      "link": "",
+      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "published": "",
+      "title_zh": "鲁特带领英格兰在对阵南非的首场测试中取得声明胜利",
+      "summary_zh": "英格兰队避开了约翰内斯堡的天气，并克服了坦巴·巴武马的抵抗，在对阵南非的首场测试赛中取得了一场声明性的胜利。"
+    },
+    {
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "link": "",
+      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+      "published": "",
+      "title_zh": "曼联在圣诞节垫底——历史告诉我们什么？",
+      "summary_zh": "圣诞节期间，曼联在英超联赛中排名垫底——但是历史告诉我们什么关于节日餐桌的重要性呢？"
+    },
+    {
+      "title": "Moyes questions desire as Everton's season continues to drift",
+      "link": "",
+      "summary": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+      "published": "",
+      "title_zh": "埃弗顿赛季继续下滑，莫耶斯质疑欲望",
+      "summary_zh": "大卫·莫耶斯质疑埃弗顿队的愿望，他们在诺丁汉森林队惨败，延续了不胜纪录。"
+    },
+    {
+      "title": "Spurs make WSL strides as Man Utd seek forward power",
+      "link": "",
+      "summary": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+      "published": "",
+      "title_zh": "曼联寻求前锋力量，热刺在 WSL 上取得了长足进步",
+      "summary_zh": "托特纳姆热刺队在女足超级联赛前三名中取得了长足的进步，而曼联队决心与她们匹敌，尽管他们在周日的比赛中失利。"
+    },
+    {
+      "title": "England still 'miles off' despite SA win - Root",
+      "link": "",
+      "summary": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+      "published": "",
+      "title_zh": "鲁特：尽管南非队获胜，英格兰队仍“遥不可及”",
+      "summary_zh": "英格兰队队长乔·鲁特表示，尽管在约翰内斯堡举行的第一次测试中以令人印象深刻的方式战胜了南非队，但他的球队仍然“还有很长的路要走”。"
+    },
+    {
+      "title": "Arsenal restore six-point lead at top and leave Man Utd bottom",
+      "link": "",
+      "summary": "Manchester United are bottom of the Premier League at Christmas for the first time in 90 years after losing to Arsenal - despite a wavering performance from the league leaders.",
+      "published": "",
+      "title_zh": "阿森纳恢复六分领先优势，曼联垫底",
+      "summary_zh": "尽管联赛领头羊的表现摇摆不定，曼联在输给阿森纳后，在圣诞节时首次在英超联赛中垫底，这是 90 年来的第一次。"
+    },
+    {
+      "title": "GOP Sen. Tim Scott says he’s unsure Lutnick gave ‘the whole truth’ at Nvidia hearing",
+      "link": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
       "summary": "",
       "published": "",
-      "title_zh": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只"
+      "title_zh": "共和党参议员蒂姆·斯科特表示，他不确定卢特尼克在英伟达听证会上是否提供了“全部真相”"
+    },
+    {
+      "title": "Escalating protests in Israel alarm some who worry history may be repeating itself",
+      "link": "https://www.nbcnews.com/world/israel/escalating-netanyahu-protests-pose-dangers-israels-gadi-eisenkot-rcna615582",
+      "summary": "",
+      "published": "",
+      "title_zh": "以色列不断升级的抗议活动令一些人感到震惊，他们担心历史可能会重演"
+    },
+    {
+      "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+      "link": "https://www.nbcnews.com/world/middle-east/hezbollah-supporters-beirut-biggest-anti-government-protest-rcna615627",
+      "summary": "",
+      "published": "",
+      "title_zh": "真主党支持者涌入贝鲁特，这是数周以来最大规模的反政府抗议活动"
     }
   ]
 }
