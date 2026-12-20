@@ -1,6 +1,6 @@
 {
   "date": "20261220",
-  "total": 27,
+  "total": 33,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,205 +37,245 @@
   },
   "entries": [
     {
-      "title": "Thousands flood Tel Aviv streets as anti-government protests turn violent",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
       "link": "",
-      "summary": "",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
       "published": "",
-      "title_zh": "随着反政府抗议演变成暴力活动，数千人涌入特拉维夫街道"
+      "title_zh": "马尔代夫称其拥有文件显示历史上对查戈斯群岛拥有主权",
+      "summary_zh": "其政府公布了可追溯至 16 世纪的文件，称其支持了这一历史性主张。"
     },
     {
-      "title": "Popular ski destination says violators 'need to feel the pain' of $500 fines",
+      "title": "William dragging tree with family among festive images as Christmas card released",
       "link": "",
-      "summary": "",
+      "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
       "published": "",
-      "title_zh": "热门滑雪胜地称违规者“需要感受 500 美元罚款的痛苦”"
+      "title_zh": "圣诞贺卡发布时，威廉与家人拖着树出现在节日图像中",
+      "summary_zh": "这张照片是这家人拍摄的六张照片之一，照片显示他们正准备庆祝即将到来的假期。"
     },
     {
-      "title": "Rosie O’Donnell drops big hint about new US home after Ireland exile",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
       "link": "",
-      "summary": "",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
       "published": "",
-      "title_zh": "爱尔兰流亡后，罗西·奥唐纳 (Rosie O’Donnell) 透露了有关美国新家的重大暗示"
+      "title_zh": "这个家庭与年轻罪犯同住——他们说这里比普通监狱更难",
+      "summary_zh": "如果一些年轻人经历家庭生活而不是监狱生活，是否可以阻止他们再次犯罪？"
     },
     {
-      "title": "Heather Locklear says she hid in a closet to avoid a young Tom Cruise",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "希瑟·洛克莱尔说她躲在壁橱里是为了躲避年轻的汤姆·克鲁斯"
-    },
-    {
-      "title": "Patel has a message for America's biggest cities amid subway crackdown",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "帕特尔在地铁打击行动中向美国最大的城市传达了一条信息"
-    },
-    {
-      "title": "France arrests 662 protesters as 70,000 officers deployed for unrest",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "法国出动7万名警察镇压骚乱，逮捕662名抗议者"
-    },
-    {
-      "title": "Could Rudolph be retired? Animal rights group pushes military tracker for big switch",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "鲁道夫可以退休吗？动物权利组织推动军事追踪器进行重大转变"
-    },
-    {
-      "title": "Tatum rips 'foolish people on the right' in fiery AmericaFest defense of Erika Kirk",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "塔图姆在激烈的美国节上为埃里卡·柯克辩护，撕碎了“右翼愚蠢的人”"
-    },
-    {
-      "title": "Tulsi Gabbard says federal air marshals shadowed her on every flight",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "图尔西·加巴德 (Tulsi Gabbard) 表示，联邦空警在每次飞行时都对她进行跟踪"
-    },
-    {
-      "title": "WNBA MVP and her NBA All-Star fiance announce pregnancy and engagement",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "WNBA MVP 和她的 NBA 全明星未婚夫宣布怀孕并订婚"
-    },
-    {
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "link": "",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "published": "",
-      "title_zh": "观看：为何数千名抗议者走上特拉维夫街头",
-      "summary_zh": "被驱逐的总理本杰明·内塔尼亚胡呼吁全国范围内举行抗议活动，以推翻新当选的加迪·艾森科特。"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "published": "",
-      "title_zh": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船",
-      "summary_zh": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动越来越担忧。"
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "link": "",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "published": "",
-      "title_zh": "塞尔维亚寻求国际帮助调查工厂爆炸",
-      "summary_zh": "塞尔维亚表示，不排除造成 16 人死亡的爆炸的任何原因，而据称美国官员指责俄罗斯间谍。"
-    },
-    {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "published": "",
-      "title_zh": "万斯在保守派会议上遭到嘘声，向质问者大声喊叫",
-      "summary_zh": "副总统在“美国转折点”举办的美国节上发表讲话，该组织之前由他的密友查理·柯克经营，查理·柯克于 2025 年被枪杀。"
-    },
-    {
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "link": "",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "published": "",
-      "title_zh": "第一夫人梅拉尼娅·特朗普称共和党人爱泼斯坦的指控是“谎言”",
-      "summary_zh": "托马斯·马西指责唐纳德·特朗普拒绝公开与杰弗里·爱泼斯坦有关的文件，因为这些文件包含有关他妻子的令人尴尬的信息。"
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "link": "",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "published": "",
-      "title_zh": "他令人震惊的考试成绩引发了人工智能作弊的怀疑 - 然后他被发现死亡",
-      "summary_zh": "学习教练李振宇的去世让人们关注考试在决定韩国年轻人未来方面所发挥的巨大作用。"
-    },
-    {
-      "title": "Discovering birdsong's secret language during my painful year",
+      "title": "The remarkable science of birdsong - and how it helped me through a painful year",
       "link": "",
       "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
       "published": "",
-      "title_zh": "在我痛苦的一年里发现鸟鸣的秘密语言",
+      "title_zh": "鸟鸣的非凡科学——以及它如何帮助我度过痛苦的一年",
       "summary_zh": "英国广播公司 (BBC) 的维多利亚·吉尔 (Victoria Gill) 反思了鸟鸣如何为人类带来舒适感背后的科学。"
     },
     {
-      "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+      "title": "Father and son held after British man's death in Pakistan",
       "link": "",
-      "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+      "summary": "Police say any formal charges against the two men will depend on the outcome of their investigation.",
       "published": "",
-      "title_zh": "凯莉·米洛 (Kylie Minogue) 谈她的新歌：“我没想到会成为圣诞节第一名”",
-      "summary_zh": "这位澳大利亚明星正在与儿童合唱团录制唱片，并计划庆祝音乐生涯 40 周年。"
+      "title_zh": "英国男子在巴基斯坦死亡后父子被关押",
+      "summary_zh": "警方表示，对这两人的任何正式指控将取决于调查结果。"
     },
     {
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "link": "",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
       "published": "",
-      "title_zh": "尽管存在安全问题，徒步旅行热潮仍吸引更多肯尼亚人前往山区",
-      "summary_zh": "随着越来越多的肯尼亚人开始徒步旅行，事故甚至死亡人数也在上升。"
+      "title_zh": "英美资源集团智利铜矿发生泄漏事故后被勒令暂停运营",
+      "summary_zh": "智利环境监管机构已下令位于首都东部的矿山停工 10 天。"
     },
     {
-      "title": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
+      "title": "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland",
       "link": "",
-      "summary": "Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.",
+      "summary": "Follow live text commentary, score updates and match stats as Brighton host Ipswich, Nottingham Forest face Everton and Sunderland take on Crystal Palace",
       "published": "",
-      "title_zh": "《慢马》作者表示，杰克·劳登会成为一部出色的邦德",
-      "summary_zh": "米克·赫伦表示，在罗伯特·帕丁森出演 007 角色后，演员的职业生涯不会受到阻碍。"
+      "title_zh": "英超联赛：水晶宫在三场比赛中力争在桑德兰爬下积分榜垫底",
+      "summary_zh": "关注实时文字评论、比分更新和比赛统计数据，布莱顿主场迎战伊普斯维奇，诺丁汉森林对阵埃弗顿，桑德兰对阵水晶宫"
     },
     {
-      "title": "Cacace beats Ball in thriller to retain world title",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
       "link": "",
-      "summary": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
       "published": "",
-      "title_zh": "卡卡塞惊悚片击败鲍尔卫冕世界冠军",
-      "summary_zh": "安东尼·卡卡斯在贝尔法斯特经过一场艰苦的战斗后，以一致积分击败尼克·鲍尔，卫冕了 WBA 超羽量级拳王头衔。"
+      "title_zh": "曼联一月引援需要“保级战的心态”",
+      "summary_zh": "托尼·普利斯解释了曼联主帅毛里西奥·波切蒂诺在一月份的引援中需要什么，以及为什么比赛风格也需要调整。"
     },
     {
-      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "title": "New Zealand declare to set up thrilling finish v Australia",
       "link": "",
-      "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
       "published": "",
-      "title_zh": "热刺迫切需要一名进球者和一个点球",
-      "summary_zh": "托特纳姆热刺队迫切需要一名射手，多米尼克·索兰克在输给利物浦的比赛中缺少一名射手，点球也难以捉摸。"
+      "title_zh": "新西兰宣布将对阵澳大利亚",
+      "summary_zh": "在第二次测试的最后一天，东道主队设定了 351 分的目标，新西兰队希望在阿德莱德赢得一场著名的胜利。"
     },
     {
-      "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-      "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+      "title": "WSL: Liverpool lead Palace, West Ham host Birmingham",
+      "link": "",
+      "summary": "Earlier, Arsenal beat winless Charlton 3-0 and Manchester City thrashed Everton 5-1 in Women's Super League. Three games follow including Manchester United against Tottenham Hotspur.",
+      "published": "",
+      "title_zh": "WSL：利物浦领先水晶宫，西汉姆联主场迎战伯明翰",
+      "summary_zh": "此前，女超联赛中，阿森纳3-0击败未尝一胜的查尔顿，曼城5-1大胜埃弗顿。接下来的三场比赛包括曼联对阵托特纳姆热刺。"
+    },
+    {
+      "title": "US military kills 4 in Caribbean strike as anti-cartel death toll hits 257",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "目击者拨打 911 报告旧金山司机在致命路怒枪击案中发出威胁"
+      "title_zh": "美军在加勒比海空袭中造成4人死亡 反卡特尔死亡人数达257人"
     },
     {
-      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
-      "link": "https://www.nbcnews.com/world/israel/thousands-are-expected-israels-biggest-protest-yet-eisenkot-took-offic-rcna615497",
+      "title": "Dems derail 65-year defense tradition as Trump's military agenda faces uncertainty",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "数千人聚集参加以色列总理艾森科特上任以来最大规模的抗议活动"
+      "title_zh": "由于特朗普的军事议程面临不确定性，民主党破坏了 65 年的国防传统"
     },
     {
-      "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-      "link": "https://www.nbcnews.com/weather/winter-weather/massive-storm-threatens-travel-ahead-christmas-eastern-half-us-rcna615491",
+      "title": "Republican inspired by legacy of Reagan eyes 2028 run, plans visit to four early primary states",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "一场巨大的风暴威胁着圣诞节前穿越美国东半部的旅行"
+      "title_zh": "共和党人受到里根遗产的启发，着眼于2028年竞选，计划访问四个早期初选州"
     },
     {
-      "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño cause deadly flooding",
-      "link": "https://www.nbcnews.com/world/ecuador/ecuador-searches-missing-heavy-rains-turbocharged-el-nino-cause-deadly-rcna615542",
+      "title": "Senate passes historic Protect College Sports Act and sends it to President Trump's desk",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "厄瓜多尔在厄尔尼诺现象引发的暴雨引发致命洪水后寻找失踪人员"
+      "title_zh": "参议院通过历史性的保护大学体育法案并将其发送到特朗普总统的办公桌上"
     },
     {
-      "title": "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
-      "link": "https://www.nbcnews.com/news/us-news/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-rcna615516",
+      "title": "‘Lavender marriage’ trend gains traction among Americans tired of ‘dating fatigue’",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美军对东太平洋涉嫌毒品走私船进行军事打击，3人幸存"
+      "title_zh": "“薰衣草婚姻”趋势在厌倦“约会疲劳”的美国人中受到关注"
+    },
+    {
+      "title": "Socialist official sits for Pledge of Allegiance — gets challenged by immigrant in crowd",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "社会主义官员宣誓效忠——受到人群中移民的挑战"
+    },
+    {
+      "title": "College Football Playoff goes completely off the rails with historic weekend",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "大学橄榄球季后赛因历史性周末而完全脱轨"
+    },
+    {
+      "title": "MATT CALKINS:Sports pundit keeps accusing Clark's fan base of racism with zero examples",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "马特·卡尔金斯：体育专家不断指责克拉克的球迷群体存在种族主义，但例子为零"
+    },
+    {
+      "title": "Mom’s disappearance haunted community for nearly 20 years — then pastor had a dream",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "妈妈的失踪困扰了社区近 20 年——然后牧师做了一个梦"
+    },
+    {
+      "title": "Pastor dubbed ‘New Age Moses’ stole $2M from flock for beach homes and Teslas: feds",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "被称为“新时代摩西”的牧师从羊群中偷了200万美元买海滩别墅和特斯拉：联邦调查局"
+    },
+    {
+      "title": "Military pilots warned midair UFO crash was only a matter of time in new files",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新文件中军事飞行员警告空中不明飞行物坠毁只是时间问题"
+    },
+    {
+      "title": "Professor who called looting 'morally neutral' now advising LA's new city attorney",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "称抢劫为“道德中立”的教授现在为洛杉矶新任城市检察官提供建议"
+    },
+    {
+      "title": "Rubio opens up about the Trump admin's plans against Iran's rogue regime",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "卢比奥公开谈论特朗普政府针对伊朗流氓政权的计划"
+    },
+    {
+      "title": "5 warning signs of cognitive decline to watch for when visiting aging parents",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "拜访年迈父母时需要注意的 5 个认知能力下降的警告信号"
+    },
+    {
+      "title": "Still need gifts? Amazon extends its sale on items that arrive by Christmas—up to 78% off",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "还需要礼物吗？亚马逊延长圣诞节前到货商品的促销活动，最高可享受 78% 的折扣"
+    },
+    {
+      "title": "NFL legend offers personal cash to help Cowboys land Bill Belichick as coach",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "NFL 传奇人物提供个人现金帮助牛仔队聘请比尔·贝利切克担任教练"
+    },
+    {
+      "title": "William rejects Charles, Diana playbook by embracing Kate's popularity: expert",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "威廉拒绝查尔斯和戴安娜的剧本，拥抱凯特的受欢迎程度：专家"
+    },
+    {
+      "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+      "link": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+      "summary": "",
+      "published": "",
+      "title_zh": "Timothée Chalamet 在主持《周六夜现场》时呼吁人工智能护栏"
+    },
+    {
+      "title": "Years before women’s remains were found, judges denied protective orders against person of interest",
+      "link": "https://www.nbcnews.com/news/us-news/years-womens-remains-found-judges-denied-protective-orders-person-inte-rcna615370",
+      "summary": "",
+      "published": "",
+      "title_zh": "在发现女性遗体前几年，法官拒绝对相关人士发出保护令"
+    },
+    {
+      "title": "Holiday facts: White Christmas maps, tree trends and increasingly pricey dinners",
+      "link": "https://www.nbcnews.com/data-graphics/ho-ho-holiday-facts-rcna612069",
+      "summary": "",
+      "published": "",
+      "title_zh": "节日事实：白色圣诞节地图、树木趋势和日益昂贵的晚餐"
+    },
+    {
+      "title": "FOR SUBSCRIBERSDrugs, hallucinations and a half-marathon: What officials didn’t disclose after runners fell ill",
+      "link": "https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255",
+      "summary": "",
+      "published": "",
+      "title_zh": "致订阅者药物、幻觉和半程马拉松：跑步者生病后官方没有透露的内容"
+    },
+    {
+      "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s ‘red lines’",
+      "link": "https://www.nbcnews.com/world/china/dune-part-three-cancellations-chinas-political-red-lines-rcna615590",
+      "summary": "",
+      "published": "",
+      "title_zh": "关于《沙丘：第三部分》取消和中国的“红线”需要了解什么"
+    },
+    {
+      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "link": "https://www.nbcnews.com/world/europe/romanian-president-blames-russia-drone-attacks-3-ships-black-sea-rcna615589",
+      "summary": "",
+      "published": "",
+      "title_zh": "罗马尼亚总统指责俄罗斯无人机袭击黑海三艘船只"
     }
   ]
 }
