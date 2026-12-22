@@ -1,8 +1,12 @@
 {
-  "date": "20261221",
+  "date": "20261222",
   "total": 45,
   "sources": {
     "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
       "status": "ok",
       "entries": 0
     },
@@ -14,19 +18,15 @@
       "status": "ok",
       "entries": 0
     },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
     "fox": {
       "status": "ok",
       "entries": 0
     },
     "nytimes": {
-      "status": "ok",
-      "entries": 0
-    },
-    "bbc": {
-      "status": "ok",
-      "entries": 0
-    },
-    "apnews": {
       "status": "ok",
       "entries": 0
     },
@@ -37,164 +37,95 @@
   },
   "entries": [
     {
-      "title": "Repeat offender with 18 convictions freed without bail days before horrific rampage",
+      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
       "link": "",
-      "summary": "",
+      "summary": "British man Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
       "published": "",
-      "title_zh": "犯有 18 项罪行的重犯在可怕的暴乱发生前几天获释，不得保释"
+      "title_zh": "法官称乔安妮·杨是“我们时代的英雄”，前夫被判终身监禁",
+      "summary_zh": "英国男子菲利普·杨（Philip Young）因对前妻下药和强奸而被判处至少 25 年徒刑，另外四名男子也因参与其中而被判入狱。"
     },
     {
-      "title": "Beloved restaurants dropping like flies — expert shares what needs to quickly change",
+      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
       "link": "",
-      "summary": "",
+      "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
       "published": "",
-      "title_zh": "深受喜爱的餐厅如苍蝇般倒下——专家分享需要快速改变的事情"
+      "title_zh": "民主党高层称美国入侵古巴将“招致灾难”",
+      "summary_zh": "即将上任的参议院军事委员会主席告诉英国广播公司，一些人认为军事行动可能很快就会发生，这可能会导致代价高昂的占领。"
     },
     {
-      "title": "Outgoing Republican-led Senate blocks four nominees in parting rebuke of Trump",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
       "link": "",
-      "summary": "",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
       "published": "",
-      "title_zh": "即将离任的共和党领导的参议院阻止四名提名人对特朗普进行临别谴责"
+      "title_zh": "SpaceX 在 Starship 火箭发射后成功捕获助推器",
+      "summary_zh": "此次发射是在周日因发射台发生推进剂泄漏而被取消的一天后进行的。"
     },
     {
-      "title": "Aaron Rodgers was right about Mike McCarthy all along after Steelers' OT tie",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
       "link": "",
-      "summary": "",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
       "published": "",
-      "title_zh": "在钢人队加时赛结束后，亚伦·罗杰斯关于迈克·麦卡锡的看法一直都是正确的"
+      "title_zh": "“饱受折磨的城市”中的乌克兰人看到俄罗斯的袭击颠覆了他们的生活",
+      "summary_zh": "扎波罗热比乌克兰其他主要城市更靠近前线，最近致命袭击事件急剧增加。"
     },
     {
-      "title": "Family outraged as illegal alien allegedly kills son in road rage after no-bail release",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
       "link": "",
-      "summary": "",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
       "published": "",
-      "title_zh": "非法移民据称在不保释后路怒中杀死了儿子，家人对此感到愤怒"
+      "title_zh": "今年七大科学发现 - 以及独家揭秘",
+      "summary_zh": "从微小颗粒到古代沉船，这一年给我们带来了很多值得庆祝的发现。"
     },
     {
-      "title": "Shoppers urged to immediately toss recalled salad mix sold in 6 states",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
       "link": "",
-      "summary": "",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
       "published": "",
-      "title_zh": "敦促购物者立即扔掉在 6 个州销售的召回沙拉混合物"
+      "title_zh": "亚里士多德教亚历山大大帝的学校出土的大型马赛克",
+      "summary_zh": "希腊文化部长表示，这一发现是古典时代“最美丽的”马赛克之一。"
     },
     {
-      "title": "Ex-Prince Andrew left ‘nowhere to hide’ by new Virginia Giuffre tapes: experts",
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
       "link": "",
-      "summary": "",
+      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
       "published": "",
-      "title_zh": "专家称，前安德鲁王子在弗吉尼亚朱弗雷的新录音带中“无处可藏”"
+      "title_zh": "“我的成长超出了加拿大”：一些非洲人正在搬回家乡 - 但这并不总是那么容易",
+      "summary_zh": "尽管许多非洲人寻求离开，但一些扎根于非洲大陆的人却走向了另一个方向。"
     },
     {
-      "title": "ASRA NOMANI:Hollywood star drops unexpected, vulgar AI plea on 'SNL'",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
       "link": "",
-      "summary": "",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
       "published": "",
-      "title_zh": "ASRA NOMANI：好莱坞明星在《周六夜现场》中对人工智能提出了出乎意料、粗俗的请求"
+      "title_zh": "“我什至上了他的货车”：我如何在交出现金之前发现诈骗迹象",
+      "summary_zh": "BBC 广播 4 台的《骗局秘密》听众 Em Chikan 讲述了她如何将在播客中听到的建议付诸行动。"
     },
     {
-      "title": "Americans over 55 can boost healthspan by ditching 14 common habits, experts say",
+      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
       "link": "",
-      "summary": "",
+      "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
       "published": "",
-      "title_zh": "专家表示，55 岁以上的美国人可以通过放弃 14 种常见习惯来延长健康寿命"
+      "title_zh": "狗、驴子、牛仔布：威廉和哈里的圣诞贺卡与欧洲王室成员的比较",
+      "summary_zh": "今年的皇家圣诞贺卡系列包括友谊手镯、宠物和斯堪的纳维亚黑色氛围。"
     },
     {
-      "title": "Rosie O'Donnell nearly chokes to death on pizza crust before son saves her",
+      "title": "Why I'm choosing to spend Christmas alone",
       "link": "",
-      "summary": "",
+      "summary": "From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.",
       "published": "",
-      "title_zh": "罗西·奥唐纳差点被披萨皮噎死，儿子救了她"
+      "title_zh": "为什么我选择一个人过圣诞节",
+      "summary_zh": "从招待全家人到独自度过一天，这就是人们选择独自过圣诞节的原因。"
     },
     {
-      "title": "Mom’s insanity verdict sparks Lindsay Clancy comparison from her defense lawyer",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "link": "",
-      "summary": "",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
       "published": "",
-      "title_zh": "妈妈的精神错乱判决引发了她的辩护律师与林赛·克兰西的比较"
+      "title_zh": "水电项目威胁印度生物多样性最丰富的热点地区之一",
+      "summary_zh": "对清洁能源的推动引发了人们对西高止山脉森林和社区未来的担忧。"
     },
     {
-      "title": "How to claim a share of Apple’s $250M Siri settlement",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "如何在苹果公司 2.5 亿美元的 Siri 和解协议中分得一杯羹"
-    },
-    {
-      "title": "Monster storm begins trek across 35 states, with 400K+ already without power",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "怪物风暴开始穿越35个州，已有40万多人断电"
-    },
-    {
-      "title": "Idaho massacre survivor wins key court battle after begging judge to step in on records",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "爱达荷州大屠杀幸存者在请求法官介入记录后赢得了关键的法庭诉讼"
-    },
-    {
-      "title": "NASCAR fans call female driver 'embarrassing' as bikini-clad ad gives off Danica Patrick vibes",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "纳斯卡车迷称女车手“尴尬”，因为穿着比基尼的广告散发出丹妮卡·帕特里克的气息"
-    },
-    {
-      "title": "No seat, no tip: Woman gets 'side eye' over $8 iced coffee, reigniting tipping discourse",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "没有座位，不给小费：女人因为8美元的冰咖啡而受到“侧眼”，重新引发了小费讨论"
-    },
-    {
-      "title": "Bill Maher tells actor and rapper Nick Cannon that Trump is 'f---ing cool in person'",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "比尔·马赫 (Bill Maher) 告诉演员兼说唱歌手尼克·卡农 (Nick Cannon)，特朗普“本人非常酷”"
-    },
-    {
-      "title": "Mike Johnson's 12 failed rule votes have repeatedly blocked Republican legislation",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "迈克·约翰逊12次失败的规则投票多次阻碍共和党立法"
-    },
-    {
-      "title": "'Aliens' Actor Lance Henriksen dead at 86",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "《异形》演员兰斯·亨里克森去世，享年 86 岁"
-    },
-    {
-      "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
-      "link": "",
-      "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
-      "published": "",
-      "title_zh": "“这之后还有希望，还有生活”——乔安妮·杨在宣判后说道",
-      "summary_zh": "乔安妮·杨（Joanne Young）的丈夫和其他四名男子因对她下药和强奸而被判刑后，在法庭外发表讲话。"
-    },
-    {
-      "title": "Joanne Young tells men 'silence isn't an option' over abuse, as ex-husband jailed for drugging and raping her",
-      "link": "",
-      "summary": "Young calls for law change on consent and for men to speak up when they see abuse online, as her ex-husband Philip is jailed for life, and four other men imprisoned.",
-      "published": "",
-      "title_zh": "乔安妮·杨（Joanne Young）告诉男人，面对虐待，“沉默不是一种选择”，因为前夫因给她下药和强奸而入狱",
-      "summary_zh": "杨呼吁修改关于同意的法律，并要求男性在看到网上虐待行为时大声疾呼，因为她的前夫菲利普被判终身监禁，另外四名男子被监禁。"
-    },
-    {
-      "title": "UK PM vows to take action after anonymous briefings against the King",
-      "link": "",
-      "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-      "published": "",
-      "title_zh": "英国首相誓言在针对国王的匿名简报后采取行动",
-      "summary_zh": "周末，一位不愿透露姓名的政府人士批评国王干预废除上议院的计划。"
-    },
-    {
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "link": "",
       "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "published": "",
@@ -202,170 +133,240 @@
       "summary_zh": "此前，美国另一所精英大学康奈尔大学的一起案件在网上疯传，并重新引发了全国范围内关于校园性侵犯的讨论。"
     },
     {
-      "title": "Greenland's PM says plan made in case he was seized by US",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
       "link": "",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
       "published": "",
-      "title_zh": "格陵兰岛总理称已制定计划以防被美国扣押",
-      "summary_zh": "詹斯·弗雷德里克·尼尔森表示，在美国抓获委内瑞拉领导人引发了对类似行动的担忧后，一项计划就已到位。"
+      "title_zh": "外星人与终结者演员兰斯·亨里克森去世，享年 86 岁",
+      "summary_zh": "1977 年，这位美国演员还主演了史蒂文·斯皮尔伯格的《第三类接触》。"
     },
     {
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "title": "Man who shot dead 10 black people at US supermarket convicted of hate crimes",
       "link": "",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "summary": "A federal jury will decide early next year whether Payton Gendron, 23, should be sentenced to death for the shooting in the state of New York in 2022.",
       "published": "",
-      "title_zh": "由于冬季风暴威胁圣诞节旅行，美国西北部数千人断电",
-      "summary_zh": "随着数百万人出行过圣诞节，本周美国将迎来更多雨、雪和强风。"
+      "title_zh": "美国超市枪杀10名黑人的男子被判仇恨罪",
+      "summary_zh": "联邦陪审团将于明年初决定是否应因 2022 年纽约州枪击案判处 23 岁的佩顿·詹德伦 (Payton Gendron) 死刑。"
     },
     {
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
       "link": "",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
       "published": "",
-      "title_zh": "“年轻人正在死去”：携带海洛因的无人机在印度旁遮普邦的上空肆虐瘟疫",
-      "summary_zh": "由于无人机向巴基斯坦边境运送海洛因，印度旁遮普邦的许多家庭因吸毒过量而失去了孩子。"
+      "title_zh": "贝鲁特港口爆炸案法官对前高级官员发出新的逮捕令",
+      "summary_zh": "包括一名前总理在内的三十人已被传唤出庭受审。"
     },
     {
-      "title": "Hormuz ship attacks reach new weekly record",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "link": "",
-      "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "published": "",
-      "title_zh": "霍尔木兹船只袭击创下每周新纪录",
-      "summary_zh": "据报道，12 月 14 日至 20 日期间，有 13 艘船只在海峡和北部湾遭到袭击，其中大部分是油轮。"
+      "title_zh": "微软老板称新人工智能模型带来的“不断增加的税收”",
+      "summary_zh": "萨蒂亚·纳德拉 (Satya Nadella) 批评主要专注于人工智能的公司制造的网络问题多于它们解决的网络问题。"
     },
     {
-      "title": "How much damage can a Christmas break actually do to your diet and fitness?",
+      "title": "Self, 17, wins thriller but Aspinall out of Worlds",
       "link": "",
-      "summary": "Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.",
+      "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
       "published": "",
-      "title_zh": "圣诞假期实际上会对您的饮食和健康造成多大损害？",
-      "summary_zh": "糖和脂肪摄入较多，而纤维却较少——营养师和私人教练解释了这几周的过度摄入对我们的身体意味着什么。"
+      "title_zh": "17岁的塞尔夫赢得惊悚片冠军，但阿斯皮诺尔无缘世界赛",
+      "summary_zh": "阿奇·塞尔夫 (Archie Self) 击败了乔·亨特 (Joe Hunt)，这位 17 岁的选手进入了 PDC 世界锦标赛的第三轮，但内森·阿斯皮纳尔 (Nathan Aspinall) 却感到失望。"
     },
     {
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "link": "",
-      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "published": "",
-      "title_zh": "当弗兰基·瓦利在好莱坞星光大道上被授予一颗星星时",
-      "summary_zh": "2024 年，他因担任四季乐队主唱而在好莱坞星光大道上获得一颗星星。"
-    },
-    {
-      "title": "When is the 2026 winter solstice and what does it mean?",
-      "link": "",
-      "summary": "Thousands are expected to descend on Stonehenge on 22 December to celebrate the winter solstice as the sun rises at 08:09 GMT.",
-      "published": "",
-      "title_zh": "2026年冬至是什么时候？它意味着什么？",
-      "summary_zh": "预计 12 月 22 日格林尼治标准时间 08:09 太阳升起时，数千人将聚集在巨石阵上庆祝冬至。"
-    },
-    {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "published": "",
-      "title_zh": "欧洲调查人员帮助塞尔维亚确定致命爆炸原因",
-      "summary_zh": "欧洲司法组织的一个团队将帮助当地检察官比较来自欧洲其他地方的涉嫌破坏和无人机袭击。"
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "link": "",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "published": "",
-      "title_zh": "《杜尼日》周末票房 4.65 亿美元，打破美国票房纪录",
-      "summary_zh": "尽管迪士尼电影的评价不佳，《复仇者联盟：世界末日》和《沙丘：第三部》联手推动了美国和加拿大周末电影票房的大幅增长。"
-    },
-    {
-      "title": "China detains 60 people in diseased pork scandal",
-      "link": "",
-      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-      "published": "",
-      "title_zh": "中国因病猪肉丑闻拘留60人",
-      "summary_zh": "当地报纸发现，病死猪被低价卖给哈尔滨的屠宰场。"
-    },
-    {
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "link": "",
-      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "published": "",
-      "title_zh": "泰国警方在岛屿上发现240名外国人，展开人口贩运调查",
-      "summary_zh": "警方称，这些外国人付钱给走私者前往马来西亚，但却被带到了泰国的一个营地。"
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published": "",
-      "title_zh": "乌克兰称普京克里米亚大桥的袭击导致铁路交通中断",
-      "summary_zh": "由于官员检查桥梁结构是否受损，大桥上的服务已暂停。"
-    },
-    {
-      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
-      "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
+      "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+      "link": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
       "summary": "",
       "published": "",
-      "title_zh": "暴风雪、冰雹和龙卷风席卷美国，数百万人面临圣诞节旅行混乱。"
+      "title_zh": "国会批准人工智能芯片出口法案，将其送到特朗普的办公桌上"
     },
     {
-      "title": "Trump administration wants to pay some parents to stay at home with their children",
-      "link": "https://www.nbcnews.com/politics/trump-administration/trump-administration-hhs-pay-parents-stay-home-children-rcna615813",
+      "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+      "link": "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普政府希望向一些父母支付费用，让他们留在家里照顾孩子"
+      "title_zh": "特斯拉车主在与半卡车的“自动驾驶”事故中被斩首，寡妇的诉讼称"
     },
     {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "link": "https://www.nbcnews.com/tech/tech-news/openai-halts-experiment-ai-agents-pursue-goals-group-wedding-rcna615774",
+      "title": "Man who killed 10 Black people in New York is convicted of hate crimes",
+      "link": "https://www.nbcnews.com/news/us-news/man-killed-10-black-people-new-york-convicted-hate-crimes-get-death-se-rcna615862",
       "summary": "",
       "published": "",
-      "title_zh": "在 AI 智能体追求包括集体婚礼在内的个人目标后，OpenAI 停止了实验"
+      "title_zh": "纽约杀害10名黑人的男子被判犯有仇恨罪"
     },
     {
-      "title": "Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison to succeed her in the Senate",
-      "link": "https://www.nbcnews.com/politics/congress/amy-klobuchar-appoints-rep-kelly-morrison-to-senate-rcna615776",
+      "title": "Despite detainee deaths and reports of dismal conditions, ICE facility contract renewed",
+      "link": "https://www.nbcnews.com/politics/immigration/detainee-deaths-reports-dismal-conditions-ice-facility-contract-renewe-rcna614981",
       "summary": "",
       "published": "",
-      "title_zh": "当选州长艾米·克洛布彻 (Amy Klobuchar) 任命众议员凯利·莫里森 (Kelly Morrison) 接替她进入参议院"
+      "title_zh": "尽管有被拘留者死亡和条件恶劣的报道，ICE 仍续签设施合同"
     },
     {
-      "title": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027",
-      "link": "https://www.nbcnews.com/politics/congress/iran-war-clashes-leave-fate-massive-defense-bill-uncertain-2027-rcna614930",
+      "title": "Lauren Boebert, who lost her re-election bid, resigns from Congress before end of term",
+      "link": "https://www.nbcnews.com/politics/congress/lauren-boebert-immediately-resigns-congress-before-end-term-rcna615892",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗战争冲突导致 2027 年大规模国防法案的命运不确定"
+      "title_zh": "连任竞选失败的劳伦·博伯特在任期结束前辞去国会职务"
     },
     {
-      "title": "Hochul endorses Ocasio-Cortez in New York Senate race",
-      "link": "https://www.nbcnews.com/politics/2028-election/gov-kathy-hochul-endorses-ocasio-cortez-new-york-senate-race-rcna615687",
+      "title": "Justin Timberlake docuseries tests the limits of celebrity redemption",
+      "link": "https://www.nbcnews.com/pop-culture/celebrity/justin-timberlake-docuseries-tests-limits-celebrity-redemption-rcna614633",
       "summary": "",
       "published": "",
-      "title_zh": "霍赫尔在纽约参议员竞选中支持奥卡西奥-科尔特斯"
+      "title_zh": "贾斯汀·汀布莱克系列纪录片测试了名人救赎的极限"
     },
     {
-      "title": "Poll: Americans hope for a better 2027 but stay cautious with holiday spending",
-      "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-hope-better-2027-stay-cautious-holiday-spending-rcna614920",
+      "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, official says",
+      "link": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
       "summary": "",
       "published": "",
-      "title_zh": "民意调查：美国人希望 2027 年会更好，但对假期支出保持谨慎"
+      "title_zh": "官员称，美国在伊拉克袭击车辆，造成多名伊朗人死亡"
     },
     {
-      "title": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S.",
-      "link": "https://www.nbcnews.com/world/israel/israel-gadi-eisenkot-policy-gaza-west-bank-iran-trump-meeting-cfr-rcna615750",
+      "title": "What happened to JonBenét Ramsey?",
+      "link": "https://www.nbcnews.com/news/us-news/jonbenet-ramsey-case-stands-30-years-murder-rcna615080",
       "summary": "",
       "published": "",
-      "title_zh": "加迪·艾森科特计划如何改变以色列对加沙、伊朗和美国的态度"
+      "title_zh": "琼贝妮特·拉姆齐怎么了？"
     },
     {
-      "title": "Tesla is killing the Cybertruck. Owners are fighting to keep it alive.",
-      "link": "https://www.nbcnews.com/tech/elon-musk/tesla-killing-cybertruck-owners-are-fighting-keep-alive-rcna615218",
+      "title": "Trump's economic war on Iran fuels truckers' strike now in its 30th day",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特斯拉正在扼杀赛博卡车。业主们正在努力维持它的活力。"
+      "title_zh": "特朗普对伊朗的经济战加剧了卡车司机的罢工，现在已经进入第30天"
     },
     {
-      "title": "Snap’s CEO wants us to stop staring at our phones. His solution? $2,200 glasses.",
-      "link": "https://www.nbcnews.com/tech/tech-news/snaps-ceo-evan-spiegel-wants-us-stop-staring-phones-solution-2200-glas-rcna615322",
+      "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Snap 的首席执行官希望我们不要再盯着手机。他的解决方案？2,200 美元的眼镜。"
+      "title_zh": "涉嫌非法移民在沿海走私浪潮中袭击富裕的海滩小镇"
+    },
+    {
+      "title": "Colorado Rep Lauren Boebert abruptly resigns, ending House term early",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "科罗拉多州众议员劳伦·博伯特突然辞职，提前结束众议院任期"
+    },
+    {
+      "title": "First defendant in late LSU student's alleged rape case learns his prison sentence",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "路易斯安那州立大学已故学生涉嫌强奸案的第一被告得知自己被判入狱"
+    },
+    {
+      "title": "Russia suspected in blast as lawmaker warns Europe is 'on the brink of a major conflict'",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "议员警告欧洲“正处于重大冲突的边缘”，俄罗斯疑似发生爆炸"
+    },
+    {
+      "title": "Illinois dad sues school district that allegedly ignored his plea over daughter’s name",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊利诺伊州父亲起诉学区，据称该学区忽视了他对女儿名字的请求"
+    },
+    {
+      "title": "Nike terminates Kevin Durant's lifetime deal with the NBA star effective immediately",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "耐克终止与 NBA 球星凯文·杜兰特的终身合同，立即生效"
+    },
+    {
+      "title": "Thousands removed from emergency living conditions in barracks overhaul",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "军营大修期间数千人脱离紧急生活条件"
+    },
+    {
+      "title": "JD Vance leads AmericaFest 2028 straw poll at 44% but another is closing in fast",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "JD Vance 在 2028 年美国节稻草民意调查中以 44% 的支持率领先，但另一项民意调查也正在快速接近"
+    },
+    {
+      "title": "FedEx driver caught on camera hurling 42-pound package at home's lawn sprinkler",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "联邦快递司机向自家草坪洒水器投掷 42 磅重的包裹被摄像机拍到"
+    },
+    {
+      "title": "Frankie Valli’s cause of death confirmed following legendary singer’s passing: report",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "传奇歌手弗兰基·瓦利去世后确认死因：报告"
+    },
+    {
+      "title": "Olivia Rodrigo faces backlash after calling out women's rights rollback",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "奥利维亚罗德里戈在呼吁妇女权利倒退后面临强烈反对"
+    },
+    {
+      "title": "Timeline reveals when monster storm could ruin your Christmas week plans",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "时间表揭示了怪物风暴何时会破坏你的圣诞节周计划"
+    },
+    {
+      "title": "Apex predator backs off when outnumbered otters dare it to take a swim",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "当寡不敌众的水獭敢于游泳时，顶级捕食者退缩了"
+    },
+    {
+      "title": "TIPPING POINT:Should you tip for counter service or only when seated at a table?",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "小费要点：您应该在柜台服务时给小费还是仅在坐在餐桌旁时才给小费？"
+    },
+    {
+      "title": "LAURA INGRAHAM:Don't let this steal your Christmas joy",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "劳拉·英格拉汉姆：别让这偷走了你的圣诞快乐"
+    },
+    {
+      "title": "Two Afghan men enrolled at Virginia high school charged in hallway brawl",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "两名就读于弗吉尼亚高中的阿富汗男子因走廊斗殴被指控"
+    },
+    {
+      "title": "Last-minute gift? 7 creative ways to make a gift card feel thoughtful",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "最后一刻的礼物？7 种创意方式让礼品卡显得贴心"
+    },
+    {
+      "title": "Newly elected Kentucky Democrat jailed just weeks before taking seat in state House",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新当选的肯塔基州民主党人在进入州众议院席位几周前被判入狱"
+    },
+    {
+      "title": "Ravens star WR indicted by Georgia grand jury on family violence charges",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "乌鸦队球星WR被佐治亚州大陪审团指控家庭暴力"
     }
   ]
 }
