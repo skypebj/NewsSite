@@ -1,6 +1,6 @@
 {
   "date": "20261223",
-  "total": 39,
+  "total": 45,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,295 +37,334 @@
   },
   "entries": [
     {
-      "title": "Democrats vow to reverse Medicaid cuts and expand home care for disabled Americans",
-      "link": "https://www.nbcnews.com/news/us-news/democrats-vow-reverse-medicaid-cuts-expand-home-care-disabled-rcna615978",
+      "title": "Deadly strike on Kyiv damages residential buildings and a school",
+      "link": "",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "published": "",
+      "title_zh": "基辅的致命袭击损坏了住宅楼和一所学校",
+      "summary_zh": "BBC 的保罗·亚当斯 (Paul Adams) 在基辅，一枚俄罗斯导弹摧毁了那里的居民楼和附近的一所幼儿园。"
+    },
+    {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "link": "",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "published": "",
+      "title_zh": "芬兰称无人机在穿越与俄罗斯东部边境后被击落",
+      "summary_zh": "官员们表示，该物体可能是一架无人机或导弹，但拒绝透露它是否是从俄罗斯发射的。"
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "published": "",
+      "title_zh": "报告称 Anthropic 的内部人工智能代理可能会欺骗安全控制",
+      "summary_zh": "独立研究人员表示，该漏洞是理论上的，但如果采取行动，可能会增加未来潜在的“灾难性”人工智能风险。"
+    },
+    {
+      "title": "Blizzards and tornado warnings as storm sweeps across US on busiest Christmas travel day",
+      "link": "",
+      "summary": "Blizzard warnings are in place in Iowa and Minnesota while heavy rain and strong winds are expected to hit the East Coast later.",
+      "published": "",
+      "title_zh": "暴风雪和龙卷风警告在最繁忙的圣诞节旅行日席卷美国",
+      "summary_zh": "爱荷华州和明尼苏达州发布了暴风雪警告，预计稍后将有大雨和强风袭击东海岸。"
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "published": "",
+      "title_zh": "96岁高龄克林特·伊斯特伍德去世后，好莱坞缅怀“非凡”的克林特·伊斯特伍德",
+      "summary_zh": "阿诺·施瓦辛格是向这位广受好评的演员和导演致敬的明星之一。"
+    },
+    {
+      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "link": "",
+      "summary": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+      "published": "",
+      "title_zh": "“如果你允许的话，相机会捕捉到很多东西”：伊斯特伍德谈自己是一个内向的人",
+      "summary_zh": "2003 年，主持人迈克尔·帕金森向克林特·伊斯特伍德询问他内向的性格。"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "link": "",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "published": "",
+      "title_zh": "为什么美国和古巴之间现在关系紧张？",
+      "summary_zh": "一系列经济制裁和特朗普不断升级的军事行动威胁将与古巴的紧张关系推向新高度。"
+    },
+    {
+      "title": "Five of Clint Eastwood's essential films and how to watch them",
+      "link": "",
+      "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
+      "published": "",
+      "title_zh": "克林特·伊斯特伍德的五部经典电影以及如何观看它们",
+      "summary_zh": "伊斯特伍德作为演员和导演负责许多经典的好莱坞电影。"
+    },
+    {
+      "title": "A broken jaw and a thriving business - why is Jake Paul still fighting?",
+      "link": "",
+      "summary": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+      "published": "",
+      "title_zh": "下巴骨折，生意兴隆——为什么杰克·保罗还在战斗？",
+      "summary_zh": "圣诞节前夕参加比赛的杰克·保罗已经成为拳击界最有吸引力的球员之一，但在被安东尼·约书亚击败后，他的吸引力还有多少呢？"
+    },
+    {
+      "title": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+      "link": "",
+      "summary": "With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.",
+      "published": "",
+      "title_zh": "特朗普改造华盛顿的最新计划可能取决于除夕特别会议",
+      "summary_zh": "随着共和党在一月份失去对国会的控制权，特朗普希望关键的年终会议能够实现他的建设雄心。"
+    },
+    {
+      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+      "link": "",
+      "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+      "published": "",
+      "title_zh": "乔安妮·杨在法庭案件中因“出色”的志愿服务而受到赞扬",
+      "summary_zh": "威尔特郡搜救队表示，他们对她的力量、勇气和决心“感到无比自豪”。"
+    },
+    {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "link": "",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "published": "",
+      "title_zh": "自大流行以来，《黄昏》使好莱坞票房首次突破 100 亿美元",
+      "summary_zh": "这一里程碑是在《沙丘：第三部分》和《复仇者联盟：世界末日》打破纪录的周末之后实现的。"
+    },
+    {
+      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+      "link": "",
+      "summary": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
+      "published": "",
+      "title_zh": "特拉维斯·斯科特 (Travis Scott) 与露西亚 (Lucia) 女演员调侃 GTA 6 音乐视频",
+      "summary_zh": "特拉维斯·斯科特 (Travis Scott) 预告了他的《GTA 6》曲目的视频，其中主角露西娅 (Lucia) 的扮演者是女演员。"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "link": "",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "published": "",
+      "title_zh": "秘鲁一周内第二次致命泥石流造成数十人死亡",
+      "summary_zh": "泥石流发生在与今年有史以来最强烈的厄尔尼诺现象有关的降雨和洪水增加期间。"
+    },
+    {
+      "title": "The lost art of nicknames, and why Brazilians are dropping them",
+      "link": "",
+      "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+      "published": "",
+      "title_zh": "昵称的失传艺术以及巴西人放弃昵称的原因",
+      "summary_zh": "曾经有“哈利·波特”里卡多·夸雷斯马和“罗马第八任国王”的人们，现在看来足球界的好绰号艺术正在消失。"
+    },
+    {
+      "title": "Massive winter storm threatens to disrupt Christmas plans on year’s busiest travel day",
+      "link": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126",
       "summary": "",
       "published": "",
-      "title_zh": "民主党誓言扭转医疗补助削减并扩大对美国残疾人的家庭护理"
+      "title_zh": "大规模冬季风暴可能会扰乱今年最繁忙的旅行日的圣诞节计划"
     },
     {
-      "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
-      "link": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+      "title": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
+      "link": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
       "summary": "",
       "published": "",
-      "title_zh": "好莱坞偶像、政治领袖克林特·伊斯特伍德去世，享年 96 岁"
+      "title_zh": "“他是好莱坞”：人们纷纷向克林特·伊斯特伍德致敬"
     },
     {
-      "title": "5 big issues state policymakers will focus on in 2027",
-      "link": "https://www.nbcnews.com/politics/politics-news/5-big-issues-state-policymakers-will-focus-2027-rcna614760",
+      "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
+      "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
       "summary": "",
       "published": "",
-      "title_zh": "2027年国家政策制定者将重点关注的5大问题"
+      "title_zh": "随着民主党监督的临近，阿联酋投资者捐赠了特朗普支持的加密货币企业的股份"
     },
     {
-      "title": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
-      "link": "https://www.nbcnews.com/politics/congress/jamie-raskin-tells-trump-aligned-lobbyists-lawyers-preserve-records-pr-rcna615990",
+      "title": "Christmas ceasefires in Ukraine to begin amid heavy Russian missile attacks",
+      "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
       "summary": "",
       "published": "",
-      "title_zh": "杰米·拉斯金 (Jamie Raskin) 告诉与特朗普结盟的游说者和律师在调查成形时保存他们的记录"
+      "title_zh": "乌克兰圣诞节停火将在俄罗斯猛烈导弹袭击中开始"
     },
     {
-      "title": "Leading ‘wolf warrior’ diplomat returns as China readies new narrative",
-      "link": "https://www.nbcnews.com/world/china/china-wolf-warrior-diplomat-returns-messaging-corps-covid-pelosi-trump-rcna615765",
+      "title": "Entry-level workers are already feeling AI in the job market",
+      "link": "https://www.nbcnews.com/business/economy/ai-jobs-entry-level-workers-rcna613314",
       "summary": "",
       "published": "",
-      "title_zh": "中国准备好新的叙事，“战狼”领衔外交官回归"
+      "title_zh": "入门级工人已经在就业市场感受到人工智能的影响"
     },
     {
-      "title": "Legendary actor and Oscar-winning director Clint Eastwood dead at age 96",
-      "link": "",
+      "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
+      "link": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261",
       "summary": "",
       "published": "",
-      "title_zh": "传奇演员、奥斯卡获奖导演克林特·伊斯特伍德去世，享年 96 岁"
+      "title_zh": "欢乐又兴奋：节日大餐掀起蛋白质摄入热潮"
     },
     {
-      "title": "Iran official vows ‘painful revenge’ after twin deadly strikes",
-      "link": "",
+      "title": "Klay Thompson’s final act",
+      "link": "https://www.nbcnews.com/sports/nba/klay-thompson-miami-heat-golden-state-warriors-nba-rcna614796",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗官员誓言在两次致命袭击后进行“痛苦的报复”"
+      "title_zh": "克莱·汤普森的最后一幕"
     },
     {
-      "title": "ANDREW LEWIS:Electricity affordability exposes a divide within the Democratic Party",
-      "link": "",
+      "title": "Missing man found dead in creek near Brooklyn nightclub at site linked to earlier disappearances",
+      "link": "https://www.nbcnews.com/news/us-news/missing-man-found-dead-creek-brooklyn-nightclub-rcna616129",
       "summary": "",
       "published": "",
-      "title_zh": "安德鲁·刘易斯：电力负担能力暴露了民主党内部的分歧"
+      "title_zh": "失踪男子被发现死在布鲁克林夜总会附近的小溪中，地点与早些时候的失踪有关"
     },
     {
-      "title": "FISA court finds FBI violated Section 702 domestic surveillance rules",
-      "link": "",
+      "title": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation",
+      "link": "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136",
       "summary": "",
       "published": "",
-      "title_zh": "FISA 法院裁定 FBI 违反了第 702 条国内监视规则"
+      "title_zh": "在缅因州枪杀哥伦比亚父亲的 ICE 官员因违反政策而被解雇"
     },
     {
-      "title": "GOP congressman blasts councilwomen over pledge: 'You don’t belong in public office'",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "共和党议员抨击女议员的承诺：“你不适合担任公职”"
-    },
-    {
-      "title": "Thomas, Alito and Roberts could be forced off Supreme Court under Dem bill",
+      "title": "Residents in major US city call for reparations as similar plan faces federal legal battle",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "根据民主党法案，托马斯、阿利托和罗伯茨可能被迫离开最高法院"
+      "title_zh": "美国主要城市的居民呼吁赔偿，因为类似的计划面临联邦法律诉讼"
     },
     {
-      "title": "NICOLE HUYER,  KATHERINE RIEBE:How social media warps Gen Z’s economic views",
+      "title": "NYPD sets record straight after Christmas tree and menorah are suddenly removed",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "NICOLE HUYER、KATHERINE RIEBE：社交媒体如何扭曲 Z 世代的经济观点"
+      "title_zh": "圣诞树和烛台突然被拆除后，纽约警察局创下纪录"
     },
     {
-      "title": "Bears sign Super Bowl champion, and Caleb Williams is literally jumping for joy",
+      "title": "Popular Southern tourist hub ranks among worst US cities for pickpocketing crime",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "熊队签下超级碗冠军，凯莱布·威廉姆斯简直高兴得跳了起来"
+      "title_zh": "受欢迎的南部旅游中心被列为美国扒窃犯罪最严重的城市之一"
     },
     {
-      "title": "The Eagles are so bad the NFL just gave NBC what Amazon wanted for Christmas",
+      "title": "Incoming Dem congresswoman accused of 'stolen valor' by her own far-left constituents",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "老鹰队太糟糕了，NFL 只给了 NBC 亚马逊想要的圣诞礼物"
+      "title_zh": "即将上任的民主党女议员被极左翼选民指控“窃取勇气”"
     },
     {
-      "title": "Georgia judge tosses Democrat's win over Nevada primary ballot, boosting GOP",
+      "title": "Mexican pro wrestler Katia Tlatelpa Becerra, known as Centella, dead at 25",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "佐治亚州法官推翻了民主党战胜内华达州初选的胜利，提振了共和党"
+      "title_zh": "墨西哥职业摔跤手卡蒂亚·特拉特尔帕·贝塞拉 (Katia Tlatelpa Becerra)，又名 Centella，去世，享年 25 岁"
     },
     {
-      "title": "Monster storm slamming 35 states spawns deadly twister, tragic damage",
+      "title": "Woman notices 'weird textures' in sandwich before making startling bread discovery",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "怪物风暴席卷 35 个州，造成致命龙卷风和悲惨损失"
+      "title_zh": "女人在发现惊人的面包之前注意到三明治中的“奇怪的质地”"
     },
     {
-      "title": "Trump says ‘no immediate plan’ on Iran after Eisenkot talks, leaders touch on Israel unrest",
+      "title": "Missing toddler's remains believed to be found after search of 8,000 vehicles",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普表示艾森科特会谈后“没有立即对伊朗采取计划”，领导人谈到以色列动乱"
+      "title_zh": "搜查 8,000 辆汽车后相信已找到失踪幼儿的遗体"
     },
     {
-      "title": "‘THE INGRAHAM ANGLE’:AI-driven cyberattack targets state unemployment systems",
+      "title": "GOP senator slams $2T in federal spending, flags surf lessons and ‘wine mom’ study",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "“英格拉汉姆角度”：人工智能驱动的网络攻击针对州失业系统"
+      "title_zh": "共和党参议员猛烈抨击 2T 美元的联邦支出，标记冲浪课程和“葡萄酒妈妈”研究"
     },
     {
-      "title": "Top Dems splinter over Trump tax move as Shapiro, Sherrill cross the aisle in party rift",
+      "title": "Jana Kramer says it will 'always' be hard not having her children on Christmas morning",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "夏皮罗和谢里尔在党内分歧中跨越过道，民主党高层因特朗普税收举措而分裂"
+      "title_zh": "贾娜·克莱默 (Jana Kramer) 表示，圣诞节早上如果没有孩子们陪伴，“总是”很难受"
     },
     {
-      "title": "Learn to sing country music with Reba McEntire for as little as $5 a month",
+      "title": "Hollywood stars share emotional tributes to Clint Eastwood after his death at 96",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "与 Reba McEntire 一起学习乡村音乐，每月仅需 5 美元"
+      "title_zh": "克林特·伊斯特伍德去世，享年 96 岁，好莱坞明星向他表达深切哀悼"
     },
     {
-      "title": "PATRICK K O’DONNELL:What America's near collapse in 1776 can teach us today",
+      "title": "WATCH LIVE:Hegseth serves Christmas meals to troops at Fort Bliss",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "帕特里克·K·奥唐奈：1776 年美国几近崩溃可以给我们今天带来什么教训"
+      "title_zh": "观看直播：赫格斯为布利斯堡的部队提供圣诞大餐"
     },
     {
-      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+      "title": "Homeless population becomes hurdle for presidential library of America’s record vote-getter",
       "link": "",
-      "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+      "summary": "",
       "published": "",
-      "title_zh": "从《肮脏的哈利》到《百万美元宝贝》：观看克林特·伊斯特伍德好莱坞生涯的亮点",
-      "summary_zh": "克林特·伊斯特伍德以身高 6 英尺 4 英寸的加州牛仔出道，之后出演了多种角色并自导自演电影，并屡获奥斯卡奖。"
+      "title_zh": "无家可归人口成为美国总统图书馆得票率创纪录的障碍"
     },
     {
-      "title": "Why new US chip controls will be all but impossible to enforce",
+      "title": "Millions under State of Emergency as deadly Christmas storm unleashes its worst",
       "link": "",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "summary": "",
       "published": "",
-      "title_zh": "为什么美国新的芯片管制几乎不可能执行",
-      "summary_zh": "专家警告说，现有的漏洞和海关挑战将削弱美国限制对华芯片销售的努力。"
+      "title_zh": "致命的圣诞节风暴带来最严重的影响，数百万人进入紧急状态"
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "title": "Taliban provides proof of American’s death after years of denying knowledge of his fate",
       "link": "",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "summary": "",
       "published": "",
-      "title_zh": "驱逐武契奇两个月后，塞尔维亚学生运动终于同意总理人选",
-      "summary_zh": "作为塞尔维亚国家银行前行长，德扬·索什基奇是学生名单中极少数具有管理大型国家机构经验的人之一。"
+      "title_zh": "多年来塔利班否认美国人的命运，但塔利班提供了美国人死亡的证据"
     },
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "title": "What's your favorite Clint Eastwood movie?",
       "link": "",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "summary": "",
       "published": "",
-      "title_zh": "圣诞节停火前夕，俄罗斯空袭乌克兰至少10人死亡",
-      "summary_zh": "扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。"
+      "title_zh": "你最喜欢克林特·伊斯特伍德的哪部电影？"
     },
     {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title": "United jet bounces off runway as powerful crosswinds force pilots to abort landing",
       "link": "",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "summary": "",
       "published": "",
-      "title_zh": "特朗普在艾森科特会议后表示，没有立即对伊朗采取进一步军事行动的计划",
-      "summary_zh": "在与美国总统的首次会面中，以色列新总理将特朗普描述为“以色列最好的朋友”。"
+      "title_zh": "由于强大的侧风迫使飞行员中止着陆，联合航空喷气式飞机从跑道上弹起"
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "title": "Independence Bowl chaos steals show as ESPN audio and fireworks go haywire",
       "link": "",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+      "summary": "",
       "published": "",
-      "title_zh": "巴西亚马逊地区出现了一个与世隔绝的部落。现在应该发生什么？",
-      "summary_zh": "巴西与世隔绝部落之一的出现引发了对国家政策的质疑"
+      "title_zh": "ESPN 音频和烟花失控，独立碗混乱抢尽风头"
     },
     {
-      "title": "Mistletoe claims world record for its super-sized genome",
+      "title": "Amazon's Winter Sale just dropped — Shop the deals up to 65% off",
       "link": "",
-      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+      "summary": "",
       "published": "",
-      "title_zh": "槲寄生因其超大基因组而创下世界纪录",
-      "summary_zh": "欧洲槲寄生拥有所有生物体中最大的基因组，可以进行测序和组装。"
+      "title_zh": "亚马逊冬季促销刚刚结束 — 购买优惠高达 65%"
     },
     {
-      "title": "The Man With No Name who became a giant of American cinema",
+      "title": "Bam Margera arrested for DUI, blew more than twice legal limit, cops say",
       "link": "",
-      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "summary": "",
       "published": "",
-      "title_zh": "无名之人成为美国电影巨人",
-      "summary_zh": "伊斯特伍德引领了西部片的复兴，并证明了自己在镜头后同样成功。"
+      "title_zh": "警方称，巴姆·马格拉 (Bam Margera) 因酒后驾车被捕，其行为超出了法定限制的两倍以上"
     },
     {
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood",
+      "title": "Former NYPD JTTF member details ‘proper steps’ for safety at Christmas, New Years events",
       "link": "",
-      "summary": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+      "summary": "",
       "published": "",
-      "title_zh": "“他是好莱坞”：演艺圈哀悼克林特·伊斯特伍德",
-      "summary_zh": "同行们还记得伊斯特伍德七十年多产的职业生涯以及他幕后的友谊。"
+      "title_zh": "前纽约警察局 JTTF 成员详细介绍了圣诞节和新年活动中安全的“适当步骤”"
     },
     {
-      "title": "In pictures: Legendary actor and director's life on screen and off",
-      "link": "",
-      "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "title": "Deadly winter storm unleashes dangerous weather on one of the busiest travel days of the year",
+      "link": "https://www.example.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
+      "summary": "",
       "published": "",
-      "title_zh": "图片中：传奇演员和导演的银幕内外生活",
-      "summary_zh": "查看他最著名的电影中的图片以及他从奥斯卡奖到白宫的一生。"
-    },
-    {
-      "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
-      "link": "",
-      "summary": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
-      "published": "",
-      "title_zh": "如何在圣诞节享受家庭游戏（无需争论）",
-      "summary_zh": "心理学家和棋盘游戏专家分享了他们在圣诞节保持和平的秘诀。"
-    },
-    {
-      "title": "Lily Collins hints Emily in Paris could return after final series",
-      "link": "",
-      "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
-      "published": "",
-      "title_zh": "莉莉·柯林斯暗示巴黎的艾米丽可能会在最终季结束后回归",
-      "summary_zh": "经过六年的贝雷帽、糕点和自拍，艾米丽在巴黎即将进入最后一季。"
-    },
-    {
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "link": "",
-      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "published": "",
-      "title_zh": "佐治亚州的代孕禁令让夫妇们竞相挽救胚胎",
-      "summary_zh": "截至 12 月初，在佐治亚州组织代孕或招募代孕妈妈属于犯罪行为，最高可判处六年监禁。"
-    },
-    {
-      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-      "link": "",
-      "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
-      "published": "",
-      "title_zh": "男子的审判让我们难得一睹安德鲁·蒙巴顿-温莎的世界",
-      "summary_zh": "安德鲁·蒙巴顿-温莎 (Andrew Mountbatten-Windsor) 在一次审判中发表讲话，一名 39 岁男子因威胁他而被定罪。"
-    },
-    {
-      "title": "Cole Palmer's mansion burgled during Chelsea match",
-      "link": "",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "published": "",
-      "title_zh": "科尔·帕尔默的豪宅在切尔西比赛期间被盗",
-      "summary_zh": "警方称，萨里科巴姆一处房产中的一件珠宝和一块手表被盗。"
-    },
-    {
-      "title": "Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say",
-      "link": "",
-      "summary": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
-      "published": "",
-      "title_zh": "前员工称Kitty咖啡馆的猫处于“令人心碎”的状态",
-      "summary_zh": "一家猫咖啡馆连锁店的前员工指责该企业虐待动物。"
-    },
-    {
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "link": "",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "published": "",
-      "title_zh": "索马里国家航空公司回归，但它能在空中停留多久？",
-      "summary_zh": "分析人士表示，许多障碍仍然存在，包括不安全和航空基础设施不足。"
-    },
-    {
-      "title": "Australian MPs to get duress alarms, increased security after Helen Haines attack",
-      "link": "",
-      "summary": "Politicians have been raising concerns about security, saying the febrile political climate has them living in fear.",
-      "published": "",
-      "title_zh": "海伦·海恩斯遇袭后，澳大利亚国会议员将收到胁迫警报并加强安全",
-      "summary_zh": "政客们一直在表达对安全的担忧，称狂热的政治气氛让他们生活在恐惧之中。"
+      "title_zh": "致命的冬季风暴在一年中最繁忙的旅行日之一带来危险的天气"
     }
   ]
 }
