@@ -1,6 +1,6 @@
 {
   "date": "20261223",
-  "total": 29,
+  "total": 39,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,219 +37,295 @@
   },
   "entries": [
     {
-      "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
-      "link": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
+      "title": "Democrats vow to reverse Medicaid cuts and expand home care for disabled Americans",
+      "link": "https://www.nbcnews.com/news/us-news/democrats-vow-reverse-medicaid-cuts-expand-home-care-disabled-rcna615978",
       "summary": "",
       "published": "",
-      "title_zh": "从好莱坞到硅谷，遏制人工智能的呼声越来越高"
+      "title_zh": "民主党誓言扭转医疗补助削减并扩大对美国残疾人的家庭护理"
     },
     {
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-      "link": "https://www.nbcnews.com/science/space/spacex-first-double-catch-starship-elon-musk-rocket-reusability-rcna616025",
+      "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+      "link": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
       "summary": "",
       "published": "",
-      "title_zh": "埃隆·马斯克 (Elon Musk) 推动火箭完全可重复使用，SpaceX 首次双捕获 Starship"
+      "title_zh": "好莱坞偶像、政治领袖克林特·伊斯特伍德去世，享年 96 岁"
     },
     {
-      "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
-      "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
+      "title": "5 big issues state policymakers will focus on in 2027",
+      "link": "https://www.nbcnews.com/politics/politics-news/5-big-issues-state-policymakers-will-focus-2027-rcna614760",
       "summary": "",
       "published": "",
-      "title_zh": "古巴人描述严重缺水时期的生活：“生存的压力持续存在”"
+      "title_zh": "2027年国家政策制定者将重点关注的5大问题"
     },
     {
-      "title": "Iran official vows ‘painful revenge’ after twin deadly strikes, calling them ‘hasty assassinations’",
-      "link": "",
+      "title": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
+      "link": "https://www.nbcnews.com/politics/congress/jamie-raskin-tells-trump-aligned-lobbyists-lawyers-preserve-records-pr-rcna615990",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗官员誓言在两次致命袭击后进行“痛苦的报复”，称其为“仓促的暗杀”"
+      "title_zh": "杰米·拉斯金 (Jamie Raskin) 告诉与特朗普结盟的游说者和律师在调查成形时保存他们的记录"
     },
     {
-      "title": "Clarence Thomas, Samuel Alito and John Roberts could be forced off Supreme Court under Dem bill",
-      "link": "",
+      "title": "Leading ‘wolf warrior’ diplomat returns as China readies new narrative",
+      "link": "https://www.nbcnews.com/world/china/china-wolf-warrior-diplomat-returns-messaging-corps-covid-pelosi-trump-rcna615765",
       "summary": "",
       "published": "",
-      "title_zh": "根据民主党法案，克拉伦斯·托马斯、塞缪尔·阿利托和约翰·罗伯茨可能被迫离开最高法院"
+      "title_zh": "中国准备好新的叙事，“战狼”领衔外交官回归"
     },
     {
-      "title": "A million Trump Accounts claimed in one day — and a big holiday gift is next",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "一天之内就有 100 万个特朗普账户被认领——接下来就是一份大节日礼物"
-    },
-    {
-      "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+      "title": "Legendary actor and Oscar-winning director Clint Eastwood dead at age 96",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "乌克兰发射本土“ATACMS对手”，首次对俄罗斯“100%有效”打击"
+      "title_zh": "传奇演员、奥斯卡获奖导演克林特·伊斯特伍德去世，享年 96 岁"
     },
     {
-      "title": "Prosecutors drop charges against parents accused of hosting alleged teen booze-fest",
+      "title": "Iran official vows ‘painful revenge’ after twin deadly strikes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "检察官撤销对被指控举办青少年酗酒节的父母的指控"
+      "title_zh": "伊朗官员誓言在两次致命袭击后进行“痛苦的报复”"
     },
     {
-      "title": "Affluent town sees rare, deadly pediatric cancer at 7.5 times the expected rate",
+      "title": "ANDREW LEWIS:Electricity affordability exposes a divide within the Democratic Party",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "富裕小镇罕见、致命的儿童癌症发病率是预期的 7.5 倍"
+      "title_zh": "安德鲁·刘易斯：电力负担能力暴露了民主党内部的分歧"
     },
     {
-      "title": "President Trump meets with Israel’s new prime minister for the first time",
+      "title": "FISA court finds FBI violated Section 702 domestic surveillance rules",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普总统首次会见以色列新总理"
+      "title_zh": "FISA 法院裁定 FBI 违反了第 702 条国内监视规则"
     },
     {
-      "title": "Jerry Jones signals coaching change after Cowboys are eliminated from playoffs",
+      "title": "GOP congressman blasts councilwomen over pledge: 'You don’t belong in public office'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "牛仔队被淘汰出局后，杰里·琼斯暗示更换教练"
+      "title_zh": "共和党议员抨击女议员的承诺：“你不适合担任公职”"
     },
     {
-      "title": "WATCH:Senate Dem derails congressional stock trading ban over one glaring provision",
+      "title": "Thomas, Alito and Roberts could be forced off Supreme Court under Dem bill",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "观看：参议院民主党因一项明显条款而破坏国会股票交易禁令"
+      "title_zh": "根据民主党法案，托马斯、阿利托和罗伯茨可能被迫离开最高法院"
     },
     {
-      "title": "Bears sign Super Bowl champ, and Caleb Williams has hilarious locker room reaction",
+      "title": "NICOLE HUYER,  KATHERINE RIEBE:How social media warps Gen Z’s economic views",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "熊队签下超级碗冠军，凯莱布·威廉姆斯更衣室反应搞笑"
+      "title_zh": "NICOLE HUYER、KATHERINE RIEBE：社交媒体如何扭曲 Z 世代的经济观点"
     },
     {
-      "title": "Gov Laura Kelly pardons noncitizen ex-mayor who illegally voted multiple times",
+      "title": "Bears sign Super Bowl champion, and Caleb Williams is literally jumping for joy",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "州长劳拉·凯利赦免多次非法投票的非公民前市长"
+      "title_zh": "熊队签下超级碗冠军，凯莱布·威廉姆斯简直高兴得跳了起来"
     },
     {
-      "title": "Former NASA astronaut touts revolutionary moment for space travel after ‘double catch’",
+      "title": "The Eagles are so bad the NFL just gave NBC what Amazon wanted for Christmas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "前美国宇航局宇航员在“双重捕获”后吹捧太空旅行的革命性时刻"
+      "title_zh": "老鹰队太糟糕了，NFL 只给了 NBC 亚马逊想要的圣诞礼物"
     },
     {
-      "title": "Americans warned that prescription drugs in one nation could bring ‘severe punishment’",
+      "title": "Georgia judge tosses Democrat's win over Nevada primary ballot, boosting GOP",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国人警告称，处方药在一个国家可能会带来“严厉惩罚”"
+      "title_zh": "佐治亚州法官推翻了民主党战胜内华达州初选的胜利，提振了共和党"
     },
     {
-      "title": "NYC man faces federal hate crime charges after alleged subway attack on queer rider",
+      "title": "Monster storm slamming 35 states spawns deadly twister, tragic damage",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "纽约男子因涉嫌地铁袭击酷儿乘客而面临联邦仇恨犯罪指控"
+      "title_zh": "怪物风暴席卷 35 个州，造成致命龙卷风和悲惨损失"
     },
     {
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "title": "Trump says ‘no immediate plan’ on Iran after Eisenkot talks, leaders touch on Israel unrest",
       "link": "",
-      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "summary": "",
       "published": "",
-      "title_zh": "特朗普斥资 2500 万美元购买美国红十字会大楼的交易内幕",
-      "summary_zh": "特朗普政府已同意将位于华盛顿的历史悠久的美国红十字会总部出售给特朗普总统图书馆基金会。BBC 的丹尼尔·布什解释了这意味着什么以及特朗普受到的阻力。"
+      "title_zh": "特朗普表示艾森科特会谈后“没有立即对伊朗采取计划”，领导人谈到以色列动乱"
     },
     {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "title": "‘THE INGRAHAM ANGLE’:AI-driven cyberattack targets state unemployment systems",
       "link": "",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "summary": "",
       "published": "",
-      "title_zh": "以色列新总理艾森科特首次会见特朗普，伊朗问题成为重要议程",
-      "summary_zh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。"
+      "title_zh": "“英格拉汉姆角度”：人工智能驱动的网络攻击针对州失业系统"
     },
     {
-      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "title": "Top Dems splinter over Trump tax move as Shapiro, Sherrill cross the aisle in party rift",
       "link": "",
-      "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+      "summary": "",
       "published": "",
-      "title_zh": "说唱歌手 50 Cent 因 19 岁时犯下的毒品相关罪行而被赦免",
-      "summary_zh": "这位 51 岁的格莱美奖获得者表示，非暴力犯罪仍然对他的生活和职业生涯构成了“非常现实的障碍”。"
+      "title_zh": "夏皮罗和谢里尔在党内分歧中跨越过道，民主党高层因特朗普税收举措而分裂"
     },
     {
-      "title": "Severe weather threatens busy US holiday travel",
+      "title": "Learn to sing country music with Reba McEntire for as little as $5 a month",
       "link": "",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "summary": "",
       "published": "",
-      "title_zh": "恶劣天气威胁美国繁忙的假日旅行",
-      "summary_zh": "本周，强大的冬季风暴袭击了美国大部分地区，在圣诞节前带来了大雨和大雪。"
+      "title_zh": "与 Reba McEntire 一起学习乡村音乐，每月仅需 5 美元"
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
+      "title": "PATRICK K O’DONNELL:What America's near collapse in 1776 can teach us today",
       "link": "",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "summary": "",
       "published": "",
-      "title_zh": "我们对乌克兰新型弹道导弹的了解",
-      "summary_zh": "泽连斯基总统声称，该国研制的弹道导弹首次成功击中俄罗斯目标。"
+      "title_zh": "帕特里克·K·奥唐奈：1776 年美国几近崩溃可以给我们今天带来什么教训"
     },
     {
-      "title": "UK police hunt seventh suspect in Joanne Young case",
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
       "link": "",
-      "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+      "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
       "published": "",
-      "title_zh": "英国警方追捕乔安妮·杨案第七名嫌疑人",
-      "summary_zh": "作为正在进行的调查的一部分，警方仍在试图识别第七名身份不明的嫌疑人。"
+      "title_zh": "从《肮脏的哈利》到《百万美元宝贝》：观看克林特·伊斯特伍德好莱坞生涯的亮点",
+      "summary_zh": "克林特·伊斯特伍德以身高 6 英尺 4 英寸的加州牛仔出道，之后出演了多种角色并自导自演电影，并屡获奥斯卡奖。"
     },
     {
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "title": "Why new US chip controls will be all but impossible to enforce",
       "link": "",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
       "published": "",
-      "title_zh": "西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪",
-      "summary_zh": "鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。"
+      "title_zh": "为什么美国新的芯片管制几乎不可能执行",
+      "summary_zh": "专家警告说，现有的漏洞和海关挑战将削弱美国限制对华芯片销售的努力。"
     },
     {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "link": "",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "published": "",
-      "title_zh": "胡塞武装和也门政府在袭击造成17人死亡后相互指责",
-      "summary_zh": "胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。"
+      "title_zh": "驱逐武契奇两个月后，塞尔维亚学生运动终于同意总理人选",
+      "summary_zh": "作为塞尔维亚国家银行前行长，德扬·索什基奇是学生名单中极少数具有管理大型国家机构经验的人之一。"
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "link": "",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "published": "",
-      "title_zh": "塞尔维亚爆炸死亡人数上升至20人，俄罗斯继续否认参与",
-      "summary_zh": "塞尔维亚当局并未排除破坏的可能性，克里姆林宫表示，对俄罗斯参与的指控“毫无根据”。"
+      "title_zh": "圣诞节停火前夕，俄罗斯空袭乌克兰至少10人死亡",
+      "summary_zh": "扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。"
     },
     {
-      "title": "Stormont budget breakthrough 'gives us immediate stability'",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "",
-      "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\".",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "published": "",
-      "title_zh": "斯托蒙特预算突破“让我们立即稳定”",
-      "summary_zh": "安迪·伯纳姆总理感谢斯托蒙特部长们与他“建设性地合作”，以“找到解决困难局面的方法”。"
+      "title_zh": "特朗普在艾森科特会议后表示，没有立即对伊朗采取进一步军事行动的计划",
+      "summary_zh": "在与美国总统的首次会面中，以色列新总理将特朗普描述为“以色列最好的朋友”。"
     },
     {
-      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
       "link": "",
-      "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
       "published": "",
-      "title_zh": "日本 2035 年橄榄球世界杯“将引发顶级联赛热潮”",
-      "summary_zh": "申办官员表示，橄榄球世界杯在 2019 年举办 16 年后重返日本，将极大促进该国国内赛事的增长"
+      "title_zh": "巴西亚马逊地区出现了一个与世隔绝的部落。现在应该发生什么？",
+      "summary_zh": "巴西与世隔绝部落之一的出现引发了对国家政策的质疑"
     },
     {
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "title": "Mistletoe claims world record for its super-sized genome",
       "link": "",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
       "published": "",
-      "title_zh": "科尔重返切尔西——离开仅六个月",
-      "summary_zh": "切尔西从哥谭足球俱乐部重新签下了澳大利亚前锋萨姆·科尔，合同期为三年半——在她离开俱乐部仅六个月后。"
+      "title_zh": "槲寄生因其超大基因组而创下世界纪录",
+      "summary_zh": "欧洲槲寄生拥有所有生物体中最大的基因组，可以进行测序和组装。"
+    },
+    {
+      "title": "The Man With No Name who became a giant of American cinema",
+      "link": "",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "published": "",
+      "title_zh": "无名之人成为美国电影巨人",
+      "summary_zh": "伊斯特伍德引领了西部片的复兴，并证明了自己在镜头后同样成功。"
+    },
+    {
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood",
+      "link": "",
+      "summary": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+      "published": "",
+      "title_zh": "“他是好莱坞”：演艺圈哀悼克林特·伊斯特伍德",
+      "summary_zh": "同行们还记得伊斯特伍德七十年多产的职业生涯以及他幕后的友谊。"
+    },
+    {
+      "title": "In pictures: Legendary actor and director's life on screen and off",
+      "link": "",
+      "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "published": "",
+      "title_zh": "图片中：传奇演员和导演的银幕内外生活",
+      "summary_zh": "查看他最著名的电影中的图片以及他从奥斯卡奖到白宫的一生。"
+    },
+    {
+      "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
+      "link": "",
+      "summary": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
+      "published": "",
+      "title_zh": "如何在圣诞节享受家庭游戏（无需争论）",
+      "summary_zh": "心理学家和棋盘游戏专家分享了他们在圣诞节保持和平的秘诀。"
+    },
+    {
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "link": "",
+      "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+      "published": "",
+      "title_zh": "莉莉·柯林斯暗示巴黎的艾米丽可能会在最终季结束后回归",
+      "summary_zh": "经过六年的贝雷帽、糕点和自拍，艾米丽在巴黎即将进入最后一季。"
+    },
+    {
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "link": "",
+      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "published": "",
+      "title_zh": "佐治亚州的代孕禁令让夫妇们竞相挽救胚胎",
+      "summary_zh": "截至 12 月初，在佐治亚州组织代孕或招募代孕妈妈属于犯罪行为，最高可判处六年监禁。"
+    },
+    {
+      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+      "link": "",
+      "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+      "published": "",
+      "title_zh": "男子的审判让我们难得一睹安德鲁·蒙巴顿-温莎的世界",
+      "summary_zh": "安德鲁·蒙巴顿-温莎 (Andrew Mountbatten-Windsor) 在一次审判中发表讲话，一名 39 岁男子因威胁他而被定罪。"
+    },
+    {
+      "title": "Cole Palmer's mansion burgled during Chelsea match",
+      "link": "",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "published": "",
+      "title_zh": "科尔·帕尔默的豪宅在切尔西比赛期间被盗",
+      "summary_zh": "警方称，萨里科巴姆一处房产中的一件珠宝和一块手表被盗。"
+    },
+    {
+      "title": "Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say",
+      "link": "",
+      "summary": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
+      "published": "",
+      "title_zh": "前员工称Kitty咖啡馆的猫处于“令人心碎”的状态",
+      "summary_zh": "一家猫咖啡馆连锁店的前员工指责该企业虐待动物。"
+    },
+    {
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "link": "",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "published": "",
+      "title_zh": "索马里国家航空公司回归，但它能在空中停留多久？",
+      "summary_zh": "分析人士表示，许多障碍仍然存在，包括不安全和航空基础设施不足。"
+    },
+    {
+      "title": "Australian MPs to get duress alarms, increased security after Helen Haines attack",
+      "link": "",
+      "summary": "Politicians have been raising concerns about security, saying the febrile political climate has them living in fear.",
+      "published": "",
+      "title_zh": "海伦·海恩斯遇袭后，澳大利亚国会议员将收到胁迫警报并加强安全",
+      "summary_zh": "政客们一直在表达对安全的担忧，称狂热的政治气氛让他们生活在恐惧之中。"
     }
   ]
 }
