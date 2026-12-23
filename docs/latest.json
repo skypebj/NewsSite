@@ -1,6 +1,6 @@
 {
-  "date": "20261222",
-  "total": 40,
+  "date": "20261223",
+  "total": 29,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,180 +37,134 @@
   },
   "entries": [
     {
-      "title": "Feds agree to sell landmark DC property to Trump presidential library foundation",
+      "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
+      "link": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
+      "summary": "",
+      "published": "",
+      "title_zh": "从好莱坞到硅谷，遏制人工智能的呼声越来越高"
+    },
+    {
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+      "link": "https://www.nbcnews.com/science/space/spacex-first-double-catch-starship-elon-musk-rocket-reusability-rcna616025",
+      "summary": "",
+      "published": "",
+      "title_zh": "埃隆·马斯克 (Elon Musk) 推动火箭完全可重复使用，SpaceX 首次双捕获 Starship"
+    },
+    {
+      "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+      "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
+      "summary": "",
+      "published": "",
+      "title_zh": "古巴人描述严重缺水时期的生活：“生存的压力持续存在”"
+    },
+    {
+      "title": "Iran official vows ‘painful revenge’ after twin deadly strikes, calling them ‘hasty assassinations’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美联储同意将华盛顿特区的地标财产出售给特朗普总统图书馆基金会"
+      "title_zh": "伊朗官员誓言在两次致命袭击后进行“痛苦的报复”，称其为“仓促的暗杀”"
     },
     {
-      "title": "Official blasts ‘wacko’ burial alternative as Newsom-signed law takes effect",
+      "title": "Clarence Thomas, Samuel Alito and John Roberts could be forced off Supreme Court under Dem bill",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "纽瑟姆签署的法律生效后，官方抨击“疯狂”的埋葬方式"
+      "title_zh": "根据民主党法案，克拉伦斯·托马斯、塞缪尔·阿利托和约翰·罗伯茨可能被迫离开最高法院"
     },
     {
-      "title": "Americans warned that prescription drugs in nation could bring ‘severe punishment’",
+      "title": "A million Trump Accounts claimed in one day — and a big holiday gift is next",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国人警告国内处方药可能带来“严厉惩罚”"
+      "title_zh": "一天之内就有 100 万个特朗普账户被认领——接下来就是一份大节日礼物"
     },
     {
-      "title": "Flight from Hawaii delayed five hours after crew makes disturbing discovery on board",
+      "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "机组人员在机上发现令人不安的发现后，从夏威夷起飞的航班延误了五个小时"
+      "title_zh": "乌克兰发射本土“ATACMS对手”，首次对俄罗斯“100%有效”打击"
     },
     {
-      "title": "Girls say Colorado won't defend their sports ban, so they're doing it themselves",
+      "title": "Prosecutors drop charges against parents accused of hosting alleged teen booze-fest",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "女孩们说科罗拉多州不会捍卫他们的体育禁令，所以她们自己做"
+      "title_zh": "检察官撤销对被指控举办青少年酗酒节的父母的指控"
     },
     {
-      "title": "Monday Night Football broadcast partners trade barbs on air during Patriots win",
+      "title": "Affluent town sees rare, deadly pediatric cancer at 7.5 times the expected rate",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "周一晚间足球转播合作伙伴在爱国者队获胜期间在直播中互相讽刺"
+      "title_zh": "富裕小镇罕见、致命的儿童癌症发病率是预期的 7.5 倍"
     },
     {
-      "title": "Democratic socialist carolers rewrite holiday classics to push far-left agenda",
+      "title": "President Trump meets with Israel’s new prime minister for the first time",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "民主社会主义颂歌重写节日经典以推动极左议程"
+      "title_zh": "特朗普总统首次会见以色列新总理"
     },
     {
-      "title": "Ashton Kutcher's massive AI payday may have buried his Hollywood scandals: expert",
+      "title": "Jerry Jones signals coaching change after Cowboys are eliminated from playoffs",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "阿什顿·库彻（Ashton Kutcher）的巨额人工智能发薪日可能掩盖了他的好莱坞丑闻：专家"
+      "title_zh": "牛仔队被淘汰出局后，杰里·琼斯暗示更换教练"
     },
     {
-      "title": "School’s ‘insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
+      "title": "WATCH:Senate Dem derails congressional stock trading ban over one glaring provision",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "学校针对三岁儿童的“疯狂”性别政策引发联邦政府拨款被剥夺"
+      "title_zh": "观看：参议院民主党因一项明显条款而破坏国会股票交易禁令"
     },
     {
-      "title": "Alleged gang members charged federally for robberies, sex trafficking spree across US",
+      "title": "Bears sign Super Bowl champ, and Caleb Williams has hilarious locker room reaction",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "涉嫌在美国各地实施抢劫和性交易的团伙成员被联邦指控"
+      "title_zh": "熊队签下超级碗冠军，凯莱布·威廉姆斯更衣室反应搞笑"
     },
     {
-      "title": "Outgoing GOP senator Joni Ernst wants defeated Republican colleague to replace Hegseth as War Secretary",
+      "title": "Gov Laura Kelly pardons noncitizen ex-mayor who illegally voted multiple times",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "即将离任的共和党参议员乔尼·恩斯特希望被击败的共和党同事取代赫格塞斯担任战争部长"
+      "title_zh": "州长劳拉·凯利赦免多次非法投票的非公民前市长"
     },
     {
-      "title": "‘The Sopranos’ star Richard Portnow died from a shotgun: medical examiner",
+      "title": "Former NASA astronaut touts revolutionary moment for space travel after ‘double catch’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《黑道家族》主演理查德·波特诺死于猎枪：法医鉴定"
+      "title_zh": "前美国宇航局宇航员在“双重捕获”后吹捧太空旅行的革命性时刻"
     },
     {
-      "title": "Monster storm unleashes heavy snow, tornado threat with 35+ states on alert",
+      "title": "Americans warned that prescription drugs in one nation could bring ‘severe punishment’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "怪物风暴带来大雪和龙卷风威胁，超过 35 个州处于戒备状态"
+      "title_zh": "美国人警告称，处方药在一个国家可能会带来“严厉惩罚”"
     },
     {
-      "title": "Tech titans are quietly pouring millions into doomsday retreats and off-grid estates",
+      "title": "NYC man faces federal hate crime charges after alleged subway attack on queer rider",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "科技巨头正在悄悄地向世界末日撤退和离网庄园投入数百万美元"
+      "title_zh": "纽约男子因涉嫌地铁袭击酷儿乘客而面临联邦仇恨犯罪指控"
     },
     {
-      "title": "WEIGH IN!What’s the craziest gift you’ve ever received for the holidays?",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
       "link": "",
-      "summary": "",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
       "published": "",
-      "title_zh": "衡量一下！您收到过的最疯狂的节日礼物是什么？"
+      "title_zh": "特朗普斥资 2500 万美元购买美国红十字会大楼的交易内幕",
+      "summary_zh": "特朗普政府已同意将位于华盛顿的历史悠久的美国红十字会总部出售给特朗普总统图书馆基金会。BBC 的丹尼尔·布什解释了这意味着什么以及特朗普受到的阻力。"
     },
     {
-      "title": "Amanda Bynes seen with apparent nitrous oxide canister in new video",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "阿曼达·拜恩斯在新视频中看到明显的一氧化二氮罐"
-    },
-    {
-      "title": "Last-minute gift? 7 creative gift card ideas — plus subscriptions that keep giving all year",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "最后一刻的礼物？7 个创意礼品卡创意 - 加上全年持续赠送的订阅"
-    },
-    {
-      "title": "Memphis football player Xavier Miles passes away after suffering medical emergency",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "孟菲斯足球运动员泽维尔·迈尔斯因医疗紧急情况去世"
-    },
-    {
-      "title": "BETHANY MANDEL:AmericaFest exposed the limits of Vance's big-tent approach",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "贝瑟尼·曼德尔：美国节暴露了万斯大帐篷方法的局限性"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "published": "",
-      "title_zh": "俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击",
-      "summary_zh": "对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。"
-    },
-    {
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "link": "",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "published": "",
-      "title_zh": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary_zh": "美国联邦机构指责该游戏平台将收入置于儿童安全之上。"
-    },
-    {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "link": "",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "published": "",
-      "title_zh": "马拉多纳医疗队的六名成员对马拉多纳的死亡负有责任",
-      "summary_zh": "马拉多纳在接受脑部血栓清除手术后在家康复期间去世。"
-    },
-    {
-      "title": "Hundreds of thousands still without power in US as winter storm disrupts travel days before Christmas",
-      "link": "",
-      "summary": "The storm has pounded the west coast - with Seattle's airport the worst affected in the US on Monday - and is due to hit the east coast by Christmas Eve on Thursday.",
-      "published": "",
-      "title_zh": "由于冬季风暴扰乱圣诞节前几天的旅行，美国仍有数十万人断电",
-      "summary_zh": "The storm has pounded the west coast - with Seattle's airport the worst affected in the US on Monday - and is due to hit the east coast by Christmas Eve on Thursday."
-    },
-    {
-      "title": "SpaceX attempts to complete first double 'catch' of booster rocket and starship",
-      "link": "",
-      "summary": "The company plans to catch the upper stage of the spaceship shortly, completing the first full recovery of rocket and ship.",
-      "published": "",
-      "title_zh": "SpaceX attempts to complete first double 'catch' of booster rocket and starship",
-      "summary_zh": "The company plans to catch the upper stage of the spaceship shortly, completing the first full recovery of rocket and ship."
-    },
-    {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "link": "",
       "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "published": "",
@@ -218,116 +172,84 @@
       "summary_zh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。"
     },
     {
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
       "link": "",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
       "published": "",
-      "title_zh": "约翰内斯堡市长因未付账单而削减对尼日利亚外交使团的服务",
-      "summary_zh": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
+      "title_zh": "说唱歌手 50 Cent 因 19 岁时犯下的毒品相关罪行而被赦免",
+      "summary_zh": "这位 51 岁的格莱美奖获得者表示，非暴力犯罪仍然对他的生活和职业生涯构成了“非常现实的障碍”。"
     },
     {
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "title": "Severe weather threatens busy US holiday travel",
       "link": "",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
       "published": "",
-      "title_zh": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "summary_zh": "Xbox 表示正在调查并“努力让事情尽快恢复正常”。"
+      "title_zh": "恶劣天气威胁美国繁忙的假日旅行",
+      "summary_zh": "本周，强大的冬季风暴袭击了美国大部分地区，在圣诞节前带来了大雨和大雪。"
     },
     {
-      "title": "Iran blames US for deadly drone strike in Iraq",
+      "title": "What we know about Ukraine's new ballistic missile",
       "link": "",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
       "published": "",
-      "title_zh": "伊朗指责美国对伊拉克发动致命无人机袭击",
-      "summary_zh": "美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。"
+      "title_zh": "我们对乌克兰新型弹道导弹的了解",
+      "summary_zh": "泽连斯基总统声称，该国研制的弹道导弹首次成功击中俄罗斯目标。"
     },
     {
-      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "title": "UK police hunt seventh suspect in Joanne Young case",
       "link": "",
-      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+      "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
       "published": "",
-      "title_zh": "Man convicted of threatening Andrew Mountbatten-Windsor",
-      "summary_zh": "今年 5 月，39 岁的亚历克斯·詹金森 (Alex Jenkinson) 在桑德灵厄姆庄园附近戴着巴拉克拉法帽追赶前王子的汽车。"
+      "title_zh": "英国警方追捕乔安妮·杨案第七名嫌疑人",
+      "summary_zh": "作为正在进行的调查的一部分，警方仍在试图识别第七名身份不明的嫌疑人。"
     },
     {
-      "title": "China and EU criticise US move to restrict AI chip exports",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
       "link": "",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
       "published": "",
-      "title_zh": "中国和欧盟批评美国限制人工智能芯片出口的举措",
-      "summary_zh": "北京商务部警告称，如果美国在通过新法律后继续推行，中国商务部将采取反制措施。"
+      "title_zh": "西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪",
+      "summary_zh": "鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。"
     },
     {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
       "link": "",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
       "published": "",
-      "title_zh": "新加坡男子因飞机上可躺座位而殴打乘客，被判入狱",
-      "summary_zh": "在一名乘客拒绝将座椅调直后，英巴拉吉殴打了他的右眼和头部。"
+      "title_zh": "胡塞武装和也门政府在袭击造成17人死亡后相互指责",
+      "summary_zh": "胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。"
     },
     {
-      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
       "link": "",
-      "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "published": "",
-      "title_zh": "Catchin' Sachin - 预测 Root 何时会打破跑动得分记录",
-      "summary_zh": "随着乔·鲁特 (Joe Root) 距离萨钦·滕杜卡 (Sachin Tendulkar) 的纪录又近了一步，英国广播公司体育频道 (BBC Sport) 正在研究这位英格兰队长何时能打破测试跑得分纪录。"
+      "title_zh": "塞尔维亚爆炸死亡人数上升至20人，俄罗斯继续否认参与",
+      "summary_zh": "塞尔维亚当局并未排除破坏的可能性，克里姆林宫表示，对俄罗斯参与的指控“毫无根据”。"
     },
     {
-      "title": "Trump says administration will sell Red Cross HQ to his presidential library foundation",
-      "link": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
-      "summary": "",
+      "title": "Stormont budget breakthrough 'gives us immediate stability'",
+      "link": "",
+      "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\".",
       "published": "",
-      "title_zh": "特朗普表示政府将把红十字会总部出售给他的总统图书馆基金会"
+      "title_zh": "斯托蒙特预算突破“让我们立即稳定”",
+      "summary_zh": "安迪·伯纳姆总理感谢斯托蒙特部长们与他“建设性地合作”，以“找到解决困难局面的方法”。"
     },
     {
-      "title": "How a botched $136B contract left the military’s healthcare clinging to life support",
-      "link": "https://www.nbcnews.com/news/military/pentagon-contract-136-billion-botched-healthcare-tricare-us-military-rcna613379",
-      "summary": "",
+      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "link": "",
+      "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
       "published": "",
-      "title_zh": "一份糟糕的 136B 美元合同如何让军队的医疗保健只能依靠生命维持系统"
+      "title_zh": "日本 2035 年橄榄球世界杯“将引发顶级联赛热潮”",
+      "summary_zh": "申办官员表示，橄榄球世界杯在 2019 年举办 16 年后重返日本，将极大促进该国国内赛事的增长"
     },
     {
-      "title": "Minneapolis lives with the scars of Trump’s ICE raids a year later",
-      "link": "https://www.nbcnews.com/news/us-news/minneapolis-lives-scars-trumps-operation-metro-surge-ice-raids-rcna614552",
-      "summary": "",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "link": "",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
       "published": "",
-      "title_zh": "一年后，明尼阿波利斯仍带着特朗普 ICE 突击搜查的伤痕"
-    },
-    {
-      "title": "AI will ‘revolutionize’ the hotel industry, Hilton CEO Chris Nassetta says",
-      "link": "https://www.nbcnews.com/business/ceo-interviews/ai-hotel-industry-hilton-ceo-chris-nassetta-rcna615377",
-      "summary": "",
-      "published": "",
-      "title_zh": "希尔顿首席执行官克里斯·纳塞塔表示，人工智能将“彻底改变”酒店业"
-    },
-    {
-      "title": "CDC’s measles elimination plan is short on details but long on time",
-      "link": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938",
-      "summary": "",
-      "published": "",
-      "title_zh": "疾病预防控制中心的麻疹消除计划细节不多，但时间很长"
-    },
-    {
-      "title": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
-      "link": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
-      "summary": "",
-      "published": "",
-      "title_zh": "在严重的洪水和风暴中，加沙的脑膜炎病例增加了四倍"
-    },
-    {
-      "title": "Postwar blackouts and freezing weather plunge millions of Iranians into darkness",
-      "link": "https://www.nbcnews.com/world/iran/iran-energy-crisis-millions-winter-blackouts-strikes-us-israel-war-rcna615748",
-      "summary": "",
-      "published": "",
-      "title_zh": "战后停电和寒冷天气使数百万伊朗人陷入黑暗"
-    },
-    {
-      "title": "New export controls put global AI chip industry on edge, rattling markets",
-      "link": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
-      "summary": "",
-      "published": "",
-      "title_zh": "新的出口管制令全球人工智能芯片行业紧张，扰乱市场"
+      "title_zh": "科尔重返切尔西——离开仅六个月",
+      "summary_zh": "切尔西从哥谭足球俱乐部重新签下了澳大利亚前锋萨姆·科尔，合同期为三年半——在她离开俱乐部仅六个月后。"
     }
   ]
 }
