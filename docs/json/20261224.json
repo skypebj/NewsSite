@@ -1,6 +1,6 @@
 {
   "date": "20261224",
-  "total": 36,
+  "total": 39,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,270 +37,292 @@
   },
   "entries": [
     {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "title": "Trump will sign sweeping export controls bill despite reservations",
+      "link": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "summary": "",
       "published": "",
-      "title_zh": "中美同意将贸易休战期延长六个月",
-      "summary_zh": "此举正值特朗普考虑收紧美国芯片限制之际，此举遭到北京方面的批评。"
+      "title_zh": "尽管有所保留，特朗普仍将签署全面的出口管制法案"
     },
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "link": "",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "title": "Megaspeed is facing criminal charges in Singapore",
+      "link": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+      "summary": "",
       "published": "",
-      "title_zh": "暴风雨的平安夜将给数百万美国人带来更多旅行干扰",
-      "summary_zh": "由于数百个航班延误或取消，美国东北部和西北地区将收到大雨和洪水警告。"
+      "title_zh": "Megaspeed在新加坡面临刑事指控"
     },
     {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "link": "",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "title": "Winners vs. losers",
+      "link": "https://www.nbcnews.com/sports/college-sports/protect-college-sports-act-passed-congress-comes-athletes-rcna615878",
+      "summary": "",
       "published": "",
-      "title_zh": "“集体小便池”：背包客圣诞派对带着宿醉离开悉尼海滩",
-      "summary_zh": "多年来，因酗酒聚会和堆积如山的垃圾而引发的紧张局势一直在加剧。"
+      "title_zh": "赢家与输家"
     },
     {
-      "title": "Notable deaths 2026",
+      "title": "FOR SUBSCRIBERSFIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry",
+      "link": "https://www.nbcnews.com/news/us-news/fifa-executive-wife-sue-nyc-hotel-saying-threw-safe-100000-jewelry-rcna616311",
+      "summary": "",
+      "published": "",
+      "title_zh": "致订阅者 国际足联高管和妻子起诉纽约酒店，称其扔掉了装有价值 10 万美元珠宝的保险箱"
+    },
+    {
+      "title": "Court bars Trump official from sending Christmas message to employees",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "法院禁止特朗普官员向员工发送圣诞信息"
+    },
+    {
+      "title": "Trump says he will sign AI chip export control bill into law as China calls it ‘detrimental’",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普表示，他将签署人工智能芯片出口管制法案，中国称其“有害”"
+    },
+    {
+      "title": "Sharia law fight heads to the states as Republicans tee up a wider crackdown",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着共和党人准备进行更广泛的镇压，伊斯兰教法之争将在各州展开"
+    },
+    {
+      "title": "House Dems show their hand, tap lawyer with history battling President Trump",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "众议院民主党举手，与特朗普总统对抗历史悠久的律师"
+    },
+    {
+      "title": "Plane slides off runway with nearly 200 people onboard at major hub during storm",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "风暴期间，飞机在主要枢纽滑出跑道，机上有近 200 人"
+    },
+    {
+      "title": "ASRA NOMANI:Doctor known for debating Christians is facing attempted murder charges",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "阿斯拉·诺曼尼：以与基督徒辩论而闻名的医生面临谋杀未遂指控"
+    },
+    {
+      "title": "'Yellowstone' creator told 911 to send ambulance as armed intruder approached home",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "当武装入侵者接近家时，《黄石》创作者告诉 911 派救护车"
+    },
+    {
+      "title": "Ex-college football star, former Panthers QB signals retirement at just 27 years old",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "前大学橄榄球明星、前黑豹四分卫年仅 27 岁就宣布退役"
+    },
+    {
+      "title": "America's best fast-food soft-serve chains are named, 2 fan favorites didn't make cut",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美国最佳软饮料快餐连锁店出炉，2 家粉丝最爱的食品未能入围"
+    },
+    {
+      "title": "Tom Brady's NFL Power Rankings: Top five teams face a shake-up and a new contender",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "汤姆·布雷迪的 NFL 实力排名：前五名球队面临洗牌和新的竞争者"
+    },
+    {
+      "title": "Livvy Dunne and Paul Skenes have a Christmas date night in New York City",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "丽维·邓恩 (Livvy Dunne) 和保罗·斯基内斯 (Paul Skenes) 在纽约度过了一个圣诞约会之夜"
+    },
+    {
+      "title": "GLP-1 weight-loss drugs plus cannabis may spike digestion issues, experts warn",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "专家警告称，GLP-1 减肥药加大麻可能会加剧消化问题"
+    },
+    {
+      "title": "Bass fishing star Jacob Wheeler’s wife gets Christmas gift after cancer battle",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "巴斯钓鱼明星雅各布·​​惠勒的妻子在与癌症斗争后收到圣诞礼物"
+    },
+    {
+      "title": "Ro Khanna eyes 2028 run on $25 minimum wage, Medicare for All, billionaire tax: report",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "罗·卡纳 (Ro Khanna) 预计 2028 年最低工资为 25 美元、全民医疗保险、亿万富翁税"
+    },
+    {
+      "title": "Weigh in! What’s the craziest Christmas travel experience you've ever had?",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "称重！你经历过的最疯狂的圣诞旅行经历是什么？"
+    },
+    {
+      "title": "Trump floats military options against US neighboring country as tensions rise",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着紧张局势升级，特朗普提出针对美国邻国的军事选择"
+    },
+    {
+      "title": "Jerome Barkum, former New York Jets Pro Bowl wide receiver, dead at 76",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "前纽约喷气机队职业碗外接手杰罗姆·巴库姆去世，享年 76 岁"
+    },
+    {
+      "title": "Last-minute gift? Creative gift card ideas — plus subscriptions that keep giving all year",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "最后一刻的礼物？创意礼品卡创意 - 加上全年持续赠送的订阅"
+    },
+    {
+      "title": "Brazilian commentator Nine Borges faces 5 years for criticizing LGBT funding",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "巴西评论员九·博尔赫斯因批评 LGBT 资助而面临 5 年徒刑"
+    },
+    {
+      "title": "Pizza chain files for Chapter 11 bankruptcy, citing crippling interest",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "披萨连锁店因利息严重受损而申请破产法第11章"
+    },
+    {
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "link": "",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "published": "",
+      "title_zh": "“我们希望它能持续更长时间”——乌克兰人在停火期间享受平静",
+      "summary_zh": "当局表示，俄罗斯和乌克兰之间为期两天的圣诞节停火似乎正在持续。"
+    },
+    {
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "link": "",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "published": "",
+      "title_zh": "法院确认 7 亿美元和解，韩国“世纪离婚”结束",
+      "summary_zh": "该裁决结束了SK集团董事长与其前妻长达九年的法律斗争。"
+    },
+    {
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "link": "",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "published": "",
+      "title_zh": "“绝对倾销”：澳大利亚人陶醉在罕见的圣诞降雪中",
+      "summary_zh": "澳大利亚人分享了该地区滑雪胜地所在地大雪山夏季降雪的镜头。"
+    },
+    {
+      "title": "Why talk of US military action against Cuba is growing",
+      "link": "",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "published": "",
+      "title_zh": "为什么有关美国对古巴采取军事行动的讨论越来越多",
+      "summary_zh": "BBC 的艾奥内·威尔斯 (Ione Wells) 解释了有关美国可能对古巴采取军事行动的猜测不断加剧的三个原因。"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "",
+      "title_zh": "荷兰禁止​​销售 Meta 智能眼镜",
+      "summary_zh": "Meta 表示将上诉，称这一决定是基于对其产品和隐私保护的“错误评估”。"
+    },
+    {
+      "title": "Who died in 2026? Notable deaths of the year",
       "link": "",
       "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
       "published": "",
-      "title_zh": "2026 年重大死亡人数",
-      "summary_zh": "一位乡村音乐巨星、一位英国电影偶像和一位美国民权先驱均于 2026 年去世。"
+      "title_zh": "2026 年谁去世了？今年值得注意的死亡事件",
+      "summary_zh": "2026 年去世的人包括一位乡村音乐巨星、一位英国电影偶像和一位美国民权先驱。"
     },
     {
-      "title": "The complicated politics of Clint Eastwood",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "link": "",
-      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
       "published": "",
-      "title_zh": "克林特·伊斯特伍德复杂的政治",
-      "summary_zh": "英国广播公司 (BBC) 的纳达·陶菲克 (Nada Tawfik) 探讨了这位演员的政治遗产以及他的银幕形象和个人政治之间的分歧。"
+      "title_zh": "美国宇航局在节日前夕分享“圣诞树”星团的图像",
+      "summary_zh": "钱德拉天文台通过气体和尘埃云探测到这些星星，就像彩色的、闪烁的装饰品。"
     },
     {
-      "title": "Are female athletes being left behind in battle for brand power?",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
       "link": "",
-      "summary": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
       "published": "",
-      "title_zh": "女性运动员在品牌力争夺战中是否落后了？",
-      "summary_zh": "SportsPro 年度 50 名最有市场价值的运动员名单中，只有 16 名是女性 - BBC Sport 探讨了其中的原因以及可以采取哪些措施来缩小这一差距。"
+      "title_zh": "随着救援工作的继续，秘鲁山体滑坡死亡人数激增",
+      "summary_zh": "大雨引发山体滑坡，房屋被毁，部分高速公路被毁，车辆被泥土和岩石掩埋。"
     },
     {
-      "title": "Watch: Santa's many faces and festivities around the world",
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
       "link": "",
-      "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
       "published": "",
-      "title_zh": "观看：圣诞老人在世界各地的众多面孔和庆祝活动",
-      "summary_zh": "在缅因州滑雪、在佛罗里达州冲浪、在里约热内卢游泳——圣诞老人在世界各地度过节日，以自己特殊的方式到达各个社区。"
+      "title_zh": "2026 年最后一次也是最大的超级月亮照亮了世界各地的夜空",
+      "summary_zh": "12 月的超级月亮被称为“冷月”，是今年最大的超级月亮，也是 2018 年以来最大的超级月亮。"
     },
     {
-      "title": "One in four Church of England senior bishop posts vacant at Christmas",
+      "title": "'I feel like an alien' says Zoella as she returns to YouTube",
       "link": "",
-      "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
+      "summary": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
       "published": "",
-      "title_zh": "英国圣公会四分之一的高级主教职位在圣诞节期间空缺",
-      "summary_zh": "教会面临着任命制度因政治分歧而陷入僵局的指责。"
+      "title_zh": "佐拉返回 YouTube 时说道：“我感觉自己像个外星人”",
+      "summary_zh": "佐伊·萨格 (Zoe Sugg) 突然在 2025 年停止发帖，并承认她的数百万粉丝会“提出疑问”。"
     },
     {
-      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
       "link": "",
-      "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+      "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
       "published": "",
-      "title_zh": "英国改革组织表示，英国税务海关总署并未对车费税进行调查",
-      "summary_zh": "奈杰尔·法拉奇（Nigel Farage）在接受采访时表示，税务机关对他“一无所知”，随后做出了澄清。"
+      "title_zh": "患有儿童痴呆症的 6 岁男孩的妈妈被骗子以她的名义筹集资金",
+      "summary_zh": "泰特·麦克戴德患有桑菲利波综合症，他的故事出现在网上未经授权的筹款活动中。"
     },
     {
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "title": "Tribe doubtful for Test after missing training",
       "link": "",
-      "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
       "published": "",
-      "title_zh": "英国 150 多个国防站点实施无人机限制",
-      "summary_zh": "空域限制是在近几个月军事基地发生一系列引人注目的事件之后进行的。"
+      "title_zh": "缺席训练后部落对测试存疑",
+      "summary_zh": "阿萨·特里布缺席了周四英格兰队的训练，并且无法参加节礼日开始的第二场对阵南非的测试赛。"
     },
     {
-      "title": "Woods to use career money exemption to play on 2027 Tour",
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
       "link": "",
-      "summary": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
       "published": "",
-      "title_zh": "伍兹将使用职业生涯奖金豁免参加 2027 年巡回赛",
-      "summary_zh": "泰格·伍兹选择激活他的职业生涯奖金榜前 25 名豁免，以便在周三截止日期之前参加 2027 年 PGA 巡回赛。"
+      "title_zh": "“四年的高潮和低谷”——理查利森以 1000 万英镑的价格离开热刺",
+      "summary_zh": "巴西前锋理查利森将于 1 月 1 日从托特纳姆热刺加盟特拉布宗体育，这笔交易价值高达 1000 万英镑。"
     },
     {
-      "title": "Ex-UFC fighter Poirier says he has brain damage",
+      "title": "'In the dark ages' - or is rugby finally letting stars shine?",
       "link": "",
-      "summary": "Former UFC fighter Dustin Poirier says he is dealing with permanent brain damage - 17 months after retiring from mixed martial arts.",
+      "summary": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
       "published": "",
-      "title_zh": "前 UFC 选手普瓦里尔称自己患有脑损伤",
-      "summary_zh": "前 UFC 选手达斯汀·波里尔 (Dustin Poirier) 表示，他在从综合格斗界退役 17 个月后，正在面临永久性脑损伤。"
+      "title_zh": "“在黑暗时代”——还是橄榄球终于让明星闪耀？",
+      "summary_zh": "对团队道德的关注是否阻碍了橄榄球联盟作为一项运动的发展？人格的力量是否开始闪耀？"
     },
     {
-      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
       "link": "",
-      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
       "published": "",
-      "title_zh": "西布朗“大逃亡”英雄霍尔特去世，享年 54 岁",
-      "summary_zh": "西布罗姆维奇确认前门将拉塞尔·霍尔特（Russell Hoult）去世，享年 54 岁。"
-    },
-    {
-      "title": "Van Gerwen through but seeds tumble at Ally Pally",
-      "link": "",
-      "summary": "Three-time winner Michael van Gerwen produces a clinical display to beat Keane Barry and move into the PDC World Championship third round.",
-      "published": "",
-      "title_zh": "范·格文晋级，但种子在艾莉·帕莉身上翻滚",
-      "summary_zh": "三届冠军迈克尔·范格文 (Michael van Gerwen) 凭借冷静的表现击败基恩·巴里 (Keane Barry)，进入 PDC 世界锦标赛第三轮。"
-    },
-    {
-      "title": "Judge shuts down legal bid to block Trump’s planned Miami presidential library tower",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "法官驳回了阻止特朗普计划建造迈阿密总统图书馆塔的法律诉讼"
-    },
-    {
-      "title": "Cowboys star says NFL has fined in every single game this season over his 'appearance'",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "牛仔球星表示 NFL 本赛季每场比赛都因他的“外表”而被罚款"
-    },
-    {
-      "title": "Body camera video shows man go up in flames when he's hit by stun gun",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "随身摄像机视频显示，男子被电击枪击中后起火"
-    },
-    {
-      "title": "Airline passenger accidentally flushes prized possession down toilet",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "航空公司乘客不小心将珍贵物品冲进马桶"
-    },
-    {
-      "title": "ENES KANTER FREEDOM:NBA player from Turkey recalls the Christmas that changed his life",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "ENES KANTER FREEDOM：土耳其 NBA 球员回忆改变他人生的圣诞节"
-    },
-    {
-      "title": "Judge blocks NYC courier law days after Mamdani-backed bill clears vote",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "在马姆达尼支持的法案通过投票几天后，法官阻止了纽约市快递法"
-    },
-    {
-      "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for hit",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "因点燃帕特里克·马霍姆斯而被拉旗的爱国者队球星表示，NFL因击球而对他处以罚款"
-    },
-    {
-      "title": "'Ruthless' hosts pick their Christmas dinner guests from across the aisle",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "“无情”的主人从过道对面挑选圣诞晚餐的客人"
-    },
-    {
-      "title": "Santa Claus dings PETA's push to replace his reindeer with electric sleigh",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "圣诞老人对善待动物组织 (PETA) 用电动雪橇取代驯鹿的努力表示不满"
-    },
-    {
-      "title": "Robert Carradine's family reaches settlement with UCLA in wrongful death lawsuit",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "罗伯特·卡拉丁的家人与加州大学洛杉矶分校就非正常死亡诉讼达成和解"
-    },
-    {
-      "title": "HUGH HEWITT:Tom Cotton sounds a new warning about China and the future of American AI",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "休·休伊特：汤姆·科顿对中国和美国人工智能的未来发出新警告"
-    },
-    {
-      "title": "LeBron James gets rid of his equity in youth league amid controversy",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "勒布朗·詹姆斯在争议中放弃了青年联赛的股权"
-    },
-    {
-      "title": "Trump and Xi end a year of unprecedented diplomacy with deep divides",
-      "link": "https://www.nbcnews.com/world/asia/trump-xi-brought-hugs-handshakes-little-substance-year-diplomacy-rcna615933",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普和习近平以深刻分歧结束了史无前例的外交一年"
-    },
-    {
-      "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-      "link": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国和中国意外宣布将贸易休战期延长六个月"
-    },
-    {
-      "title": "Forecasters warn of ‘expansive travel disruptions’ as major Christmas storm pummels U.S.",
-      "link": "https://www.nbcnews.com/weather/storms/forecasters-warn-expansive-travel-disruptions-major-christmas-storm-pu-rcna616269",
-      "summary": "",
-      "published": "",
-      "title_zh": "天气预报员警告说，随着圣诞节风暴袭击美国，“广泛的旅行中断”"
-    },
-    {
-      "title": "New Jersey lawmakers seek restrictions on gambling following NBC News investigation",
-      "link": "https://www.nbcnews.com/news/us-news/new-jersey-lawmakers-seek-restrictions-online-gambling-sports-betting-rcna615405",
-      "summary": "",
-      "published": "",
-      "title_zh": "新泽西州立法者在 NBC 新闻调查后寻求限制赌博"
-    },
-    {
-      "title": "Watching the NFL and NBA this Christmas weekend? We got you covered.",
-      "link": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170",
-      "summary": "",
-      "published": "",
-      "title_zh": "这个圣诞节周末观看 NFL 和 NBA 比赛？我们为您提供保障。"
-    },
-    {
-      "title": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, suit says",
-      "link": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-      "summary": "",
-      "published": "",
-      "title_zh": "诉讼称，SpaceX 员工在被迫每周工作 80 小时且病假被拒绝后死亡"
-    },
-    {
-      "title": "FOR SUBSCRIBERSHe helped prospective parents with their surrogacy journey. Then their money went missing.",
-      "link": "https://www.nbcnews.com/news/us-news/helped-prospective-parents-surrogacy-journey-money-went-missing-rcna613481",
-      "summary": "",
-      "published": "",
-      "title_zh": "对于订阅者他帮助准父母完成代孕之旅。然后他们的钱就失踪了。"
-    },
-    {
-      "title": "FOR SUBSCRIBERSWhy microdramas may be the exception to AI backlash from viewers",
-      "link": "https://www.nbcnews.com/pop-culture/viral/microdramas-ai-generated-content-2026-audiences-rcna614639",
-      "summary": "",
-      "published": "",
-      "title_zh": "致订阅者为什么微剧可能是观众对人工智能强烈反对的例外"
-    },
-    {
-      "title": "FOR SUBSCRIBERSTrump faces a new challenge in his presidency: Sharing the spotlight",
-      "link": "https://www.nbcnews.com/politics/donald-trump/faces-2-years-sharing-spotlight-congress-democrats-2028-candidates-rcna616051",
-      "summary": "",
-      "published": "",
-      "title_zh": "致订阅者特朗普在总统任期内面临新挑战：分享聚光灯"
-    },
-    {
-      "title": "U.N. appoints senior insider Catherine Pollard as caretaker chief after deadlock",
-      "link": "https://www.nbcnews.com/world/latin-america/un-appoints-senior-insider-catherine-pollard-caretaker-chief-deadlock-rcna616274",
-      "summary": "",
-      "published": "",
-      "title_zh": "僵局后联合国任命高级内部人士凯瑟琳·波拉德为看守主席"
+      "title_zh": "追赶梅西并解决9号问题——拉菲尼亚辉煌赛季的内幕",
+      "summary_zh": "拉菲尼亚有望打破莱昂内尔·梅西(Lionel Messi)创下的西甲赛季进球纪录——他是如何如此适应巴塞罗那前锋的角色的呢？"
     }
   ]
 }
