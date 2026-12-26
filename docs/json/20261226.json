@@ -1,6 +1,6 @@
 {
   "date": "20261226",
-  "total": 30,
+  "total": 28,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,225 +37,208 @@
   },
   "entries": [
     {
-      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-      "link": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "published": "",
+      "title_zh": "尼日利亚等待食物和圣诞礼物的21人被人群压死",
+      "summary_zh": "就在这起事件发生的前一天，尼日利亚南部发生了类似的挤压事件，造成至少 19 人死亡。"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "published": "",
+      "title_zh": "巴勒斯坦官员告诉 BBC，土耳其因担心以色列遭到暗杀而将哈马斯领导人置于保护之下",
+      "summary_zh": "该官员声称，土耳其告诉哈利勒·哈亚，他们追踪到的秘密信息表明以色列密谋杀害那里的哈马斯领导人。"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "link": "",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "published": "",
+      "title_zh": "贝鲁特圣诞节暂停后真主党抗议活动再次袭击机场",
+      "summary_zh": "由于真主党与政府之间多年来最严重的对决，道路被封锁，旅客不得不再次拖延他们的案件。"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "link": "",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "published": "",
+      "title_zh": "在谢赫·哈西娜计划返回之前，孟加拉国边境小镇的骚乱加剧",
+      "summary_zh": "在前总理计划返回之前，警方加强了安全保卫，人民联盟活动人士竖起路障。"
+    },
+    {
+      "title": "Man dies following shooting in Republic of Ireland",
+      "link": "",
+      "summary": "A man his 50s was arrested at the scene.",
+      "published": "",
+      "title_zh": "爱尔兰共和国发生枪击事件 男子死亡",
+      "summary_zh": "一名50多岁的男子在现场被捕。"
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "link": "",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "published": "",
+      "title_zh": "美国风暴继续扰乱假期旅行",
+      "summary_zh": "美国东北部地区在圣诞节期间受到的打击最为严重，航班延误和取消一直持续到周六早上。"
+    },
+    {
+      "title": "Bavuma battles before England dismiss SA for 247",
+      "link": "",
+      "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "published": "",
+      "title_zh": "英格兰队以247分解雇南非队之前巴武马之战",
+      "summary_zh": "在百夫长公园举行的节礼日测试的第一天，英格兰队被南非队长坦巴·巴武马的勇气所支撑。"
+    },
+    {
+      "title": "Hull score controversial equaliser to hold Liverpool",
+      "link": "",
+      "summary": "Hull City maintain their unbeaten home record in the Premier League after they scored a controversy equaliser to draw with Liverpool.",
+      "published": "",
+      "title_zh": "赫尔城打进有争议的扳平比分，保住利物浦",
+      "summary_zh": "赫尔城在打进一粒颇具争议的扳平比分逼平利物浦后，保持了英超主场不败纪录。"
+    },
+    {
+      "title": "The jobs market keeps sending mixed signals. Here’s who is actually getting hired.",
+      "link": "https://www.nbcnews.com/business/economy/us-jobs-market-frozen-will-thaw-anyones-guess-rcna613316",
       "summary": "",
       "published": "",
-      "title_zh": "圣诞停火到期后俄罗斯空袭乌克兰"
+      "title_zh": "就业市场不断发出混合信号。这是真正被雇用的人。"
     },
     {
-      "title": "Altered photos, no trial dates: DOJ’s sprawling anti-ICE protest case stalls",
-      "link": "https://www.nbcnews.com/politics/justice-department/altered-photos-no-trial-dates-dojs-sprawling-anti-ice-protest-case-sta-rcna613967",
+      "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+      "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
       "summary": "",
       "published": "",
-      "title_zh": "照片被修改，没有审判日期：司法部庞大的反 ICE 抗议案件陷入僵局"
+      "title_zh": "特朗普考虑采取军事行动时，美国军舰在古巴附近被发现"
     },
     {
-      "title": "No water, no power: When the essentials for daily life are unaffordable",
-      "link": "https://www.nbcnews.com/news/us-news/no-water-no-power-puerto-rico-essentials-daily-life-are-unaffordable-rcna615152",
+      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+      "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
       "summary": "",
       "published": "",
-      "title_zh": "没有水，没有电：当日常生活必需品无法负担时"
+      "title_zh": "东北复活节威胁圣诞节后出行，6200万人面临洪水警报"
     },
     {
-      "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
-      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night?cid=nbcnews",
+      "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+      "link": "https://www.nbcnews.com/sports/nfl/packers-zaire-franklin-family-threatened-play-bears-monangai-rcna616506",
       "summary": "",
       "published": "",
-      "title_zh": "贾克森·史密斯-恩吉巴再次上场，圣诞夜海鹰20-13击败公羊"
+      "title_zh": "包装工队后卫扎伊尔·富兰克林表示，他的家人在与熊队后卫凯尔·莫南盖比赛后受到威胁"
     },
     {
-      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-      "link": "https://www.nbcnews.com/world/africa/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-rcna616463",
+      "title": "Hilary Swank, 52, announces birth of third child",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/hilary-swank-52-announces-birth-third-child-rcna616493",
       "summary": "",
       "published": "",
-      "title_zh": "刚果埃博拉疫情增长最快，暴力阻碍应对，导致 7,000 人死亡"
+      "title_zh": "52 岁的希拉里·斯万克 (Hilary Swank) 宣布第三个孩子出生"
     },
     {
-      "title": "FOR SUBSCRIBERSA new name was proposed for this rare condition. Then came the backlash.",
-      "link": "https://www.nbcnews.com/health/health-news/hypermobile-ehlers-danlos-syndrome-heds-name-change-rcna615999",
+      "title": "Fire in a Brazilian retirement home kills 14 people",
+      "link": "https://www.nbcnews.com/world/south-america/fire-brazilian-retirement-home-kills-14-people-rcna616489",
       "summary": "",
       "published": "",
-      "title_zh": "对于订阅者，我们为这种罕见的情况提出了新名称。然后是强烈反对。"
+      "title_zh": "巴西一养老院发生火灾，造成14人死亡"
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+      "link": "https://www.nbcnews.com/world/africa/20-women-killed-second-nigeria-stampede-christmas-food-distribution-rcna616488",
+      "summary": "",
       "published": "",
-      "title_zh": "芬兰在击落可疑导弹几天后指责俄罗斯侵犯领空",
-      "summary_zh": "芬兰国防部长表示，他们严肃对待这一“涉嫌侵犯领土的行为”，并已展开调查。"
+      "title_zh": "尼日利亚圣诞节食品分发期间发生第二次踩踏事件 20名妇女丧生"
     },
     {
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "link": "",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "published": "",
-      "title_zh": "日本防卫大臣承认在士兵之死问题上失败",
-      "summary_zh": "一名年轻士兵据称在训练中被殴打致死的事件震惊了日本。"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "published": "",
-      "title_zh": "军方称博科圣地在尼日尔边境附近杀死了 56 名乍得士兵",
-      "summary_zh": "这次袭击发生在乍得湖地区，正值影响多个西非国家的圣战暴力活动死灰复燃之际。"
-    },
-    {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "link": "",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "published": "",
-      "title_zh": "巴西养老院火灾 至少14名老人丧生",
-      "summary_zh": "官员称，还有一些人从圣卡塔琳娜州南部的设施中获救。"
-    },
-    {
-      "title": "The top books to look out for in 2027",
-      "link": "",
-      "summary": "Big-name authors, new faces and celebrity memoirs including from Cher - here's what to add to your to-read pile.",
-      "published": "",
-      "title_zh": "2027 年最值得关注的书籍",
-      "summary_zh": "大名鼎鼎的作家、新面孔和名人回忆录（包括雪儿的回忆录）——以下是您可阅读的内容。"
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "link": "",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "published": "",
-      "title_zh": "德国配音演员担心被人工智能称为不复存在",
-      "summary_zh": "数月来，数百名配音演员一直反对一份合同，他们担心这份合同最终可能会让他们被人工智能取代。"
-    },
-    {
-      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
-      "link": "",
-      "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
-      "published": "",
-      "title_zh": "冰泳运动员失去了对寒冷的耐受力，然后又恢复了寒冷",
-      "summary_zh": "艾丽丝·古德里奇 (Alice Goodridge) 的职业生涯是以在冷水中游泳为基础的，但在她成为妈妈后情况发生了变化。"
-    },
-    {
-      "title": "Watch: Thousands gather on beaches for festive swims",
-      "link": "",
-      "summary": "More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.",
-      "published": "",
-      "title_zh": "观看：数千人聚集在海滩上进行节日游泳",
-      "summary_zh": "据估计，两天内已有 1000 多人沿着萨福克海岸跳水。"
-    },
-    {
-      "title": "Unlicensed betting sponsors to be banned from Premier League",
-      "link": "",
-      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-      "published": "",
-      "title_zh": "无牌投注赞助商将被禁止参加英超联赛",
-      "summary_zh": "作为政府打击行动的一部分，未在英国获得许可的赌博公司将被禁止赞助包括英超俱乐部在内的运动队。"
-    },
-    {
-      "title": "Double killer investigated over new assault claims",
-      "link": "",
-      "summary": "Simon Levy murdered two women and raped a third while on bail for other offences.",
-      "published": "",
-      "title_zh": "双杀手因新的袭击指控而接受调查",
-      "summary_zh": "西蒙·利维谋杀了两名妇女，并在因其他罪行保释期间强奸了第三名妇女。"
-    },
-    {
-      "title": "England look to wrap up South Africa innings late on day one",
-      "link": "",
-      "summary": "Follow live text updates from the opening day of the second Test as England face South Africa in Centurion.",
-      "published": "",
-      "title_zh": "英格兰希望在第一天晚些时候结束南非局",
-      "summary_zh": "关注第二场测试开幕日的实时文字更新，英格兰队将在百夫长赛中对阵南非队。"
-    },
-    {
-      "title": "Warship sighting off Cuba’s coast stokes fears of a US military strike",
+      "title": "US vows to help citizens after country reportedly bans Christmas for foreign tourists",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "军舰在古巴海岸附近目击引发美国军事打击的担忧"
+      "title_zh": "据报道，美国禁止外国游客过圣诞节，美国誓言帮助公民"
     },
     {
-      "title": "Virginia doctor shot, beaten with hammer as ex-patient’s manifesto surfaces",
+      "title": "Ukraine's Zelenskyy warns Russia is planning 'a massive attack' ahead of New Year's",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "前病人的宣言浮出水面时，弗吉尼亚州医生被枪杀、用锤子殴打"
+      "title_zh": "乌克兰总统泽连斯基警告俄罗斯正计划在新年前发动“大规模袭击”"
     },
     {
-      "title": "Tables turned on armed crew hired to be ‘squatting on the squatters’ in home raid",
+      "title": "Spencer Pratt fires back at Mamdani’s post: ‘Christmas is not about socialism’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "局势转向武装人员，他们被雇佣在家庭突袭中“盘踞在占屋者身上”"
+      "title_zh": "斯宾塞普拉特回击马姆达尼的帖子：“圣诞节与社会主义无关”"
     },
     {
-      "title": "Manhunt underway for deported migrant after hit-and-run kills father of four",
+      "title": "William Shatner went from NASA cheers to broke and living in a truck: ‘My life caved in’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "肇事逃逸导致四个孩子的父亲死亡后，正在追捕被驱逐的移民"
+      "title_zh": "威廉·沙特纳 (William Shatner) 从美国国家航空航天局 (NASA) 的欢呼声变成身无分文，住在卡车里：“我的生活崩溃了”"
     },
     {
-      "title": "Japanese wallet theft? The Justice Jackson arguments that drew sharp courtroom pushback",
+      "title": "WNBA star who spoke out against trans athletes in women's sports cut from viral list",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "日本钱包被盗？杰克逊大法官的论点引起了法庭的强烈反对"
+      "title_zh": "公开反对女子运动中跨性别运动员的 WNBA 球星被从热门名单中剔除"
     },
     {
-      "title": "Zaire Franklin says family received threats after controversial play on Bears RB",
+      "title": "One choice keeps Pamela Smart jailed for life while the killers are out free: attorney",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "扎伊尔·富兰克林表示，在与熊队的RB比赛中引发争议后，家人受到了威胁"
+      "title_zh": "律师：帕梅拉·斯玛特被判终身监禁，而凶手却逍遥法外"
     },
     {
-      "title": "Deadly missile strike hits Ukrainian capital an hour after ceasefire ends",
+      "title": "Millions faced 401(k) nightmare after cyber incident. How to protect your account",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "停火结束一小时后致命导弹袭击乌克兰首都"
+      "title_zh": "网络事件后，数百万人面临 401(k) 噩梦。如何保护您的帐户"
     },
     {
-      "title": "Pamela Smart’s lawyer says one choice left her jailed while the shooters are free",
+      "title": "Trump's 'fraud czar' spotlights major busts in 'Merry Fraudmas' Christmas push",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "帕梅拉·斯马特的律师表示，一个选择让她入狱，而枪手却逍遥法外"
+      "title_zh": "特朗普的“欺诈沙皇”聚焦“圣诞快乐”圣诞活动中的重大打击"
     },
     {
-      "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
+      "title": "One dead after Christmas morning argument at Mississippi diner ends in gunfire",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "零售商将以大幅降价结束 2026 年——以下是值得购买的商品"
+      "title_zh": "圣诞节早上，密西西比州一家餐馆发生争执，最后发生枪击事件，造成一人死亡"
     },
     {
-      "title": "Fatal heart attacks peak during three specific days on the holiday calendar",
+      "title": "Sophie Cunningham shows off shotgun skills on Christmas Day in latest pitch to cowboys",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "致命心脏病发作在假期日历上的特定三天内达到高峰"
+      "title_zh": "索菲·坎宁安 (Sophie Cunningham) 在圣诞节那天向牛仔们展示了最新的猎枪技巧"
     },
     {
-      "title": "REBECCA GRANT:Why America needs the Sentinel ICBM to counter China's nuclear buildup",
+      "title": "Clint Eastwood’s daughter calls late father ‘best dad in the world’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "丽贝卡·格兰特：为什么美国需要前哨洲际弹道导弹来对抗中国的核建设"
+      "title_zh": "克林特·伊斯特伍德的女儿称已故父亲为“世界上最好的父亲”"
     },
     {
-      "title": "5-year-old boy who went missing from his Staten Island home found dead",
+      "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "史坦顿岛家中失踪的 5 岁男孩被发现死亡"
+      "title_zh": "先前被驱逐出境的非法移民因肇事逃逸致四个孩子的父亲死亡而被通缉"
     },
     {
-      "title": "Stock up on Maxwell House K-Cups on Amazon — 168 pods for just 44 cents each",
+      "title": "Serbians head to polls Sunday with Russia blamed for blasts that killed 20",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "在 Amazon 上购买 Maxwell House K-Cups — 168 个胶囊，每个仅需 44 美分"
+      "title_zh": "塞尔维亚周日举行民意调查，俄罗斯指责造成20人死亡的爆炸事件"
     }
   ]
 }
