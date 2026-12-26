@@ -1,0 +1,159 @@
+{
+  "date": "20261226",
+  "total": 16,
+  "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "link": "",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "published": "",
+      "title_zh": "厄瓜多尔发生致命山体滑坡后，救援人员搜寻幸存者",
+      "summary_zh": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+    },
+    {
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "link": "",
+      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "published": "",
+      "title_zh": "蟑螂、表情包和板球：2026 年印度的热门话题是什么",
+      "summary_zh": "以下是今年定义印度互联网的一些模因、人物和时刻。"
+    },
+    {
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "link": "",
+      "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "published": "",
+      "title_zh": "2026 年年度测验，第 2 部分：Met Gala 上这位神秘的蒙面歌手是谁？",
+      "summary_zh": "您对四月到六月期间世界上发生的事情有多少关注？我们年度测验的第二部分。"
+    },
+    {
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "link": "",
+      "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "published": "",
+      "title_zh": "失去对寒冷的耐受力的冰泳运动员......然后又找到了它",
+      "summary_zh": "艾丽丝·古德里奇 (Alice Goodridge) 的职业生涯是以在冷水中游泳为基础的，但在她成为妈妈后情况发生了变化。"
+    },
+    {
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "link": "",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "published": "",
+      "title_zh": "爱情是盲目的 南非引发关于支付彩礼的争论",
+      "summary_zh": "虽然有些人说这是传统的一部分，但另一些人则认为付钱给洛博拉会让女性有一种被拥有的感觉。"
+    },
+    {
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "link": "",
+      "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "published": "",
+      "title_zh": "可挤压、可拉伸……而且难以抓住——软软的一年",
+      "summary_zh": "Squishies 已成为今年最大的玩具热潮之一 - 在儿童的推动下，这种热潮也席卷了周围的成年人。"
+    },
+    {
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "link": "",
+      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "published": "",
+      "title_zh": "加拿大打赌尼亚加拉大瀑布成为北方拉斯维加斯的可能性不大",
+      "summary_zh": "加拿大安大略省希望通过豪华赌场将尼亚加拉大瀑布的游客数量增加一倍，但该目的地能否吸引赌徒？"
+    },
+    {
+      "title": "911 caller detained after woman fatally shot on Texas highway on Christmas",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "圣诞节期间一名女子在德克萨斯州高速公路上被枪杀，拨打 911 的报警人被拘留"
+    },
+    {
+      "title": "DOJ exposes Garcia's Epstein files claim, says Dem looked at records twice in 11 months",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "美国司法部揭露加西亚的爱泼斯坦文件指控，称民主党在 11 个月内两次查看记录"
+    },
+    {
+      "title": "Bills beat Broncos in thrilling Christmas Day comeback with major playoff implications",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "比尔队在圣诞节惊心动魄的逆转中击败了野马队，对季后赛产生了重大影响"
+    },
+    {
+      "title": "Illegal immigrant charged in stabbing death of 17-year-old girl",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "非法移民被控刺死17岁女孩"
+    },
+    {
+      "title": "John Rocker's English-only Christmas wish sparks wild X feud with Jose Canseco",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "约翰·洛克（John Rocker）的纯英语圣诞愿望引发了与何塞·坎塞科（Jose Canseco）的激烈争斗"
+    },
+    {
+      "title": "Seahawks put Rams playoff hopes on the ropes with Christmas Day victory",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "海鹰队凭借圣诞节胜利让公羊队季后赛希望岌岌可危"
+    },
+    {
+      "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+      "summary": "",
+      "published": "",
+      "title_zh": "《哈利·波特》重返霍格沃茨：粉丝们对 HBO 剧集的评价"
+    },
+    {
+      "title": "Bills come through late, beat Broncos 24-20",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20?cid=nbcnews",
+      "summary": "",
+      "published": "",
+      "title_zh": "比尔队迟到，以 24-20 击败野马队"
+    },
+    {
+      "title": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+      "link": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+      "summary": "",
+      "published": "",
+      "title_zh": "田纳西州一辆被盗的牵引拖车带领当局进行多县高速追捕"
+    }
+  ]
+}
