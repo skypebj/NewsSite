@@ -1,6 +1,6 @@
 {
   "date": "20261226",
-  "total": 16,
+  "total": 30,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,123 +37,225 @@
   },
   "entries": [
     {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "link": "",
-      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+      "link": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+      "summary": "",
       "published": "",
-      "title_zh": "厄瓜多尔发生致命山体滑坡后，救援人员搜寻幸存者",
-      "summary_zh": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+      "title_zh": "圣诞停火到期后俄罗斯空袭乌克兰"
     },
     {
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "link": "",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "title": "Altered photos, no trial dates: DOJ’s sprawling anti-ICE protest case stalls",
+      "link": "https://www.nbcnews.com/politics/justice-department/altered-photos-no-trial-dates-dojs-sprawling-anti-ice-protest-case-sta-rcna613967",
+      "summary": "",
       "published": "",
-      "title_zh": "蟑螂、表情包和板球：2026 年印度的热门话题是什么",
-      "summary_zh": "以下是今年定义印度互联网的一些模因、人物和时刻。"
+      "title_zh": "照片被修改，没有审判日期：司法部庞大的反 ICE 抗议案件陷入僵局"
     },
     {
-      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-      "link": "",
-      "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "title": "No water, no power: When the essentials for daily life are unaffordable",
+      "link": "https://www.nbcnews.com/news/us-news/no-water-no-power-puerto-rico-essentials-daily-life-are-unaffordable-rcna615152",
+      "summary": "",
       "published": "",
-      "title_zh": "2026 年年度测验，第 2 部分：Met Gala 上这位神秘的蒙面歌手是谁？",
-      "summary_zh": "您对四月到六月期间世界上发生的事情有多少关注？我们年度测验的第二部分。"
+      "title_zh": "没有水，没有电：当日常生活必需品无法负担时"
     },
     {
-      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night?cid=nbcnews",
+      "summary": "",
+      "published": "",
+      "title_zh": "贾克森·史密斯-恩吉巴再次上场，圣诞夜海鹰20-13击败公羊"
+    },
+    {
+      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "link": "https://www.nbcnews.com/world/africa/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-rcna616463",
+      "summary": "",
+      "published": "",
+      "title_zh": "刚果埃博拉疫情增长最快，暴力阻碍应对，导致 7,000 人死亡"
+    },
+    {
+      "title": "FOR SUBSCRIBERSA new name was proposed for this rare condition. Then came the backlash.",
+      "link": "https://www.nbcnews.com/health/health-news/hypermobile-ehlers-danlos-syndrome-heds-name-change-rcna615999",
+      "summary": "",
+      "published": "",
+      "title_zh": "对于订阅者，我们为这种罕见的情况提出了新名称。然后是强烈反对。"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "published": "",
+      "title_zh": "芬兰在击落可疑导弹几天后指责俄罗斯侵犯领空",
+      "summary_zh": "芬兰国防部长表示，他们严肃对待这一“涉嫌侵犯领土的行为”，并已展开调查。"
+    },
+    {
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "link": "",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "published": "",
+      "title_zh": "日本防卫大臣承认在士兵之死问题上失败",
+      "summary_zh": "一名年轻士兵据称在训练中被殴打致死的事件震惊了日本。"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "published": "",
+      "title_zh": "军方称博科圣地在尼日尔边境附近杀死了 56 名乍得士兵",
+      "summary_zh": "这次袭击发生在乍得湖地区，正值影响多个西非国家的圣战暴力活动死灰复燃之际。"
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "link": "",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "published": "",
+      "title_zh": "巴西养老院火灾 至少14名老人丧生",
+      "summary_zh": "官员称，还有一些人从圣卡塔琳娜州南部的设施中获救。"
+    },
+    {
+      "title": "The top books to look out for in 2027",
+      "link": "",
+      "summary": "Big-name authors, new faces and celebrity memoirs including from Cher - here's what to add to your to-read pile.",
+      "published": "",
+      "title_zh": "2027 年最值得关注的书籍",
+      "summary_zh": "大名鼎鼎的作家、新面孔和名人回忆录（包括雪儿的回忆录）——以下是您可阅读的内容。"
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "link": "",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "published": "",
+      "title_zh": "德国配音演员担心被人工智能称为不复存在",
+      "summary_zh": "数月来，数百名配音演员一直反对一份合同，他们担心这份合同最终可能会让他们被人工智能取代。"
+    },
+    {
+      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
       "link": "",
       "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
       "published": "",
-      "title_zh": "失去对寒冷的耐受力的冰泳运动员......然后又找到了它",
+      "title_zh": "冰泳运动员失去了对寒冷的耐受力，然后又恢复了寒冷",
       "summary_zh": "艾丽丝·古德里奇 (Alice Goodridge) 的职业生涯是以在冷水中游泳为基础的，但在她成为妈妈后情况发生了变化。"
     },
     {
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "title": "Watch: Thousands gather on beaches for festive swims",
       "link": "",
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "summary": "More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.",
       "published": "",
-      "title_zh": "爱情是盲目的 南非引发关于支付彩礼的争论",
-      "summary_zh": "虽然有些人说这是传统的一部分，但另一些人则认为付钱给洛博拉会让女性有一种被拥有的感觉。"
+      "title_zh": "观看：数千人聚集在海滩上进行节日游泳",
+      "summary_zh": "据估计，两天内已有 1000 多人沿着萨福克海岸跳水。"
     },
     {
-      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
       "link": "",
-      "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
       "published": "",
-      "title_zh": "可挤压、可拉伸……而且难以抓住——软软的一年",
-      "summary_zh": "Squishies 已成为今年最大的玩具热潮之一 - 在儿童的推动下，这种热潮也席卷了周围的成年人。"
+      "title_zh": "无牌投注赞助商将被禁止参加英超联赛",
+      "summary_zh": "作为政府打击行动的一部分，未在英国获得许可的赌博公司将被禁止赞助包括英超俱乐部在内的运动队。"
     },
     {
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "title": "Double killer investigated over new assault claims",
       "link": "",
-      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "summary": "Simon Levy murdered two women and raped a third while on bail for other offences.",
       "published": "",
-      "title_zh": "加拿大打赌尼亚加拉大瀑布成为北方拉斯维加斯的可能性不大",
-      "summary_zh": "加拿大安大略省希望通过豪华赌场将尼亚加拉大瀑布的游客数量增加一倍，但该目的地能否吸引赌徒？"
+      "title_zh": "双杀手因新的袭击指控而接受调查",
+      "summary_zh": "西蒙·利维谋杀了两名妇女，并在因其他罪行保释期间强奸了第三名妇女。"
     },
     {
-      "title": "911 caller detained after woman fatally shot on Texas highway on Christmas",
+      "title": "England look to wrap up South Africa innings late on day one",
       "link": "",
-      "summary": "",
+      "summary": "Follow live text updates from the opening day of the second Test as England face South Africa in Centurion.",
       "published": "",
-      "title_zh": "圣诞节期间一名女子在德克萨斯州高速公路上被枪杀，拨打 911 的报警人被拘留"
+      "title_zh": "英格兰希望在第一天晚些时候结束南非局",
+      "summary_zh": "关注第二场测试开幕日的实时文字更新，英格兰队将在百夫长赛中对阵南非队。"
     },
     {
-      "title": "DOJ exposes Garcia's Epstein files claim, says Dem looked at records twice in 11 months",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国司法部揭露加西亚的爱泼斯坦文件指控，称民主党在 11 个月内两次查看记录"
-    },
-    {
-      "title": "Bills beat Broncos in thrilling Christmas Day comeback with major playoff implications",
+      "title": "Warship sighting off Cuba’s coast stokes fears of a US military strike",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "比尔队在圣诞节惊心动魄的逆转中击败了野马队，对季后赛产生了重大影响"
+      "title_zh": "军舰在古巴海岸附近目击引发美国军事打击的担忧"
     },
     {
-      "title": "Illegal immigrant charged in stabbing death of 17-year-old girl",
+      "title": "Virginia doctor shot, beaten with hammer as ex-patient’s manifesto surfaces",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "非法移民被控刺死17岁女孩"
+      "title_zh": "前病人的宣言浮出水面时，弗吉尼亚州医生被枪杀、用锤子殴打"
     },
     {
-      "title": "John Rocker's English-only Christmas wish sparks wild X feud with Jose Canseco",
+      "title": "Tables turned on armed crew hired to be ‘squatting on the squatters’ in home raid",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "约翰·洛克（John Rocker）的纯英语圣诞愿望引发了与何塞·坎塞科（Jose Canseco）的激烈争斗"
+      "title_zh": "局势转向武装人员，他们被雇佣在家庭突袭中“盘踞在占屋者身上”"
     },
     {
-      "title": "Seahawks put Rams playoff hopes on the ropes with Christmas Day victory",
+      "title": "Manhunt underway for deported migrant after hit-and-run kills father of four",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "海鹰队凭借圣诞节胜利让公羊队季后赛希望岌岌可危"
+      "title_zh": "肇事逃逸导致四个孩子的父亲死亡后，正在追捕被驱逐的移民"
     },
     {
-      "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+      "title": "Japanese wallet theft? The Justice Jackson arguments that drew sharp courtroom pushback",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《哈利·波特》重返霍格沃茨：粉丝们对 HBO 剧集的评价"
+      "title_zh": "日本钱包被盗？杰克逊大法官的论点引起了法庭的强烈反对"
     },
     {
-      "title": "Bills come through late, beat Broncos 24-20",
-      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20?cid=nbcnews",
+      "title": "Zaire Franklin says family received threats after controversial play on Bears RB",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "比尔队迟到，以 24-20 击败野马队"
+      "title_zh": "扎伊尔·富兰克林表示，在与熊队的RB比赛中引发争议后，家人受到了威胁"
     },
     {
-      "title": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
-      "link": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+      "title": "Deadly missile strike hits Ukrainian capital an hour after ceasefire ends",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "田纳西州一辆被盗的牵引拖车带领当局进行多县高速追捕"
+      "title_zh": "停火结束一小时后致命导弹袭击乌克兰首都"
+    },
+    {
+      "title": "Pamela Smart’s lawyer says one choice left her jailed while the shooters are free",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "帕梅拉·斯马特的律师表示，一个选择让她入狱，而枪手却逍遥法外"
+    },
+    {
+      "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "零售商将以大幅降价结束 2026 年——以下是值得购买的商品"
+    },
+    {
+      "title": "Fatal heart attacks peak during three specific days on the holiday calendar",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "致命心脏病发作在假期日历上的特定三天内达到高峰"
+    },
+    {
+      "title": "REBECCA GRANT:Why America needs the Sentinel ICBM to counter China's nuclear buildup",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "丽贝卡·格兰特：为什么美国需要前哨洲际弹道导弹来对抗中国的核建设"
+    },
+    {
+      "title": "5-year-old boy who went missing from his Staten Island home found dead",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "史坦顿岛家中失踪的 5 岁男孩被发现死亡"
+    },
+    {
+      "title": "Stock up on Maxwell House K-Cups on Amazon — 168 pods for just 44 cents each",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "在 Amazon 上购买 Maxwell House K-Cups — 168 个胶囊，每个仅需 44 美分"
     }
   ]
 }
