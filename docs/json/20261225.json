@@ -1,6 +1,6 @@
 {
   "date": "20261225",
-  "total": 38,
+  "total": 21,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,285 +37,155 @@
   },
   "entries": [
     {
-      "title": "China warns of global economic chaos over US chip law",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "link": "",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "published": "",
-      "title_zh": "中国警告美国芯片法可能导致全球经济混乱",
-      "summary_zh": "特朗普承认，该立法“可能会引发大规模贸易战，甚至更糟”。"
+      "title_zh": "美国风暴导致数千人断电，圣诞节当天出行中断",
+      "summary_zh": "东北地区受灾最严重，迄今已有2700多个航班延误、400多个航班取消。"
     },
     {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "title": "Bruce Willis' wife calls for US dementia registry",
       "link": "",
-      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
       "published": "",
-      "title_zh": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷",
-      "summary_zh": "教宗谈到了持续冲突的黑暗，以及孤独者和无家可归者所经历的一切。"
+      "title_zh": "布鲁斯威利斯的妻子呼吁美国进行痴呆症登记",
+      "summary_zh": "艾玛·海明·威利斯 (Emma Heming Willis) 表示，这将加强对导致她丈夫无法说出著名电影台词的病症的研究。"
     },
     {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
       "link": "",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
       "published": "",
-      "title_zh": "南非影响者 Sbahle Mpisane，33 岁，被发现死于约翰内斯堡",
-      "summary_zh": "警方称，健身影响者兼真人秀明星姆皮萨内被刺伤。"
+      "title_zh": "圣诞节前几天，罕见的侏儒河马在弗吉尼亚动物园出生",
+      "summary_zh": "12 月 21 日，濒临灭绝的侏儒河马 Iris 和 Corwin 在里士满都会动物园迎来了一头小河马。"
     },
     {
-      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "title": "Australia v New Zealand - third Test scorecard",
       "link": "",
-      "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+      "summary": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
       "published": "",
-      "title_zh": "金在圣诞广播中表示，技术绝不能掩盖人性之光",
-      "summary_zh": "今年的传统圣诞致辞是在国王的私人住宅中录制的，具有个人的感觉。"
+      "title_zh": "澳大利亚 v 新西兰 - 第三次测试记分卡",
+      "summary_zh": "澳大利亚在墨尔本板球场举行的第三次测试赛中对阵新西兰的最新记分卡。"
     },
     {
-      "title": "Watch: Royals attend Christmas Day church service without Queen Camilla",
-      "link": "",
-      "summary": "Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.",
-      "published": "",
-      "title_zh": "观看：王室成员在没有卡米拉女王的情况下参加圣诞节教堂礼拜",
-      "summary_zh": "王室成员参加了在桑德灵厄姆举行的传统圣诞节教堂仪式。"
-    },
-    {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "link": "",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "published": "",
-      "title_zh": "美国圣诞节当天遭遇暴风雨，导致超过 20 万人停电，出行中断",
-      "summary_zh": "东北地区受灾最严重，截至目前已有1800多个航班延误、360多个航班取消。"
-    },
-    {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "link": "",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "published": "",
-      "title_zh": "哈利·波特粉丝和评论家对新电视节目给出了他们的评价",
-      "summary_zh": "经过多年的等待，新的哈利波特电视剧的前两集终于来了。"
-    },
-    {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line despite ceasefire",
-      "link": "",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "published": "",
-      "title_zh": "“我们始终处于战斗戒备状态”：尽管停火，乌克兰前线附近的圣诞节仍令人不安",
-      "summary_zh": "苏梅附近的部队告诉英国广播公司，如果俄罗斯军队似乎准备发动袭击，他们将毫不犹豫地采取行动。"
-    },
-    {
-      "title": "Our story about an act of kindness went global last Christmas - we hope it inspired others",
-      "link": "",
-      "summary": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-      "published": "",
-      "title_zh": "去年圣诞节，我们关于善举的故事传遍全球 - 我们希望它能激励其他人",
-      "summary_zh": "罗布·帕森斯 (Rob Parsons) 和黛安·帕森斯 (Dianne Parsons) 邀请一名男子来到他们家，这名男子与他们一起生活了 45 年。"
-    },
-    {
-      "title": "What is it like to play sport on Christmas Day?",
-      "link": "",
-      "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-      "published": "",
-      "title_zh": "在圣诞节那天做运动是什么感觉？",
-      "summary_zh": "NBA 和 NFL 都有在圣诞节举办比赛的悠久传统。"
-    },
-    {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "link": "",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "published": "",
-      "title_zh": "刚果民主共和国金沙萨洪水造成至少 115 人死亡",
-      "summary_zh": "官员称，本周一些受害者溺水身亡，其他人则因建筑物倒塌而触电或死亡。"
-    },
-    {
-      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-      "link": "",
-      "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-      "published": "",
-      "title_zh": "“最好的圣诞礼物”：继子在法庭裁决后两年内首次拜访拉努夫·费因斯爵士",
-      "summary_zh": "亚历克斯·米林顿-科特斯描述了他周三访问期间看到这位探险家的“非常激动”的时刻。"
-    },
-    {
-      "title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "link": "",
-      "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "published": "",
-      "title_zh": "2026 年 26 张最佳体育照片 - 以及它们背后的故事",
-      "summary_zh": "究竟如何拍摄时速 200 英里的赛车？为什么有时候工作中会被淋湿？其中哪些图像需要五个小时的编辑？"
-    },
-    {
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "link": "",
-      "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
-      "published": "",
-      "title_zh": "保罗在与 KSI 的闹剧对抗前被击倒",
-      "summary_zh": "杰克·保罗 (Jake Paul) 被前跆拳道世界冠军塞德里克·杜姆 (Cedric Doumbe) 击倒，然后在迪拜的一个闹剧之夜与 YouTube 博主 KSI 展开对决。"
-    },
-    {
-      "title": "Is Barrett the biggest signing in Prem history?",
-      "link": "",
-      "summary": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
-      "published": "",
-      "title_zh": "巴雷特是Prem历史上最大的签约吗？",
-      "summary_zh": "BBC 体育频道分析了博登·巴雷特 (Beauden Barrett) 转会布里斯托尔的消息 - 您可以对多年来最大的签约发表自己的看法。"
-    },
-    {
-      "title": "320 flights canceled and thousands without power as storms stretch into Christmas Day",
-      "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+      "title": "Bears remain in control of the NFC North with Christmas Day win over Packers",
+      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-remain-in-control-of-the-nfc-north-with-christmas-day-win-over-packers?cid=nbcnews",
       "summary": "",
       "published": "",
-      "title_zh": "暴风雨持续到圣诞节 320 架航班取消，数千航班断电"
+      "title_zh": "熊队在圣诞节战胜包装工队，继续控制国联北部"
     },
     {
-      "title": "King Charles delivers Christmas message from his home for the first time",
-      "link": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+      "title": "New York family killed in car crash while driving wrongly accused son home from jail",
+      "link": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
       "summary": "",
       "published": "",
-      "title_zh": "查尔斯国王首次在家中发表圣诞致辞"
+      "title_zh": "纽约一家人开车送被错误指控的儿子从监狱回家时遭遇车祸身亡"
     },
     {
-      "title": "Pope laments suffering of children in Gaza, Ukraine and Sudan on Christmas",
-      "link": "https://www.nbcnews.com/world/europe/pope-laments-suffering-children-ukraine-gaza-sudan-christmas-message-rcna616388",
+      "title": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+      "link": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
       "summary": "",
       "published": "",
-      "title_zh": "教宗对圣诞节期间加沙、乌克兰和苏丹儿童遭受的苦难表示哀悼"
+      "title_zh": "助手称，孟加拉国被驱逐的领导人哈西娜计划结束在印度的流亡并于周六回国"
     },
     {
-      "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-      "link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+      "title": "New law on Epstein files sparks fight between Democrats and DOJ",
+      "link": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
       "summary": "",
       "published": "",
-      "title_zh": "“为什么会是俄罗斯？”：特朗普质疑塞尔维亚致命爆炸的原因"
+      "title_zh": "关于爱泼斯坦文件的新法律引发了民主党和司法部之间的斗争"
     },
     {
-      "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
-      "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普发表圣诞致辞，重点关注犯罪、移民和中期选举"
-    },
-    {
-      "title": "Trump offers holiday wishes but singles out group: 'Merry Christmas to everyone, except...'",
+      "title": "Viral Seattle airport arrest lands ICE in legal trouble as judge makes new ruling",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普表达了节日祝福，但特别提到了这一群体：“祝大家圣诞快乐，除了……”"
+      "title_zh": "法官做出新裁决，西雅图机场大规模逮捕事件让 ICE 陷入法律困境"
     },
     {
-      "title": "James Carville hands Marco Rubio a rare compliment, warns of brewing 2028 clash",
+      "title": "Trump singles out group in holiday wish: ‘Merry Christmas to everyone, except...’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "詹姆斯·卡维尔罕见地向马可·卢比奥致意，警告 2028 年冲突即将爆发"
+      "title_zh": "特朗普在节日祝福中特别提到了一群人：“祝大家圣诞快乐，除了……”"
     },
     {
-      "title": "Porch pirate accused of stealing 70 packages tracked down by police drone",
+      "title": "Key Caribbean nation scales back Cuba ties as US weighs military intervention",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "门廊海盗被指控盗窃 70 个包裹，警方无人机追踪到"
+      "title_zh": "随着美国考虑军事干预，加勒比主要国家缩减与古巴的关系"
     },
     {
-      "title": "Another major, Super El Niño-fueled nor'easter set to slam millions soon",
+      "title": "Putin signs decree for 286,000 conscripts amid warnings over NATO border buildup",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "另一个由超级厄尔尼诺现象引发的重大东北风暴即将导致数百万人死亡"
+      "title_zh": "普京在北约边境集结警告之际签署征兵28.6万人的法令"
     },
     {
-      "title": "Stolen semi-truck driver hits 90 mph across four counties before Tennessee cops close in",
+      "title": "Trump laughs off child's unexpected response to question about the first lady",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "在田纳西州警察逼近之前，被盗的半卡车司机在四个县以每小时 90 英里的速度行驶"
+      "title_zh": "特朗普对孩子对有关第一夫人的问题的意外反应一笑置之"
     },
     {
-      "title": "Brock Purdy treats 49ers offensive linemen to a steak lover's dream Christmas gift",
+      "title": "Ford hit with wrongful-death lawsuits after 2 college students die inside SUV",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "布洛克·珀迪 (Brock Purdy) 为 49 人队进攻锋线球员赠送牛排爱好者梦想的圣诞礼物"
+      "title_zh": "两名大学生在SUV内死亡 福特遭遇非正常死亡诉讼"
     },
     {
-      "title": "Eagles star could have broken a record in final home game but team never threw him a pass",
+      "title": "Officials under scrutiny after penalties, missed calls shape Packers vs Bears outcome",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "老鹰球星本可以在最后一场主场比赛中打破纪录，但球队从未给他传球"
+      "title_zh": "处罚后官员受到审查，错过的判罚影响了包装工队与熊队的结果"
     },
     {
-      "title": "Mark Wahlberg hopes ‘non negotiable’ faith routine rubs off on his kids",
+      "title": "Former Nickelodeon star quit acting for heroin so 'everyone can leave me alone'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "马克·沃尔伯格希望“不可协商”的信仰习惯能够影响到他的孩子们"
+      "title_zh": "前尼克儿童频道明星因海洛因退出演艺圈，这样“每个人都可以别打扰我”"
     },
     {
-      "title": "Fans fire back after NFL teams post 'happy holidays' instead of 'Merry Christmas'",
+      "title": "NFL star shows up to Christmas Day matchup vs rival dressed up like the Grinch",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "NFL 球队发布“节日快乐”而不是“圣诞快乐”后，球迷们进行了反击"
+      "title_zh": "NFL 明星出席圣诞节比赛，对阵打扮得像圣诞怪杰的对手"
     },
     {
-      "title": "Royal family unites at Sandringham as Harry and Meghan celebrate in California",
+      "title": "Serena Williams' AI announcement draws backlash and leaves Genie Bouchard baffled",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "哈里和梅根在加利福尼亚州庆祝，王室成员在桑德灵厄姆团聚"
+      "title_zh": "塞雷娜·威廉姆斯 (Serena Williams) 的人工智能声明引起强烈反对，让吉尼·布沙尔 (Genie Bouchard) 感到困惑"
     },
     {
-      "title": "Packers star arrives at rivals' stadium dressed as the Grinch for Christmas",
+      "title": "Professor highlights 66-mile round-trip walk Roman church made for Paul",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "包装工队球星装扮成圣诞怪杰抵达对手体育场过圣诞节"
+      "title_zh": "教授强调为保罗建造的罗马教堂 66 英里往返步行"
     },
     {
-      "title": "'It's a Wonderful Life' star says Jimmy Stewart would see Hollywood as 'Sin City'",
+      "title": "Over 360 US flights canceled Christmas morning as coastal storms hammer travel",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "《生活多美好》明星称吉米·斯图尔特将把好莱坞视为“罪恶之城”"
+      "title_zh": "由于沿海风暴重创旅行，超过 360 架美国航班取消圣诞节早上"
     },
     {
-      "title": "Trump signs 100% tariff for 2027 on anthracite coal imports on Christmas Eve",
+      "title": "‘Mountain Monster’ star Jeff Headlee dead at 69",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普圣诞节前夕签署2027年无烟煤进口100%关税协议"
-    },
-    {
-      "title": "Forgotten classic Christmas dishes are finding their way back to dinner tables",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "被遗忘的经典圣诞菜肴正重新回到餐桌上"
-    },
-    {
-      "title": "Chime in! What's your favorite and least favorite Christmas gift ever received?",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "帮腔！你收到过的最喜欢和最不喜欢的圣诞礼物是什么？"
-    },
-    {
-      "title": "GOP lawmaker says who is to blame for bill giving pay raises to US soldiers failing to pass",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "共和党议员表示美国士兵加薪法案未能通过应归咎于谁"
-    },
-    {
-      "title": "Chevy Chase’s wife gives health update after the actor pulled out of recent event",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "切维·蔡斯退出最近的活动后，他的妻子提供了健康状况更新"
-    },
-    {
-      "title": "Steve Doocy makes Pioneer Woman's famous Christmas cinnamon rolls",
-      "link": "",
-      "summary": "",
-      "published": "",
-      "title_zh": "史蒂夫·杜西 (Steve Doocy) 制作了 Pioneer Woman 著名的圣诞肉桂卷"
+      "title_zh": "《山怪》主演杰夫·海德利去世，享年 69 岁"
     }
   ]
 }
