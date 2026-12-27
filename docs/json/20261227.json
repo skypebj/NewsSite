@@ -1,0 +1,142 @@
+{
+  "date": "20261227",
+  "total": 14,
+  "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "published": "",
+      "title_zh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突，造成数十人受伤",
+      "summary_zh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "link": "",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "published": "",
+      "title_zh": "泽连斯基警告俄罗斯在下次停火前可能发动“大规模”袭击",
+      "summary_zh": "他发出警告之前，基辅发生了一起袭击事件，造成 1 人死亡、13 人受伤，扎波罗热和敖德萨也有袭击报道。"
+    },
+    {
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "link": "",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "published": "",
+      "title_zh": "派对人士——尽管经济不景气，尼日利亚人仍想方设法享受“Detty December”",
+      "summary_zh": "尼日利亚人如何享受长达一个月的派对而不花他们买不起的钱？"
+    },
+    {
+      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+      "link": "",
+      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "published": "",
+      "title_zh": "2026 年年度测验，第 3 部分：谁要求泰勒·斯威夫特和特拉维斯·凯尔斯说“我愿意”？",
+      "summary_zh": "过去7天里，你对世界上发生的事情有多少关注？"
+    },
+    {
+      "title": "Woman tied to Rep Ilhan Omar fights grand jury subpoena in citizenship probe: report",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "与众议员伊尔汗·奥马尔有联系的妇女在公民身份调查中对抗大陪审团传票：报告"
+    },
+    {
+      "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "联合国大使迈克·瓦尔兹表示，古巴政权“摇摇欲坠”并“失去立足点”"
+    },
+    {
+      "title": "NY Dem state senator sued for unpaid rent since 2018, allegedly blocking repairs",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "纽约州民主党州参议员因自2018年以来未付租金而被起诉，据称阻碍维修"
+    },
+    {
+      "title": "Illinois man dies from Powassan virus, state's first recorded case of the disease",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊利诺伊州男子死于波瓦桑病毒，这是该州首例有记录的病例"
+    },
+    {
+      "title": "Kirk Cousins 'disastrous' interception sinks Vikings, Commanders remain alive",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "柯克·考辛斯“灾难性”拦截击沉维京人，指挥官仍然活着"
+    },
+    {
+      "title": "Terrorism expert explains why Iran's latest threats should not be dismissed",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "恐怖主义专家解释为什么伊朗的最新威胁不应被忽视"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day breach, launches hunt for the hackers",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "Coinbase 确认圣诞节漏洞，并开始追捕黑客"
+    },
+    {
+      "title": "JK Rowling delivers pointed ‘Harry Potter’ reboot verdict while defending key actor",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "JK罗琳在为主要演员辩护的同时发表了尖锐的《哈利·波特》重启判决"
+    },
+    {
+      "title": "Top Hezbollah leader targeted in biggest strike since new Israeli PM took office",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "真主党最高领导人遭遇以色列新总理上任以来最大规模罢工"
+    },
+    {
+      "title": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
+      "link": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+      "summary": "",
+      "published": "",
+      "title_zh": "警方称，佛罗里达州男子向 911 报警称他刺伤了家人，导致四人死亡"
+    }
+  ]
+}
