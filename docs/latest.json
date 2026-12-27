@@ -1,6 +1,6 @@
 {
   "date": "20261227",
-  "total": 14,
+  "total": 37,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,7 +37,15 @@
   },
   "entries": [
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "link": "",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "published": "",
+      "title_zh": "官员称，两名妇女在利雅得被拦截的胡塞武装导弹碎片杀死",
+      "summary_zh": "这是沙特首都自去年十月以来与伊朗支持的叛乱组织交战以来首次发生的死亡事件。"
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "link": "",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "published": "",
@@ -45,98 +53,260 @@
       "summary_zh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。"
     },
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
       "link": "",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
       "published": "",
-      "title_zh": "泽连斯基警告俄罗斯在下次停火前可能发动“大规模”袭击",
-      "summary_zh": "他发出警告之前，基辅发生了一起袭击事件，造成 1 人死亡、13 人受伤，扎波罗热和敖德萨也有袭击报道。"
+      "title_zh": "特拉维夫警方使用眩晕手榴弹和水枪驱散示威者",
+      "summary_zh": "以色列前总理本杰明·内塔尼亚胡表示，集会将继续进行，直到加迪·艾森科特的新政府被推翻。"
     },
     {
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "title": "Watch as astronauts attempt to fix 'unexpected' issue on International Space Station",
       "link": "",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "summary": "A previous spacewalk on Christmas Eve failed to replace a faulty pump - the astronauts are now trying to finish the job.",
       "published": "",
-      "title_zh": "派对人士——尽管经济不景气，尼日利亚人仍想方设法享受“Detty December”",
-      "summary_zh": "尼日利亚人如何享受长达一个月的派对而不花他们买不起的钱？"
+      "title_zh": "观看宇航员尝试解决国际空间站上的“意外”问题",
+      "summary_zh": "圣诞节前夕的一次太空行走未能更换有故障的泵 - 宇航员现在正在努力完成这项工作。"
     },
     {
-      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "link": "",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "published": "",
-      "title_zh": "2026 年年度测验，第 3 部分：谁要求泰勒·斯威夫特和特拉维斯·凯尔斯说“我愿意”？",
-      "summary_zh": "过去7天里，你对世界上发生的事情有多少关注？"
+      "title_zh": "总统称玻利维亚与厄尔尼诺现象有关的热浪已造成13人死亡",
+      "summary_zh": "总统罗德里戈·帕斯 (Rodrigo Paz) 表示，气温高达 40 摄氏度，他对死亡事件“深感悲痛”。"
     },
     {
-      "title": "Woman tied to Rep Ilhan Omar fights grand jury subpoena in citizenship probe: report",
+      "title": "Deluxe albums are keeping us hooked - for better or worse",
+      "link": "",
+      "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+      "published": "",
+      "title_zh": "豪华专辑让我们着迷——无论好坏",
+      "summary_zh": "艺术家们不断添加专辑来让我们继续聆听，但一些评论家质疑音乐的质量。"
+    },
+    {
+      "title": "The top films and TV to look forward to in 2027",
+      "link": "",
+      "summary": "A look ahead to the next 12 months on the big and small screens.",
+      "published": "",
+      "title_zh": "2027 年最值得期待的电影和电视剧",
+      "summary_zh": "大屏幕和小屏幕上对未来 12 个月的展望。"
+    },
+    {
+      "title": "The basketball player who has a whole tribe watching him",
+      "link": "",
+      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "published": "",
+      "title_zh": "整个部落都在注视着他的篮球运动员",
+      "summary_zh": "RaeQuan Battle 是他的部落中第一个打大学篮球的成员，现在是一名职业球员，他正在努力帮助其他美洲原住民罕见地进入精英运动领域。"
+    },
+    {
+      "title": "Premier League: Joao Pedro double puts Chelsea in control at Coventry",
+      "link": "",
+      "summary": "Follow live text commentary and listen on 5 Live as Coventry host Chelsea in the first of three Premier League games on Sunday.",
+      "published": "",
+      "title_zh": "英超联赛：若奥·佩德罗梅开二度让切尔西掌控考文垂",
+      "summary_zh": "关注实时文字评论并收听 5 Live，周日考文垂将主场迎战切尔西，这是三场英超联赛中的第一场比赛。"
+    },
+    {
+      "title": "South Africa grind into a lead against England on hard-fought day two",
+      "link": "",
+      "summary": "Follow live text updates from day two of the second Test as England face South Africa in Centurion.",
+      "published": "",
+      "title_zh": "南非队在第二天的艰苦战斗中取得了对英格兰队的领先优势",
+      "summary_zh": "关注第二场测试第二天的实时文字更新，英格兰队将在百夫长赛中对阵南非队。"
+    },
+    {
+      "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
+      "link": "",
+      "summary": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
+      "published": "",
+      "title_zh": "“像柚木一样坚韧”——受伤的凯里帮助澳大利亚队在对阵新西兰队的第三次测试中保持领先",
+      "summary_zh": "澳大利亚守门员亚历克斯·凯里（Alex Carey）手指骨折，他接球三次，帮助他的球队在对阵新西兰的系列赛第三场测试中保持领先。"
+    },
+    {
+      "title": "Altena free-kick sinks Hibs in Edinburgh derby win for Hearts",
+      "link": "",
+      "summary": "Jordi Altena's deceptive free-kick earns Hearts an Edinburgh derby victory and leaves Hibernian rooted in the Scottish Premiership.",
+      "published": "",
+      "title_zh": "阿尔特纳任意球击倒希布斯，帮助红心队在爱丁堡德比中获胜",
+      "summary_zh": "乔迪·阿尔特纳的任意球为红心队赢得了爱丁堡德比的胜利，也让希伯尼安在苏格兰超级联赛中站稳了脚跟。"
+    },
+    {
+      "title": "World Darts Championship: Brilliant Dekker restores two-set lead over Doets",
+      "link": "",
+      "summary": "Follow live text updates from round three of the World Darts Championship at Alexandra Palace.",
+      "published": "",
+      "title_zh": "世界飞镖锦标赛：辉煌的德克尔恢复两盘领先多茨",
+      "summary_zh": "关注亚历山德拉宫世界飞镖锦标赛第三轮的实时文字更新。"
+    },
+    {
+      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+      "link": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+      "summary": "",
+      "published": "",
+      "title_zh": "立法者警告特朗普不要在美国展示实力之际对古巴采取军事行动"
+    },
+    {
+      "title": "Hours of staring at screens in classrooms may damage children’s vision, concerning doctors and parents",
+      "link": "https://www.nbcnews.com/news/education/doctors-worry-children-screens-school-may-damage-eyes-rcna613930",
+      "summary": "",
+      "published": "",
+      "title_zh": "医生和家长担心，在教室里长时间盯着屏幕可能会损害儿童的视力"
+    },
+    {
+      "title": "A look back at our best photographs and illustrations of 2026",
+      "link": "https://www.nbcnews.com/specials/year-in-photos-visuals-2026-art-ufc-kornacki-iran/index.html",
+      "summary": "",
+      "published": "",
+      "title_zh": "回顾 2026 年最佳照片和插图"
+    },
+    {
+      "title": "Serbia votes in presidential election amid suspicions of Russian sabotage in deadly blasts",
+      "link": "https://www.nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572",
+      "summary": "",
+      "published": "",
+      "title_zh": "塞尔维亚在总统选举中投票，怀疑俄罗斯在致命爆炸中进行破坏"
+    },
+    {
+      "title": "Humans may soon be able to talk to wild animals, with help from AI. But should we?",
+      "link": "https://www.nbcnews.com/science/science-news/humans-converse-wild-animals-ai-xprize-controversy-rcna615429",
+      "summary": "",
+      "published": "",
+      "title_zh": "在人工智能的帮助下，人类很快就能与野生动物交谈。但我们应该吗？"
+    },
+    {
+      "title": "Israel’s new leader escalates abroad amid turmoil at home",
+      "link": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+      "summary": "",
+      "published": "",
+      "title_zh": "以色列新领导人在国内动荡之际对外升级"
+    },
+    {
+      "title": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
+      "link": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551",
+      "summary": "",
+      "published": "",
+      "title_zh": "诺贝尔和平奖获得者玛丽亚·雷萨称马克·扎克伯格为“独裁者”"
+    },
+    {
+      "title": "FOR SUBSCRIBERSFlorida residents voted to cut property taxes. Now, local budgets are getting squeezed.",
+      "link": "https://www.nbcnews.com/politics/politics-news/florida-residents-property-taxes-amendment-3-local-budget-cuts-rcna612089",
+      "summary": "",
+      "published": "",
+      "title_zh": "致订阅者 佛罗里达州居民投票决定削减财产税。现在，地方预算正在受到挤压。"
+    },
+    {
+      "title": "Russian defector exposes what's keeping Putin's troops on the battlefield",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "与众议员伊尔汗·奥马尔有联系的妇女在公民身份调查中对抗大陪审团传票：报告"
+      "title_zh": "俄罗斯叛逃者揭露了普京军队留在战场上的原因"
     },
     {
-      "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+      "title": "Josh Allen's Netflix exit ignites race debate and a Chris Long Trump attack",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "联合国大使迈克·瓦尔兹表示，古巴政权“摇摇欲坠”并“失去立足点”"
+      "title_zh": "乔什·艾伦 (Josh Allen) 退出 Netflix 引发种族争论和克里斯·朗·特朗普 (Chris Long Trump) 的攻击"
     },
     {
-      "title": "NY Dem state senator sued for unpaid rent since 2018, allegedly blocking repairs",
+      "title": "Hunt for fugitive football coach stirs up mountain town mystery of pastor’s son who vanished after murder",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "纽约州民主党州参议员因自2018年以来未付租金而被起诉，据称阻碍维修"
+      "title_zh": "追捕逃亡足球教练，揭开了山区小镇牧师儿子谋杀后失踪的神秘面纱"
     },
     {
-      "title": "Illinois man dies from Powassan virus, state's first recorded case of the disease",
+      "title": "Woman tied to Rep Ilhan Omar reportedly fights grand jury subpoena in citizenship probe",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊利诺伊州男子死于波瓦桑病毒，这是该州首例有记录的病例"
+      "title_zh": "据报道，与众议员伊尔汗·奥马尔（Ilhan Omar）有联系的女子在公民身份调查中与大陪审团传票作斗争"
     },
     {
-      "title": "Kirk Cousins 'disastrous' interception sinks Vikings, Commanders remain alive",
+      "title": "Lab giant's data breach hits 2.45M patients with medical records and SSNs stolen",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "柯克·考辛斯“灾难性”拦截击沉维京人，指挥官仍然活着"
+      "title_zh": "实验室巨头的数据泄露导致 245 万名患者的医疗记录和 SSN 被盗"
     },
     {
-      "title": "Terrorism expert explains why Iran's latest threats should not be dismissed",
+      "title": "She poured drinks in South Beach — now billionaires wait on her calls",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "恐怖主义专家解释为什么伊朗的最新威胁不应被忽视"
+      "title_zh": "她在南海滩倒饮料——现在亿万富翁正在等待她的电话"
     },
     {
-      "title": "Coinbase confirms Christmas Day breach, launches hunt for the hackers",
+      "title": "YURI PEREZ:Why toppling a communist regime 90 miles away is not another Middle East war",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Coinbase 确认圣诞节漏洞，并开始追捕黑客"
+      "title_zh": "尤里·佩雷斯：为什么推翻90英里外的共产主义政权不是另一场中东战争"
     },
     {
-      "title": "JK Rowling delivers pointed ‘Harry Potter’ reboot verdict while defending key actor",
+      "title": "Marco Rubio invokes FDR's 'Four Freedoms' in Patriot of the Year acceptance speech",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "JK罗琳在为主要演员辩护的同时发表了尖锐的《哈利·波特》重启判决"
+      "title_zh": "马可·卢比奥在年度爱国者奖获奖感言中援引罗斯福的“四大自由”"
     },
     {
-      "title": "Top Hezbollah leader targeted in biggest strike since new Israeli PM took office",
+      "title": "Woman arrested 56 years after husband's headless body found on rural roadside",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "真主党最高领导人遭遇以色列新总理上任以来最大规模罢工"
+      "title_zh": "农村路边发现丈夫无头尸体56年后，女子被捕"
     },
     {
-      "title": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
-      "link": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+      "title": "Nearly half of dementia cases are preventable — here’s how to take action, expert says",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "警方称，佛罗里达州男子向 911 报警称他刺伤了家人，导致四人死亡"
+      "title_zh": "专家表示，近一半的痴呆症病例是可以预防的——以下是如何采取行动"
+    },
+    {
+      "title": "Shot fired at massive NJ mall triggers shelter-in-place, gunman escapes",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新泽西大型购物中心枪击事件引发就地避难，枪手逃跑"
+    },
+    {
+      "title": "Why Taiwan matters to the US as experts assess the risks of a Chinese takeover",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "当专家评估中国收购的风险时，为什么台湾对美国很重要"
+    },
+    {
+      "title": "NBA star LaMelo Ball quietly covers fallen police chief's funeral expenses",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "NBA球星拉梅洛·鲍尔悄悄承担了倒下警察局长的葬礼费用"
+    },
+    {
+      "title": "Weight-loss drugs like Ozempic alter how your body handles alcohol, doctors say",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "医生说，像 Ozempic 这样的减肥药会改变你的身体处理酒精的方式"
+    },
+    {
+      "title": "Nor’easter threatens millions, potentially intensifying into major bomb cyclone",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "东北风暴威胁数百万人，可能加剧为大型炸弹气旋"
+    },
+    {
+      "title": "Turn your ceiling into a starry night with the galaxy projector thousands are buying",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "使用数千人购买的银河投影仪将您的天花板变成繁星点点的夜晚"
     }
   ]
 }
