@@ -1,0 +1,313 @@
+{
+  "date": "20261228",
+  "total": 37,
+  "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "published": "",
+      "title_zh": "新加坡成为第一个就 Nvidia 芯片丑闻指控 Megaspeed 的国家",
+      "summary_zh": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "published": "",
+      "title_zh": "为在以色列袭击中丧生的真主党指挥官举行葬礼",
+      "summary_zh": "这是自本月早些时候加迪·艾森科特就任总理以来以色列对真主党发动的最严重的袭击。"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "published": "",
+      "title_zh": "泽连斯基赞扬仅使用乌克兰弹道导弹和巡航导弹对俄罗斯进行打击",
+      "summary_zh": "乌克兰领导人表示，该国已经实现了在今年年底前将国产弹道导弹投入作战使用的目标。"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "published": "",
+      "title_zh": "塞尔维亚学生领导的运动宣布在总统选举中获胜",
+      "summary_zh": "根据民意调查机构 CRTA 的初步数据，学生名单候选人 Radomir Saičić 获得了 83.7% 的选票。"
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "link": "",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "published": "",
+      "title_zh": "喀麦隆蒂亚科拉音乐会21人死亡 组织者被拘留",
+      "summary_zh": "一位政府部长表示，前往恩戈阿-埃凯勒军事体育场观看音乐会的人数远远超出了该场馆的容纳能力。"
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "link": "",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "published": "",
+      "title_zh": "印度法院有超过 5000 万个待决案件 - 人工智能可以提供帮助吗？",
+      "summary_zh": "Adalat AI、Nyaay AI：人工智能能否帮助疏通印度法院并更快地伸张正义？"
+    },
+    {
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+      "link": "",
+      "summary": "How much attention did you pay to what happened in the world over the last three months of 2026.",
+      "published": "",
+      "title_zh": "2026 年年度测验，第 4 部分：凯蒂·扎卡里亚 (Katie Zacharia) 担任白宫新闻秘书多久了？",
+      "summary_zh": "你对2026年最后三个月世界发生的事情有多少关注？"
+    },
+    {
+      "title": "Why the pressure on the UK PM to deliver will ratchet up in 2027",
+      "link": "",
+      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+      "published": "",
+      "title_zh": "为什么英国首相在 2027 年兑现承诺的压力将会加大",
+      "summary_zh": "首相已经宣布了未来 10 年的计划 - 但接下来的 12 个月呢？"
+    },
+    {
+      "title": "Top albums and music to look forward to in 2027",
+      "link": "",
+      "summary": "Jay Z at the Superbowl, Oasis at Knebworth and could we get new Beyoncé - what music is there in store for us next year.",
+      "published": "",
+      "title_zh": "2027 年值得期待的热门专辑和音乐",
+      "summary_zh": "Superbowl 的 Jay Z、Knebworth 的 Oasis 以及新的碧昂斯 - 明年将为我们带来什么音乐。"
+    },
+    {
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "link": "",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "published": "",
+      "title_zh": "两场胜利，九场比赛没有零封——阿森纳继续给其他俱乐部带来希望",
+      "summary_zh": "阿森纳在英超联赛中名列前茅，但九场比赛没有不失球给了他们的争冠对手希望。"
+    },
+    {
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "link": "",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "published": "",
+      "title_zh": "街头抗议导致航空旅行停止后，贝鲁特航班恢复",
+      "summary_zh": "在真主党与政府之间多年来最严重的对峙中，旅客被迫拖着行李步行。"
+    },
+    {
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "link": "",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "published": "",
+      "title_zh": "“VAR需要更多摄像机”——弗兰克不高兴，但哈弗茨的进球是手球吗？",
+      "summary_zh": "水晶宫主帅托马斯·弗兰克赞扬了球队对阵阿森纳的表现，但他认为英超领头羊的进球应该因手球而被排除。"
+    },
+    {
+      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+      "link": "",
+      "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
+      "published": "",
+      "title_zh": "队长的梦想阿特金森成为真正的全能选手 - 阿格纽",
+      "summary_zh": "乔纳森·阿格纽写道，格斯·阿特金森在对阵南非的比赛中拯救了英格兰队，并消除了人们对他在灰烬杯中的位置的任何怀疑。"
+    },
+    {
+      "title": "Woods wants to play majors in 2027 after 'long journey'",
+      "link": "",
+      "summary": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
+      "published": "",
+      "title_zh": "伍兹希望在“漫长的旅程”之后于 2027 年参加大满贯赛",
+      "summary_zh": "泰格·伍兹的目标是明年重返高尔夫大满贯赛，因为他反思了自己重返这项运动精英水平的“漫长旅程”。"
+    },
+    {
+      "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
+      "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普逆转表示，他不会签署出口管制法案，但将允许其成为法律"
+    },
+    {
+      "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+      "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+      "summary": "",
+      "published": "",
+      "title_zh": "新加坡指控 Megaspeed 密谋非法转让 Nvidia 芯片"
+    },
+    {
+      "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+      "link": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
+      "summary": "",
+      "published": "",
+      "title_zh": "当局称，加州锡克教寺庙发生有针对性的袭击，造成六人枪击"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+      "link": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-fights-newcomers-jumanji-werwulf-box-office-rcna616689",
+      "summary": "",
+      "published": "",
+      "title_zh": "《复仇者联盟：末日》票房击败新人《勇敢者游戏》和《狼人杀》"
+    },
+    {
+      "title": "Chiefs show that they’re still dangerous — and that the Super Bowl favorites are mortal",
+      "link": "https://www.nbcnews.com/sports/nfl/kansas-city-chiefs-san-francisco-49ers-nfl-results-patrick-mahomes-rcna616698",
+      "summary": "",
+      "published": "",
+      "title_zh": "酋长们表明他们仍然很危险——超级碗热门球队都是凡人"
+    },
+    {
+      "title": "Chargers beat Dolphins 22-20 in matchup of teams with NFL’s worst records",
+      "link": "https://www.nbcnews.com/sports/nfl/los-angeles-chargers-miami-dolphins-nfl-draft-results-rcna616692",
+      "summary": "",
+      "published": "",
+      "title_zh": "闪电队以 22-20 击败海豚队，这是 NFL 战绩最差球队的对决"
+    },
+    {
+      "title": "Here’s the biggest news you missed this weekend",
+      "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374",
+      "summary": "",
+      "published": "",
+      "title_zh": "这是您本周末错过的最大新闻"
+    },
+    {
+      "title": "Democrats eye sweeping agenda as one Senate decision could change everything",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "民主党关注全面议程，因为参议院的一项决定可能会改变一切"
+    },
+    {
+      "title": "6 injured in shooting at California Sikh temple, suspect arrested",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "加州锡克教寺庙发生枪击事件 6人受伤 嫌疑人被捕"
+    },
+    {
+      "title": "Lauren Boebert cashes in on Cameo, reveals surprising plans after Congress",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "劳伦·博伯特 (Lauren Boebert) 在客串中大赚一笔，在国会后透露了令人惊讶的计划"
+    },
+    {
+      "title": "Decades-old killing of teen cheerleader gets major break with arrest of 75-year-old",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "数十年的青少年啦啦队队长被杀事件有了重大突破，75岁的老人被捕"
+    },
+    {
+      "title": "Airport curfew upends Christmas travel as plane turns back moments from landing",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "机场宵禁扰乱圣诞旅行 飞机落地后立即返航"
+    },
+    {
+      "title": "El-Sayed claims Trump’s Cuba push is not about ‘liberating’ the island’s people",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "埃尔-赛义德声称特朗普对古巴的推动并不是为了“解放”该岛人民"
+    },
+    {
+      "title": "HEAR IT:Girls plead for help after sister allegedly kills dad on Christmas night",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "听听：妹妹据称在圣诞节晚上杀死了父亲后，女孩们请求帮助"
+    },
+    {
+      "title": "Baby found in toilet after Florida woman allegedly acted ‘out of spite’",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "佛罗里达女子据称“出于恶意”，在厕所里发现了婴儿"
+    },
+    {
+      "title": "New Jersey declares state of emergency ahead of nor’easter threatening millions",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "新泽西州在东北复活节前宣布进入紧急状态，威胁数百万人"
+    },
+    {
+      "title": "Chiefs star TE flips off Nick Bosa on CBS, and refs don't throw a flag",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "酋长队球星 TE 在哥伦比亚广播公司 (CBS) 上对尼克·博萨 (Nick Bosa) 发脾气，裁判却没有举旗"
+    },
+    {
+      "title": "Josh Duggar’s wife Anna makes rare appearance amid his incarceration",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "乔什·杜格的妻子安娜在他被监禁期间罕见露面"
+    },
+    {
+      "title": "Elon Musk boosts Trump Accounts as some Democrats change tune",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着一些民主党人改变态度，埃隆·马斯克提高了特朗普的账户"
+    },
+    {
+      "title": "Costco members risk losing certain rewards as year-end deadline looms",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着年底截止日期的临近，Costco 会员可能会失去某些奖励"
+    },
+    {
+      "title": "Make the most of your FSA/HSA money before year-end with these 21 finds",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "通过这 21 个发现，在年底前充分利用您的 FSA/HSA 资金"
+    },
+    {
+      "title": "‘Shazam!’ star Michael Gray’s cause of death revealed",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "《雷霆沙赞！》主演迈克尔·格雷的死因揭晓"
+    },
+    {
+      "title": "Battle of superyachts is turning luxury island into spectacle of excess",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "超级游艇之战正在将豪华岛屿变成奢侈的奇观"
+    }
+  ]
+}
