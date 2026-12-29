@@ -1,6 +1,6 @@
 {
   "date": "20261229",
-  "total": 33,
+  "total": 41,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,247 +37,303 @@
   },
   "entries": [
     {
-      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-      "link": "",
-      "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
-      "published": "",
-      "title_zh": "Skydance 称《哈利·波特》系列全球观众人数达到 4680 万",
-      "summary_zh": "该剧打破了 HBO 此前由《权力的游戏》衍生剧《龙之屋》保持的收视人数接近 2000 万的纪录。"
-    },
-    {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "published": "",
-      "title_zh": "教宗欢迎松狮犬麦克斯来到梵蒂冈",
-      "summary_zh": "这只六个月大的小狗被发现与教皇利奥一起旅行，这是作为礼物送给教皇利奥的。"
-    },
-    {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "link": "",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "published": "",
-      "title_zh": "炸弹和断绝关系：美国袭击古巴后接下来会发生什么？",
-      "summary_zh": "BBC 的汤姆·贝特曼 (Tom Bateman) 解释了美国周一凌晨袭击古巴军事基地后接下来发生的事情。"
-    },
-    {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "link": "",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "published": "",
-      "title_zh": "普京承认俄罗斯巡航导弹进入芬兰领空",
-      "summary_zh": "俄罗斯总统在与芬兰总统亚历山大·斯塔布通电话后声称，这次入侵是技术错误造成的。"
-    },
-    {
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "link": "",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-      "published": "",
-      "title_zh": "加拿大如何将其文化热门转变为软实力游戏",
-      "summary_zh": "从激烈的竞争到你可以看到一切，加拿大的故事讲述者统治了 2026 年，该国利用文化来维护其主权。"
-    },
-    {
-      "title": "Watch: People elated and dancing in Miami's Little Havana",
-      "link": "",
-      "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba.",
-      "published": "",
-      "title_zh": "观看：迈阿密小哈瓦那的人们兴高采烈地跳舞",
-      "summary_zh": "BBC 记者萨米拉·侯赛因 (Samira Hussain) 在迈阿密小哈瓦那报道，人们庆祝美​​国对古巴发动袭击。"
-    },
-    {
-      "title": "They left the UK for a better life abroad – how did it work out?",
-      "link": "",
-      "summary": "Three young Britons explain why they are happy to have moved overseas.",
-      "published": "",
-      "title_zh": "他们离开英国是为了在国外过上更好的生活——结果如何？",
-      "summary_zh": "三名年轻的英国人解释了为什么他们很高兴移居海外。"
-    },
-    {
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "link": "",
-      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-      "published": "",
-      "title_zh": "VR 眼镜、新款 Xbox 和 116 英寸电视 - 2027 年值得关注的五款小玩意",
-      "summary_zh": "您将了解将于明年推出的五款小工具，以及一些重大的预期公告，以及为什么它们可能成为下一个大事件。"
-    },
-    {
-      "title": "The amateur goalkeepers with millions of online fans",
-      "link": "",
-      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-      "published": "",
-      "title_zh": "拥有数百万在线粉丝的业余门将",
-      "summary_zh": "在过去的几年里，大多数业余球员都会在三人和一条狗的人群中比赛。现在，其中一些在全球拥有数百万观众。"
-    },
-    {
-      "title": "Horner in the running to be Ferrari team boss",
-      "link": "",
-      "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
-      "published": "",
-      "title_zh": "霍纳有望成为法拉利车队老板",
-      "summary_zh": "法拉利就其空缺职位与红牛车队前队长克里斯蒂安·霍纳接洽。"
-    },
-    {
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "link": "",
-      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "published": "",
-      "title_zh": "博格巴敦促传奇人物停止在媒体上“杀死”曼联",
-      "summary_zh": "前曼联中场球员保罗·博格巴敦促前球员停止在媒体上“杀死”现役球队，因为俱乐部本赛季表现不佳。"
-    },
-    {
-      "title": "Smith keeps Australia afloat against New Zealand - third Test scorecard",
-      "link": "",
-      "summary": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-      "published": "",
-      "title_zh": "史密斯帮助澳大利亚队战胜新西兰队——第三次测试记分卡",
-      "summary_zh": "澳大利亚在墨尔本板球场举行的第三次测试赛中对阵新西兰的最新记分卡。"
-    },
-    {
-      "title": "Trump faces Cuba scrutiny as he warns U.S. could still ‘go all the way’",
-      "link": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普面临古巴审查，警告美国仍可能“一路走下去”"
-    },
-    {
-      "title": "Photos of Cuba’s drones show little sign of a threat to the U.S., researchers say",
-      "link": "https://www.nbcnews.com/tech/security/trump-photos-cuba-drone-administration-rcna616742",
-      "summary": "",
-      "published": "",
-      "title_zh": "研究人员称，古巴无人机的照片几乎没有显示出对美国构成威胁的迹象"
-    },
-    {
-      "title": "What we still don’t know about the July 4th death of teenage football player Nolan Wells",
-      "link": "https://www.nbcnews.com/news/us-news/still-dont-know-july-4th-death-teenage-football-player-nolan-wells-rcna612629",
-      "summary": "",
-      "published": "",
-      "title_zh": "关于 7 月 4 日青少年足球运动员诺兰·威尔斯 (Nolan Wells) 的死亡，我们仍然不知道什么"
-    },
-    {
-      "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-      "link": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
-      "summary": "",
-      "published": "",
-      "title_zh": "艾莉莎·刘 (Alysa Liu)、尼克斯队和白宫之战成为 2026 年体育赛事的头条新闻"
-    },
-    {
-      "title": "Nordstrom’s post-holiday sale is here: Save up to 40% on Le Creuset, Samsonite and more",
-      "link": "https://www.nbcnews.com/select/shopping/nordstrom-half-yearly-sale-sale-of-the-week-2026-rcna616801",
-      "summary": "",
-      "published": "",
-      "title_zh": "Nordstrom 节后促销来了：Le Creuset、Samsonite 等商品最高可节省 40%"
-    },
-    {
-      "title": "Before-and-after images show scale of US bombing raid on naval shipyard in Cuba",
+      "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "前后图像显示美国轰炸古巴海军造船厂的规模"
+      "title_zh": "特朗普袭击哈瓦那后，古巴考虑在伊朗的支持下“对美国进行军事打击”"
     },
     {
-      "title": "State employee rocks Minnesota with lawsuit after she spotted fraud",
+      "title": "Cuba operation a ‘remarkable piece of statecraft,’ not a last-minute move, expert says",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "明尼苏达州雇员发现欺诈行为后提起诉讼"
+      "title_zh": "专家称古巴行动是“非凡的治国之道”，而不是最后一刻的举动"
     },
     {
-      "title": "Did President Trump have the legal authority to bomb Cuba without Congress?",
+      "title": "Raul Castro reportedly has a diabolical plan if US invades Cuba",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普总统是否有合法权力在没有国会的情况下轰炸古巴？"
+      "title_zh": "据报道，如果美国入侵古巴，劳尔·卡斯特罗有一个邪恶的计划"
     },
     {
-      "title": "Family learns details of woman’s fatal police encounter in press release",
+      "title": "MICHAEL RUIZ:Lead detective finally describes Bryan Kohberger’s motive",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "家人在新闻稿中了解到女子遭遇警察致死的细节"
+      "title_zh": "迈克尔·鲁伊斯：​​首席侦探终于描述了布莱恩·科伯格的动机"
     },
     {
-      "title": "School board member who raised immigration concerns faces 32 felony charges",
+      "title": "Two F-16s collide on ground at Tucson airport; both pilots eject safely",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "提出移民问题的学校董事会成员面临 32 项重罪指控"
+      "title_zh": "两架 F-16 在图森机场地面相撞；两名飞行员均安全弹射"
     },
     {
-      "title": "Ice cream shop customer rejects tip on $2 cone and gets icy reaction from employee",
+      "title": "Massive narcotics sweep at busy international airport catches 5 airline staffers",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "冰淇淋店顾客拒绝给 2 美元甜筒小费，店员反应冷淡"
+      "title_zh": "繁忙国际机场大规模扫毒行动抓获 5 名航空公司工作人员"
     },
     {
-      "title": "Lawyer jailed 9 months over ‘wild’ HOA dispute freed just before Christmas",
+      "title": "University clinician gunned down while reading on back porch during family Christmas",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "律师因“疯狂” HOA 纠纷被判入狱 9 个月 圣诞节前获释"
+      "title_zh": "家庭圣诞节期间，大学临床医生在后门廊读书时被枪杀"
     },
     {
-      "title": "Communist exiles chanting for freedom in streets of Miami have harsh words for DSA Dems",
+      "title": "Cathy Engelbert credits Angel Reese when asked about Caitlin Clark's impact on the WNBA",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "共产主义流亡者在迈阿密街头高呼自由口号，对 DSA 民主党言辞严厉"
+      "title_zh": "Cathy Engelbert credits Angel Reese when asked about Caitlin Clark's impact on the WNBA"
     },
     {
-      "title": "Grieving family digs up 3.82-carat diamond on road-trip stop: ‘Something shiny’",
+      "title": "'Like eating wax': Disappointed bakers ditch major chocolate brand over quality",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "悲伤的家人在公路旅行站挖出了 3.82 克拉的钻石：“闪闪发光的东西”"
+      "title_zh": "“就像吃蜡一样”：失望的面包师因质量而放弃主要巧克力品牌"
     },
     {
-      "title": "Suspect in deadly shooting at California Sikh temple has been released",
+      "title": "ASRA NOMANI:Familiar faces from anti-ICE and anti-Israel protests resurface waving Cuban flags",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "加州锡克教寺庙枪击案嫌疑人已被释放"
+      "title_zh": "ASRA NOMANI：反 ICE 和反以色列抗议活动中的熟悉面孔再次出现，挥舞着古巴国旗"
     },
     {
-      "title": "America’s best-selling truck hits 50-year milestone as top choice for drivers",
+      "title": "Boyfriend charged after allegedly setting young mom on fire on Christmas, police say",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国最畅销卡车迎来 50 周年里程碑，成为驾驶员首选"
+      "title_zh": "警方称，男友因涉嫌在圣诞节放火烧年轻妈妈而被指控"
     },
     {
-      "title": "Johnson recalls early meeting with Trump as freshman congressman on 'Ruthless'",
+      "title": "Clint Eastwood’s daughter Francesca shares final photo she took of dad",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "约翰逊回忆起作为新国会议员与特朗普就“无情”进行的早期会面"
+      "title_zh": "克林特·伊斯特伍德的女儿弗朗西斯卡分享了她为父亲拍摄的最后一张照片"
     },
     {
-      "title": "Blatant no-call hurts Giants' comeback bid as Lions escape with win: 'I'm shocked'",
+      "title": "JACKSON THOMPSON:Washington Supreme Court deals another big blow to female athletes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "公然不打电话伤害了巨人队的复出努力，狮子队获胜：“我很震惊”"
+      "title_zh": "杰克逊·汤普森：华盛顿最高法院对女运动员再次沉重打击"
     },
     {
-      "title": "The Trump admin knows who the players are in Cuba, Jim Hanson says",
+      "title": "Former gymnastics star flies to New York on a whim to buy herself an expensive gift",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "吉姆·汉森说，特朗普政府知道古巴的球员是谁"
+      "title_zh": "前体操明星一时兴起飞往纽约给自己买一件昂贵的礼物"
     },
     {
-      "title": "Nor'easter kills at least 3 as 650K+ remain without power from violent storm",
+      "title": "2027 is almost here: What's the one New Year’s resolution you're actually keeping?",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "东北风暴造成至少 3 人死亡，超过 65 万人因猛烈风暴而断电"
+      "title_zh": "2027 年即将到来：您真正坚持的新年决心是什么？"
     },
     {
-      "title": "Secret of an effective workout has nothing to do with sweat, says gym CEO",
+      "title": "Doctor sounds alarm on serious side effects of weight-loss drugs",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "健身房首席执行官表示，有效锻炼的秘诀与出汗无关"
+      "title_zh": "医生对减肥药的严重副作用发出警报"
+    },
+    {
+      "title": "Rubio outlines 4 uniquely American values ‘left-wing extremism’ wants to abolish",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "卢比奥概述了“左翼极端主义”想要废除的四种独特的美国价值观"
+    },
+    {
+      "title": "Turn old tapes and photos into digital files you can share with a $10 iMemories kit on sale for Fox readers",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "将旧磁带和照片转换为数字文件，您可以使用面向 Fox 读者出售的 10 美元 iMemories 套件进行共享"
+    },
+    {
+      "title": "Cam Skattebo gets just 5 carries, confronts Harbaugh in Giants' loss",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "卡姆·斯卡特博 (Cam Skattebo) 在巨人队输给哈博 (Harbaugh) 的比赛中仅获得 5 次冲球"
+    },
+    {
+      "title": "Clemson refuses Pop-Tarts Bowl sprinkle helmets to protect its brand",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "克莱姆森拒绝 Pop-Tarts Bowl 洒水头盔以保护其品牌"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "published": "",
+      "title_zh": "古巴人讲述了对美国袭击后可能发生的事情的焦虑和恐惧",
+      "summary_zh": "美国对哈瓦那造船厂的袭击让古巴人对接下来会发生什么感到不确定。"
+    },
+    {
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "published": "",
+      "title_zh": "美国东北部暴风雨造成三人死亡，西海岸准备迎接更恶劣的天气",
+      "summary_zh": "继上周遭受严重风暴袭击后，美国东部部分地区因最近的恶劣天气而面临停电和道路被淹的困境。"
+    },
+    {
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "link": "",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "published": "",
+      "title_zh": "加州锡克教寺庙发生枪击事件，造成一死五伤",
+      "summary_zh": "警方表示，周日的事件似乎是孤立的，目前没有任何迹象表明锡克教社区是故意针对的。"
+    },
+    {
+      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+      "link": "",
+      "summary": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
+      "published": "",
+      "title_zh": "“巨大失望”或“非常希望”：美国人对古巴袭击的感受",
+      "summary_zh": "虽然一些美国人对军事行动表示欢迎，但其他人则担心卷入另一场冲突的可能性。"
+    },
+    {
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "link": "",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "published": "",
+      "title_zh": "夏威夷火山自 2024 年以来已喷发 59 次，打破纪录",
+      "summary_zh": "12月28日，夏威夷大岛的基拉韦厄火山爆发了自2024年以来的第59次喷发。熔岩喷泉持续了大约两个小时。"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "published": "",
+      "title_zh": "十一岁成为蒙古最高佛教领袖",
+      "summary_zh": "2023年，达赖喇嘛公开承认这个孩子是博格达世系的最新成员。"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "link": "",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "published": "",
+      "title_zh": "芬兰总统告诉BBC普京如何为击落俄罗斯导弹道歉",
+      "summary_zh": "亚历山大·斯塔布表示，弗拉基米尔·普京发表这样的道歉“相当罕见”。"
+    },
+    {
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "link": "",
+      "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
+      "published": "",
+      "title_zh": "为什么美国对古巴的打击不会像对委内瑞拉的袭击那样有效",
+      "summary_zh": "美国在哈瓦那采取军事行动是在该国逮捕委内瑞拉领导人尼古拉斯·马杜罗近一年之后。"
+    },
+    {
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "link": "",
+      "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "published": "",
+      "title_zh": "伯纳姆表示，英国“不能支持”美国对古巴的袭击",
+      "summary_zh": "英国首相表示，英国政府尚未看到证据证明美国的军事行动是合理的。"
+    },
+    {
+      "title": "US strike on Havana in maps and images",
+      "link": "",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "published": "",
+      "title_zh": "地图和图像中的美国对哈瓦那的袭击",
+      "summary_zh": "卫星图像显示至少一栋建筑几乎完全被摧毁。"
+    },
+    {
+      "title": "How the rivalry between the US and Cuba began",
+      "link": "",
+      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "published": "",
+      "title_zh": "美国和古巴之间的竞争是如何开始的",
+      "summary_zh": "美国对哈瓦那的“精确打击”标志着持续了六十多年的对抗再次升级。"
+    },
+    {
+      "title": "Small boat arrivals to the UK fell in 2026 - what might be behind the drop?",
+      "link": "",
+      "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "published": "",
+      "title_zh": "2026 年抵达英国的小船数量下降 - 下降背后可能是什么？",
+      "summary_zh": "政府表示，其追捕人口走私者的策略正在发挥作用，但反对党则声称政府未能“粉碎犯罪团伙”。"
+    },
+    {
+      "title": "Strikes expose divisions among potential 2028 presidential candidates",
+      "link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
+      "summary": "",
+      "published": "",
+      "title_zh": "罢工暴露了 2028 年总统候选人之间的分歧"
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "link": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+      "summary": "",
+      "published": "",
+      "title_zh": "谷歌称黑客在数据泄露中窃取了两个 Gemini AI 模型的代码"
+    },
+    {
+      "title": "Inside the race to track America’s most powerful AI chips",
+      "link": "https://www.nbcnews.com/tech/tech-news/effort-track-americas-powerful-ai-chips-bill-law-export-rcna616286",
+      "summary": "",
+      "published": "",
+      "title_zh": "追踪美国最强大的人工智能芯片的竞赛"
+    },
+    {
+      "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+      "link": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+      "summary": "",
+      "published": "",
+      "title_zh": "科技公司首席执行官将在民主党新国会首次重要人工智能听证会上作证"
+    },
+    {
+      "title": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
+      "link": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926",
+      "summary": "",
+      "published": "",
+      "title_zh": "极端炎热和暴风雨的一年即将结束，未来还会有更多由厄尔尼诺现象引发的极端事件"
+    },
+    {
+      "title": "More than 100 communities that dropped Flock this year aren’t replacing the cameras",
+      "link": "https://www.nbcnews.com/tech/tech-news/100-communities-dropped-flock-year-arent-replacing-rcna606346",
+      "summary": "",
+      "published": "",
+      "title_zh": "今年放弃 Flock 的 100 多个社区并未更换摄像头"
+    },
+    {
+      "title": "Elizabeth Holmes’ new defense team attempts last-ditch legal effort",
+      "link": "https://www.nbcnews.com/now/video/elizabeth-holmes-new-defense-team-attempts-last-ditch-legal-effort-276052549589",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊丽莎白·霍姆斯的新辩护团队尝试进行最后的法律努力"
+    },
+    {
+      "title": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican household",
+      "link": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
+      "summary": "",
+      "published": "",
+      "title_zh": "乔鲁路亚！教皇利奥欢迎一只松狮犬麦克斯来到梵蒂冈家庭"
+    },
+    {
+      "title": "Putin’s rare admission raises new questions over Russian missile incursion",
+      "link": "https://www.nbcnews.com/world/russia/putin-apology-russia-missile-incursion-finland-stubb-poland-nato-rcna616876",
+      "summary": "",
+      "published": "",
+      "title_zh": "普京罕见的承认引发了有关俄罗斯导弹入侵的新问题"
     }
   ]
 }
