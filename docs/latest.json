@@ -1,6 +1,6 @@
 {
   "date": "20261230",
-  "total": 28,
+  "total": 34,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,210 +37,252 @@
   },
   "entries": [
     {
-      "title": "Cuba backlash puts distance between US and European allies",
+      "title": "Trump official reveals who fed critical intel ahead of Cuba strikes as ‘generational fight’ brews inside regime",
       "link": "",
-      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "summary": "",
       "published": "",
-      "title_zh": "古巴的强烈反对导致美国和欧洲盟友之间的距离",
-      "summary_zh": "BBC 的汤姆·贝特曼 (Tom Bateman) 解释了联合国紧急会议似乎如何拉开了美国与其欧洲盟友之间的距离。"
+      "title_zh": "特朗普官员透露谁在古巴袭击前提供了关键情报，因为政权内部正在酝酿“代际斗争”"
     },
     {
-      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+      "title": "State's zero-tolerance policy is driving dangerous street takeovers into decline: chief",
       "link": "",
-      "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "summary": "",
       "published": "",
-      "title_zh": "HBO 所有者表示，《哈利·波特》系列全球观众人数达到 4680 万",
-      "summary_zh": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers."
+      "title_zh": "国家零容忍政策正在导致危险的街头接管行为减少：首席"
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "title": "Former Trump Cabinet member comes out against Cuba operation",
       "link": "",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "summary": "",
       "published": "",
-      "title_zh": "谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗",
-      "summary_zh": "此次泄露加剧了与先进的新人工智能系统的兴起有关的网络攻击浪潮。"
+      "title_zh": "前特朗普内阁成员公开反对古巴行动"
     },
     {
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "title": "Hunters looking for Air Force jet stumble on nearly 150-year-old surprise",
       "link": "",
-      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "summary": "",
       "published": "",
-      "title_zh": "针对澳大利亚获奖作家的人工智能指控促使杂志删除故事",
-      "summary_zh": "该杂志表示，它撤下了 Kailum Graves 的报道，因为这些报道是由人工智能生成的，这一说法“令人不安”。"
+      "title_zh": "寻找空军喷气式飞机的猎人无意中发现了近 150 年前的惊喜"
     },
     {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "title": "Judge holds off on key decision involving Lindsay Clancy’s hospital records",
       "link": "",
-      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "summary": "",
       "published": "",
-      "title_zh": "世界末日？为什么一些专家感到担忧，而另一些专家则不然",
-      "summary_zh": "2026 年出现了关于世界末日的世界末日预言。真正的威胁是什么？"
+      "title_zh": "法官推迟做出涉及林赛·克兰西医院记录的关键决定"
     },
     {
-      "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+      "title": "Common supplement habit could cause a ‘traffic jam’ in your gut, doctor warns",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "Common supplement habit could cause a ‘traffic jam’ in your gut, doctor warns"
+    },
+    {
+      "title": "MIKE DAVIS:Democrat's bill would force three conservative justices off the Supreme Court",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "迈克·戴维斯：民主党的法案将迫使三名保守派法官离开最高法院"
+    },
+    {
+      "title": "Aaron Rodgers fever grips New York Giants fans as QB woes mount with JJ McCarthy injury",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "随着 JJ 麦卡锡受伤，四分卫的困境加剧，亚伦·罗杰斯的狂热席卷了纽约巨人队的球迷"
+    },
+    {
+      "title": "Reddit thread explores what hitting $1M net worth actually feels like",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "Reddit 主题探讨净资产达到 100 万美元的实际感觉"
+    },
+    {
+      "title": "iPhone users warned about malware that can strike just by loading a webpage",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "iPhone 用户警告称，恶意软件仅通过加载网页即可发动攻击"
+    },
+    {
+      "title": "Air Force beats Utah after half-court shot hits shot clock and counts for nothing",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "半场投篮命中但毫无价值后，空军击败了犹他州"
+    },
+    {
+      "title": "Three intelligence facilities in Cuba let US rival monitor American military activity",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "古巴的三个情报设施让美国竞争对手监视美国的军事活动"
+    },
+    {
+      "title": "Rare baby hippo welcomed at American zoo during the holiday season",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "假期期间美国动物园迎来稀有河马宝宝"
+    },
+    {
+      "title": "SAM BROWNBACK:Paradise island has a ‘Bud Light’ moment over its war on Christmas",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "萨姆·布朗巴克：天堂岛在圣诞节的战争中迎来了“百威淡啤”时刻"
+    },
+    {
+      "title": "Pack up Christmas like a pro with these 26 storage solutions starting at $10",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "使用这 26 种存储解决方案，像专业人士一样收拾圣诞节行李，起价 10 美元"
+    },
+    {
+      "title": "JONATHAN TURLEY:Joy Reid’s debate with AI shows the left’s anger when it can’t censor",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "乔纳森·特利：乔伊·里德与人工智能的辩论显示了左派在无法审查时的愤怒"
+    },
+    {
+      "title": "Watch: How people in Cuba feel after US strikes",
       "link": "",
       "summary": "Trump announced on Monday that US forces had launched \"a precision strike\" on a shipyard in Havana.",
       "published": "",
-      "title_zh": "“必须做出改变”和“他们想摧毁我们”——古巴人民在美国袭击后的感受",
+      "title_zh": "观看：美国袭击后古巴人民的感受",
       "summary_zh": "特朗普周一宣布，美军对哈瓦那的一家造船厂发动了“精确打击”。"
     },
     {
-      "title": "How Americans feel about Cuba strikes",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
       "link": "",
-      "summary": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "published": "",
-      "title_zh": "美国人对古巴袭击有何感想",
-      "summary_zh": "虽然一些美国人对军事行动表示欢迎，但其他人则担心卷入另一场冲突的可能性。"
+      "title_zh": "朱迪·丹奇向“杰出”收养权活动家菲洛梅娜·李致敬",
+      "summary_zh": "她对被迫放弃的儿子的寻找激发了奥斯卡提名电影《菲洛梅娜》的灵感，并导致了现实世界的变化。"
     },
     {
-      "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "link": "",
-      "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
       "published": "",
-      "title_zh": "萨曼莎·莫顿表示出演《奥德赛》“改变了我的生活”",
-      "summary_zh": "“我感觉自己就像一只得到了奶油的猫，”这位因角色获得金球奖提名的女演员说道。"
+      "title_zh": "美国东海岸风暴造成六人死亡，西海岸准备迎接自身的破坏",
+      "summary_zh": "新一轮恶劣天气过后，美国东部部分地区出现停电、树木倒塌和道路问题。"
     },
     {
-      "title": "India's biggest corporate feuds that went public in 2026",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
       "link": "",
-      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
       "published": "",
-      "title_zh": "India's biggest corporate feuds that went public in 2026",
-      "summary_zh": "印度最受尊敬的两家企业集团塔塔集团和 TVS 集团正在处理广为人知的董事会纠纷。"
+      "title_zh": "菲德尔·卡斯特罗的流亡女儿告诉BBC，古巴应该“不惜一切代价实现民主”",
+      "summary_zh": "居住在美国的阿丽娜·费尔南德斯表示，她希望针对古巴的军事行动将有助于为她的祖国带来政治变革。"
     },
     {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
       "link": "",
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
       "published": "",
-      "title_zh": "尼日利亚机场附近坠机事故 乌克兰飞行员四人遇难",
-      "summary_zh": "当局称，周一飞机坠毁后，一名幸存者被救出。"
+      "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
+      "summary_zh": "袭击发生之际，莫斯科和基辅之间即将进行大规模囚犯交换。"
     },
     {
-      "title": "Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say",
-      "link": "https://www.nbcnews.com/politics/trump-administration/trump-concerns-sea-drones-influenced-decision-strike-cuba-us-officials-rcna616990",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国官员称，特朗普对海上无人机的担忧影响了袭击古巴的决定"
-    },
-    {
-      "title": "U.S. and Cuba spar over air strikes at the United Nations",
-      "link": "https://www.nbcnews.com/news/us-news/us-cuba-spar-air-strikes-united-nations-rcna616973",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国和古巴就空袭联合国发生争执"
-    },
-    {
-      "title": "North Korean leader condemns strikes and vows to expand nuclear forces",
-      "link": "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-condemns-us-cuba-nuclear-weapons-expansion-rcna616999",
-      "summary": "",
-      "published": "",
-      "title_zh": "朝鲜领导人谴责袭击并誓言扩大核力量"
-    },
-    {
-      "title": "Atmospheric river storm threatens California with heavy rain, snow before New Year’s Day",
-      "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
-      "summary": "",
-      "published": "",
-      "title_zh": "大气河流风暴在元旦前威胁加州带来大雨、大雪"
-    },
-    {
-      "title": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
-      "link": "https://www.nbcnews.com/news/us-news/jonathan-haight-dies-killing-estranged-wife-angel-haight-3-kids-st-pet-rcna616810",
-      "summary": "",
-      "published": "",
-      "title_zh": "离婚迫在眉睫时，佛罗里达州的一个家庭一起度过了圣诞节。然后父亲刺伤了分居的妻子和孩子。"
-    },
-    {
-      "title": "Democratic voters call out ‘double standard’ on Cuba among ‘No Kings’ left",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "link": "",
-      "summary": "",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "published": "",
-      "title_zh": "Democratic voters call out ‘double standard’ on Cuba among ‘No Kings’ left"
+      "title_zh": "古驰(Gucci)老板老板道歉称他们像奶牛一样“榨取”大手大脚的钱",
+      "summary_zh": "开云集团告诉媒体，这些评论“并不反映讨论的实质或精神”。"
     },
     {
-      "title": "ASRA NOMANI:White House revives explosive Cuba report after US strike on island",
+      "title": "Cubans in Havana share mixed views on US strikes",
       "link": "",
-      "summary": "",
+      "summary": "Trump announced on Monday that US forces had launched \"a precision strike\" on a shipyard in Havana.",
       "published": "",
-      "title_zh": "阿斯拉·诺曼尼：美国袭击古巴岛后，白宫重述了爆炸性的古巴报告"
+      "title_zh": "哈瓦那的古巴人对美国的袭击看法不一",
+      "summary_zh": "特朗普周一宣布，美军对哈瓦那的一家造船厂发动了“精确打击”。"
     },
     {
-      "title": "Dozens of Christians beheaded in Mozambique pre-Christmas terrorist attack",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
       "link": "",
-      "summary": "",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "published": "",
-      "title_zh": "数十名基督徒在莫桑比克圣诞节前恐怖袭击中被斩首"
+      "title_zh": "美国领导人对古巴发动袭击给出了什么理由？",
+      "summary_zh": "特朗普表示，在数天猜测美国将采取军事行动后，美国袭击了哈瓦那的一处海军设施。"
     },
     {
-      "title": "NFL veteran who spent three seasons with the Atlanta Falcons dies at 38",
+      "title": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
       "link": "",
-      "summary": "",
+      "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
       "published": "",
-      "title_zh": "NFL veteran who spent three seasons with the Atlanta Falcons dies at 38"
+      "title_zh": "一场可怕的事故如何给好莱坞特技演员带来新的目标",
+      "summary_zh": "奥利维亚·杰克逊表示，她已经接受了改变生活的伤病。"
     },
     {
-      "title": "Sports commentator calls out left's Cuba hypocrisy after US military strikes",
+      "title": "'The space mission that's kept me awake at night'",
       "link": "",
-      "summary": "",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
       "published": "",
-      "title_zh": "体育评论员在美国军事打击后谴责古巴左派的虚伪"
+      "title_zh": "“太空任务让我彻夜难眠”",
+      "summary_zh": "卢卡·帕尔米塔诺 (Luca Parmitano) 正在接受美国宇航局 2027 年下一次阿尔特弥斯号发射的飞行员培训。"
     },
     {
-      "title": "Kids YouTube star Ms Rachel faces legal trouble as ex-business partners cry foul",
-      "link": "",
+      "title": "Lindsay Clancy attends pretrial status conference",
+      "link": "https://www.nbcnews.com/video/watch-live-lindsay-clancy-pretrial-status-conference-276082245872",
       "summary": "",
       "published": "",
-      "title_zh": "Kids YouTube star Ms Rachel faces legal trouble as ex-business partners cry foul"
+      "title_zh": "林赛·克兰西出席审前状态会议"
     },
     {
-      "title": "AI chief apologizes after leaked audio exposes his blunt view of humans",
-      "link": "",
+      "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+      "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
       "summary": "",
       "published": "",
-      "title_zh": "人工智能负责人在泄露的音频暴露了他对人类的直率看法后道歉"
+      "title_zh": "俄罗斯在假期休战前打击乌克兰，大规模囚犯交换开始"
     },
     {
-      "title": "Pope Leo XIV's household gets a Chow Chow, but Vatican says he's not a personal pet",
-      "link": "",
+      "title": "He deployed overseas 13 times. A glitch caused his military health benefits to vanish.",
+      "link": "https://www.nbcnews.com/health/health-care/tricare-military-health-benefits-denied-air-force-veteran-rcna616179",
       "summary": "",
       "published": "",
-      "title_zh": "教皇利奥十四世家里养了一只松狮犬，但梵蒂冈称它不是私人宠物"
+      "title_zh": "他曾13次派驻海外。一次故障导致他的军事健康福利消失了。"
     },
     {
-      "title": "Drone company CEO says Cuba strike targeted mass-production capacity for Iran-style blockade",
-      "link": "",
+      "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
+      "link": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654",
       "summary": "",
       "published": "",
-      "title_zh": "Drone company CEO says Cuba strike targeted mass-production capacity for Iran-style blockade"
+      "title_zh": "特朗普移民镇压的一年：创纪录的逮捕、致命的枪击事件"
     },
     {
-      "title": "Jon Taffer reveals Bar Rescue secrets and calls out America’s declining work ethic",
-      "link": "",
+      "title": "A retiree wanted out of his annuity investments. The insurer kept him waiting.",
+      "link": "https://www.nbcnews.com/business/personal-finance/retiree-wanted-annuity-investments-insurer-kept-waiting-rcna615822",
       "summary": "",
       "published": "",
-      "title_zh": "乔恩·塔弗 (Jon Taffer) 揭露酒吧救援秘密并指出美国职业道德的下降"
+      "title_zh": "一位退休人员想要退出他的年金投资。保险公司让他等待。"
     },
     {
-      "title": "Major transfer portal drama brewing as USC refuses to enter superstar freshman",
-      "link": "",
+      "title": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
+      "link": "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008",
       "summary": "",
       "published": "",
-      "title_zh": "南加州大学拒绝进入超级巨星新生，重大转会门户戏剧正在酝酿"
+      "title_zh": "尽管达赖喇嘛的言论遭到强烈反对，《沙丘：第三部分》仍将在中国上映"
     },
     {
-      "title": "Fresh deals just landed at Amazon’s Winter Sale—up to 65% off",
-      "link": "",
+      "title": "The College Football Playoff is back. Who will advance to the final four?",
+      "link": "https://www.nbcnews.com/sports/college-football/college-football-playoff-results-texas-georgia-wake-forest-notre-dame-rcna616838",
       "summary": "",
       "published": "",
-      "title_zh": "Fresh deals just landed at Amazon’s Winter Sale—up to 65% off"
+      "title_zh": "大学橄榄球季后赛又回来了。谁将晋级四强？"
     },
     {
-      "title": "Jena Sims kicks off her birthday week with sunshine and bikinis",
-      "link": "",
+      "title": "A reset in relations",
+      "link": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
       "summary": "",
       "published": "",
-      "title_zh": "Jena Sims kicks off her birthday week with sunshine and bikinis"
+      "title_zh": "关系重置"
     }
   ]
 }
