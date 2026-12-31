@@ -1,0 +1,307 @@
+{
+  "date": "20261231",
+  "total": 36,
+  "sources": {
+    "nbcnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "theguardian": {
+      "status": "ok",
+      "entries": 0
+    },
+    "cnn": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
+      "status": "ok",
+      "entries": 0
+    },
+    "bbc": {
+      "status": "ok",
+      "entries": 0
+    },
+    "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "reuters": {
+      "status": "ok",
+      "entries": 0
+    }
+  },
+  "entries": [
+    {
+      "title": "Trump's border overhaul exposes alleged immigration abuses as apprehensions plummet",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普的边境改革暴露了涉嫌滥用移民的行为，担忧情绪大幅下降"
+    },
+    {
+      "title": "Military plane overshoots runway and crashes into buildings in deadly disaster",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "军用飞机冲出跑道并撞向建筑物，造成致命灾难"
+    },
+    {
+      "title": "Iran puts decades of defiance against the US on the table for Cuba",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊朗将几十年来对美国的蔑视摆在古巴面前"
+    },
+    {
+      "title": "Stephen A Smith rejects Michelle Obama's demands for Black men to vote Democrat",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "斯蒂芬·A·史密斯拒绝米歇尔·奥巴马要求黑人投票给民主党的要求"
+    },
+    {
+      "title": "NFL reportedly hands down punishment to Packers star who injured Bears RB with leg twist",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "据报道，美国国家橄榄球联盟对因扭伤熊队RB的包装工队球星进行了处罚"
+    },
+    {
+      "title": "Texas explosion at possible petroleum facility triggers evacuation orders",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "德克萨斯州可能发生石油设施爆炸，引发疏散命令"
+    },
+    {
+      "title": "Chicago mayor fumes after tax-the-rich plan fails and invokes race in budget fight",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "芝加哥市长对富人征税计划失败并在预算斗争中援引种族问题感到愤怒"
+    },
+    {
+      "title": "JACKSON THOMPSON:Teen pulled from school after trans volleyball saga",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "杰克逊·汤普森：跨性别排球事件后青少年被学校开除"
+    },
+    {
+      "title": "Democratic senator's Foreign Relations seat sparks warning from CNN political analyst",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "民主党参议员的外交关系席位引发 CNN 政治分析师警告"
+    },
+    {
+      "title": "Chicago mayor sparks outrage from Jewish leaders with budget briefing remarks",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "芝加哥市长预算简报言论引发犹太领导人愤怒"
+    },
+    {
+      "title": "Hochul, Mamdani launch major legal push against ICE: 'Tearing families apart'",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "Hochul 和 Mamdani 发起针对 ICE 的重大法律行动：“拆散家庭”"
+    },
+    {
+      "title": "Rose Parade postponed for 1st time in history as dangerous storm slams millions",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "危险风暴袭击数百万人，玫瑰花车游行历史上第一次推迟"
+    },
+    {
+      "title": "Cuba protesters descend on NYC streets demanding Trump resign",
+      "link": "",
+      "summary": "",
+      "published": "",
+      "title_zh": "古巴抗议者涌上纽约街头要求特朗普辞职"
+    },
+    {
+      "title": "Rose Parade is postponed as giant storm drenches California",
+      "link": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
+      "summary": "",
+      "published": "",
+      "title_zh": "加州暴风雨袭来，玫瑰花车游行被推迟"
+    },
+    {
+      "title": "No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals",
+      "link": "https://www.nbcnews.com/sports/college-football/no-2-utah-beats-no-6-miami-35-18-reach-cfp-semifinals-rcna617192",
+      "summary": "",
+      "published": "",
+      "title_zh": "第二名犹他州队以35-18击败第六名迈阿密队进入CFP半决赛"
+    },
+    {
+      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+      "link": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+      "summary": "",
+      "published": "",
+      "title_zh": "加利福尼亚州遭遇降雨，一场重大的大气河流风暴将淹没新年前夜"
+    },
+    {
+      "title": "Trump signs order banning money transfers to Somalia from the U.S.",
+      "link": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普签署命令，禁止从美国向索马里汇款"
+    },
+    {
+      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+      "link": "https://www.nbcnews.com/world/hungary/man-fatally-shoots-9-year-old-roma-girl-hungary-alleged-racist-threats-rcna617188",
+      "summary": "",
+      "published": "",
+      "title_zh": "匈牙利一名男子因涉嫌种族主义威胁射杀 9 岁罗姆女孩"
+    },
+    {
+      "title": "Trump sends formal war powers notification on Cuba to Congress",
+      "link": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普向国会发出关于古巴的正式战争权力通知"
+    },
+    {
+      "title": "New Mexico report faults ‘societal failures’ for not investigating abuse at Epstein’s ranch",
+      "link": "https://www.nbcnews.com/politics/politics-news/new-mexico-report-jeffrey-epstein-ghislaine-maxwell-zorro-ranch-rcna617178",
+      "summary": "",
+      "published": "",
+      "title_zh": "新墨西哥州报告指责“社会失败”，因为没有调查爱泼斯坦牧场的虐待行为"
+    },
+    {
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "link": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
+      "summary": "",
+      "published": "",
+      "title_zh": "经过数周的猜测，美国国家安全局确定了易受攻击的加密算法"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "published": "",
+      "title_zh": "乌克兰与俄罗斯第二次48小时停火生效",
+      "summary_zh": "双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。"
+    },
+    {
+      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "link": "",
+      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "published": "",
+      "title_zh": "乌克兰人希望在新年停火之前得到喘息",
+      "summary_zh": "在为期两天的停火协议生效以纪念新年之前，俄罗斯和乌克兰进行了致命的打击。"
+    },
+    {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "link": "",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "published": "",
+      "title_zh": "澳大利亚超市巨头 Woolworths 称网络攻击造成 6.47 亿美元损失",
+      "summary_zh": "本月早些时候，在黑客侵入其系统后，该零售商关闭了其网站。"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "published": "",
+      "title_zh": "加州玫瑰花车游行因无情风暴首次推迟",
+      "summary_zh": "这是盛大的元旦花车游行137年来首次因天气原因而暂停。"
+    },
+    {
+      "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+      "link": "",
+      "summary": "The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.",
+      "published": "",
+      "title_zh": "艺术“Tinder”：蒙特利尔画廊如何利用滑动来连接收藏家和艺术家",
+      "summary_zh": "该工具旨在让购买和委托艺术品变得更容易，同时帮助艺术家接触新的观众。"
+    },
+    {
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "link": "",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "published": "",
+      "title_zh": "不断上升的成本和对停电的担忧：英国保电之战的内幕",
+      "summary_zh": "人们对英国的能源安全和该系统不断增加的成本提出了质疑。"
+    },
+    {
+      "title": "The dogs that survived a house of 'horror' and found loving homes",
+      "link": "",
+      "summary": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
+      "published": "",
+      "title_zh": "这些狗在“恐怖”的房子里幸存下来并找到了充满爱的家",
+      "summary_zh": "从 Tickhill 的一所房子里救出的 83 只狗中，有 10 只在 Bawtry 团聚，一起度过了一个特别的玩耍时光。"
+    },
+    {
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+      "link": "",
+      "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "published": "",
+      "title_zh": "观看：结合基辅前线和芭蕾舞后台的生活",
+      "summary_zh": "奥列·托卡 (Oleh Tokar) 日夜忙于后台工作和追捕飞往首都的俄罗斯无人机。"
+    },
+    {
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "link": "",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "published": "",
+      "title_zh": "2026 年大放异彩的“安静”印度电影",
+      "summary_zh": "今年，印度电影界看到许多小电影以意想不到的方式赢得了观众的青睐。"
+    },
+    {
+      "title": "Can the food we eat boost our mood?",
+      "link": "",
+      "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+      "published": "",
+      "title_zh": "我们吃的食物可以改善你的情绪吗？",
+      "summary_zh": "我们的思想和肠道之间有着深厚的联系 - 那么正确的食物会促进您的心理健康吗？"
+    },
+    {
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "link": "",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "published": "",
+      "title_zh": "韩国今年将不再收养外国人，这是 70 年来的首次",
+      "summary_zh": "自 20 世纪 50 年代以来，韩国已将约 17 万名儿童和婴儿送往国外收养。"
+    },
+    {
+      "title": "Resident investigated after eight killed in German building collapse",
+      "link": "",
+      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+      "published": "",
+      "title_zh": "德国建筑倒塌造成八人死亡 居民接受调查",
+      "summary_zh": "遇难者中有一名七岁女孩。警方表示，他们正在调查事件发生前大楼内似乎有发光的录像。"
+    },
+    {
+      "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
+      "link": "",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+      "published": "",
+      "title_zh": "巴西门将第欧根尼和他的小儿子在快艇事故中丧生",
+      "summary_zh": "桑托斯队门将第欧根尼·维尼修斯·达席尔瓦和他 11 个月大的儿子是在里约热内卢以东的一场快艇事故中丧生的四人之一。"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "link": "",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "published": "",
+      "title_zh": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉",
+      "summary_zh": "亚历山大·王为自己的言论道歉，并表示他的言论被“断章取义”。"
+    },
+    {
+      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "link": "",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "published": "",
+      "title_zh": "一个滑动门的时刻——那么真正的利物浦现在会站起来吗？",
+      "summary_zh": "蒂龙·明斯的红牌帮助利物浦以 5-2 的比分逆转战胜阿斯顿维拉，但人们仍然对他们持续存在的缺陷感到担忧。"
+    }
+  ]
+}

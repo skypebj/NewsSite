@@ -1,6 +1,6 @@
 {
-  "date": "20261230",
-  "total": 35,
+  "date": "20261231",
+  "total": 36,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,263 +37,271 @@
   },
   "entries": [
     {
-      "title": "To Trump, Cuba is a threat — and a business opportunity",
-      "link": "https://www.nbcnews.com/business/business-news/trump-cuba-attack-renews-dreams-post-castro-riches-rcna616816",
-      "summary": "",
-      "published": "",
-      "title_zh": "对特朗普来说，古巴既是威胁，也是商机"
-    },
-    {
-      "title": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
-      "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
-      "summary": "",
-      "published": "",
-      "title_zh": "Meta 的人工智能负责人为使用诽谤并称人类“愚蠢”而道歉"
-    },
-    {
-      "title": "Your ‘mystery virus’ probably isn’t a mystery after all",
-      "link": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971",
-      "summary": "",
-      "published": "",
-      "title_zh": "你的“神秘病毒”可能并不神秘"
-    },
-    {
-      "title": "Measles cases surge toward 10,000 in the worst outbreak in a generation",
-      "link": "https://www.nbcnews.com/health/health-news/measles-cases-surging-10000-cdc-deaths-mmr-vaccine-rcna617052",
-      "summary": "",
-      "published": "",
-      "title_zh": "麻疹病例激增至 10,000 例，这是一代人以来最严重的疫情"
-    },
-    {
-      "title": "Tensions flare as judge issues key rulings in Lindsay Clancy case",
-      "link": "https://www.nbcnews.com/news/us-news/judge-issues-key-rulings-lindsay-clancy-case-rcna617095",
-      "summary": "",
-      "published": "",
-      "title_zh": "法官对林赛·克兰西案作出关键裁决，紧张局势加剧"
-    },
-    {
-      "title": "Andrea Bocelli sued by rental guests over $500K burglary at Tuscan villa",
-      "link": "https://www.nbcnews.com/news/us-news/andrea-bocelli-sued-rental-guests-500k-burglary-tuscan-villa-rcna616952",
-      "summary": "",
-      "published": "",
-      "title_zh": "安德里亚·波切利 (Andrea Bocelli) 因托斯卡纳别墅入室盗窃案被出租客人起诉，金额超过 50 万美元"
-    },
-    {
-      "title": "Feds offer up to $20,000 reward in manhunt for at-large suspect in NYC subway stabbing",
+      "title": "Trump's border overhaul exposes alleged immigration abuses as apprehensions plummet",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "联邦调查局悬赏最高2万美元追捕纽约地铁持刀伤人案在逃嫌疑人"
+      "title_zh": "特朗普的边境改革暴露了涉嫌滥用移民的行为，担忧情绪大幅下降"
     },
     {
-      "title": "Cuban ambassador warns US of a ‘nightmare’ as he outlines how island would fight back",
+      "title": "Military plane overshoots runway and crashes into buildings in deadly disaster",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "古巴大使警告美国这是一场“噩梦”，他概述了该岛将如何反击"
+      "title_zh": "军用飞机冲出跑道并撞向建筑物，造成致命灾难"
     },
     {
-      "title": "Dem governor defies teachers unions to join Trump-backed program in ‘last minute betrayal’",
+      "title": "Iran puts decades of defiance against the US on the table for Cuba",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "民主党州长无视教师工会加入特朗普支持的计划，这是“最后一刻的背叛”"
+      "title_zh": "伊朗将几十年来对美国的蔑视摆在古巴面前"
     },
     {
-      "title": "Abdul El-Sayed shut out of Foreign Relations as Fetterman lands coveted seat",
+      "title": "Stephen A Smith rejects Michelle Obama's demands for Black men to vote Democrat",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "由于费特曼获得了令人垂涎的席位，阿卜杜勒·赛义德被排除在外交关系领域之外"
+      "title_zh": "斯蒂芬·A·史密斯拒绝米歇尔·奥巴马要求黑人投票给民主党的要求"
     },
     {
-      "title": "Utah driver's ticket dismissed after angry cyclist opened his car door three times",
+      "title": "NFL reportedly hands down punishment to Packers star who injured Bears RB with leg twist",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "愤怒的骑车人三次打开车门后，犹他州司机的罚单被驳回"
+      "title_zh": "据报道，美国国家橄榄球联盟对因扭伤熊队RB的包装工队球星进行了处罚"
     },
     {
-      "title": "US tells travelers in historic region to brace for aerial attacks, airspace closures",
+      "title": "Texas explosion at possible petroleum facility triggers evacuation orders",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "美国告诉历史地区的旅行者做好应对空袭和空域关闭的准备"
+      "title_zh": "德克萨斯州可能发生石油设施爆炸，引发疏散命令"
     },
     {
-      "title": "JACKSON THOMPSON:Colorado girl pulled from school after trans volleyball saga",
+      "title": "Chicago mayor fumes after tax-the-rich plan fails and invokes race in budget fight",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杰克逊·汤普森：跨性别排球传奇后科罗拉多女孩被退学"
+      "title_zh": "芝加哥市长对富人征税计划失败并在预算斗争中援引种族问题感到愤怒"
     },
     {
-      "title": "Before Senate bid, AOC once took a Soros-backed luxury trip — here’s who she met",
+      "title": "JACKSON THOMPSON:Teen pulled from school after trans volleyball saga",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "在参议院竞标之前，AOC 曾进行过索罗斯支持的豪华旅行——以下是她遇到的人"
+      "title_zh": "杰克逊·汤普森：跨性别排球事件后青少年被学校开除"
     },
     {
-      "title": "Radio host gets emotionally triggered by Boomer Esiason's American flag hat",
+      "title": "Democratic senator's Foreign Relations seat sparks warning from CNN political analyst",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "电台主持人被布玛·埃西亚森 (Boomer Esiason) 的美国国旗帽子感动"
+      "title_zh": "民主党参议员的外交关系席位引发 CNN 政治分析师警告"
     },
     {
-      "title": "Pope Leo faces backlash over Cuba comments after Christians are beheaded",
+      "title": "Chicago mayor sparks outrage from Jewish leaders with budget briefing remarks",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "基督徒被斩首后，教皇利奥因古巴言论而面临强烈反对"
+      "title_zh": "芝加哥市长预算简报言论引发犹太领导人愤怒"
     },
     {
-      "title": "Chicago mayor fumes after tax-the-rich plan fails amid rift with fellow Democrats",
+      "title": "Hochul, Mamdani launch major legal push against ICE: 'Tearing families apart'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "芝加哥市长因与民主党同僚不和而对富人征税计划失败而感到愤怒"
+      "title_zh": "Hochul 和 Mamdani 发起针对 ICE 的重大法律行动：“拆散家庭”"
     },
     {
-      "title": "Clint Eastwood's death certificate reveals final resting place",
+      "title": "Rose Parade postponed for 1st time in history as dangerous storm slams millions",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "克林特·伊斯特伍德的死亡证明揭示了最后的安息之地"
+      "title_zh": "危险风暴袭击数百万人，玫瑰花车游行历史上第一次推迟"
     },
     {
-      "title": "Bear biologist reveals what you should and shouldn't do when you encounter a bear",
+      "title": "Cuba protesters descend on NYC streets demanding Trump resign",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "熊生物学家揭示当你遇到熊时你应该做什么和不应该做什么"
+      "title_zh": "古巴抗议者涌上纽约街头要求特朗普辞职"
     },
     {
-      "title": "Livvy Dunne reveals sentimental surprise hidden inside her stunning engagement ring",
-      "link": "",
+      "title": "Rose Parade is postponed as giant storm drenches California",
+      "link": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
       "summary": "",
       "published": "",
-      "title_zh": "Livvy Dunne 揭示了她令人惊叹的订婚戒指中隐藏的感伤惊喜"
+      "title_zh": "加州暴风雨袭来，玫瑰花车游行被推迟"
     },
     {
-      "title": "Two NFL brothers suffer the same injury in the same week in brutal turn",
-      "link": "",
+      "title": "No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals",
+      "link": "https://www.nbcnews.com/sports/college-football/no-2-utah-beats-no-6-miami-35-18-reach-cfp-semifinals-rcna617192",
       "summary": "",
       "published": "",
-      "title_zh": "两个 NFL 兄弟在同一周遭遇同样的伤病，惨遭轮奸"
+      "title_zh": "第二名犹他州队以35-18击败第六名迈阿密队进入CFP半决赛"
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "link": "",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+      "link": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+      "summary": "",
       "published": "",
-      "title_zh": "古巴总统迪亚斯-卡内尔表示，古巴“不会在帝国面前下跪”",
-      "summary_zh": "美军对哈瓦那一家造船厂发动袭击两天后，古巴总统发表了挑衅言论。"
+      "title_zh": "加利福尼亚州遭遇降雨，一场重大的大气河流风暴将淹没新年前夜"
     },
     {
-      "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-      "link": "",
-      "summary": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.",
+      "title": "Trump signs order banning money transfers to Somalia from the U.S.",
+      "link": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+      "summary": "",
       "published": "",
-      "title_zh": "法官驳回对林赛·克兰西重审中外部影响的担忧",
-      "summary_zh": "威廉·沙利文法官拒绝了检察官要求隔离陪审团并限制人们在法庭上着装的请求。"
+      "title_zh": "特朗普签署命令，禁止从美国向索马里汇款"
     },
     {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "link": "",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+      "link": "https://www.nbcnews.com/world/hungary/man-fatally-shoots-9-year-old-roma-girl-hungary-alleged-racist-threats-rcna617188",
+      "summary": "",
       "published": "",
-      "title_zh": "Meta AI 老板为在泄露的音频中使用诽谤并称人类“愚蠢”而道歉",
-      "summary_zh": "亚历山大·王为自己的言论道歉，并表示他的言论被“断章取义”。"
+      "title_zh": "匈牙利一名男子因涉嫌种族主义威胁射杀 9 岁罗姆女孩"
     },
     {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "title": "Trump sends formal war powers notification on Cuba to Congress",
+      "link": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+      "summary": "",
       "published": "",
-      "title_zh": "分析：古巴袭击后万斯和卢比奥在 2028 年选举中走钢丝",
-      "summary_zh": "两位潜在的总统候选人必须在特朗普的遗产定义野心与沮丧的共和党基础之间取得平衡。"
+      "title_zh": "特朗普向国会发出关于古巴的正式战争权力通知"
     },
     {
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "link": "",
-      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "title": "New Mexico report faults ‘societal failures’ for not investigating abuse at Epstein’s ranch",
+      "link": "https://www.nbcnews.com/politics/politics-news/new-mexico-report-jeffrey-epstein-ghislaine-maxwell-zorro-ranch-rcna617178",
+      "summary": "",
       "published": "",
-      "title_zh": "观看：美国袭击后的古巴地面",
-      "summary_zh": "英国广播公司的威尔·格兰特在美国袭击哈瓦那港的一个仓库几天后登陆该岛，声称这是一个“攻击无人机”设施。"
+      "title_zh": "新墨西哥州报告指责“社会失败”，因为没有调查爱泼斯坦牧场的虐待行为"
     },
     {
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "link": "",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "link": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
+      "summary": "",
       "published": "",
-      "title_zh": "加州遭遇另一场冬季风暴，新年游行面临不确定性",
-      "summary_zh": "南加州大部分地区都处于洪水警戒状态，预计暴风雨将带来过量降雨并带来强风。"
+      "title_zh": "经过数周的猜测，美国国家安全局确定了易受攻击的加密算法"
     },
     {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "link": "",
-      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "published": "",
-      "title_zh": "特朗普表示美国在袭击后“每天”与古巴对话",
-      "summary_zh": "这次袭击引起了国际社会的批评，联合国秘书长古特雷斯表示，这“违反了国际法”。"
+      "title_zh": "乌克兰与俄罗斯第二次48小时停火生效",
+      "summary_zh": "双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。"
     },
     {
-      "title": "A Ukrainian's double life as a stage director and air defence volunteer",
+      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "link": "",
+      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "published": "",
+      "title_zh": "乌克兰人希望在新年停火之前得到喘息",
+      "summary_zh": "在为期两天的停火协议生效以纪念新年之前，俄罗斯和乌克兰进行了致命的打击。"
+    },
+    {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "link": "",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "published": "",
+      "title_zh": "澳大利亚超市巨头 Woolworths 称网络攻击造成 6.47 亿美元损失",
+      "summary_zh": "本月早些时候，在黑客侵入其系统后，该零售商关闭了其网站。"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "published": "",
+      "title_zh": "加州玫瑰花车游行因无情风暴首次推迟",
+      "summary_zh": "这是盛大的元旦花车游行137年来首次因天气原因而暂停。"
+    },
+    {
+      "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+      "link": "",
+      "summary": "The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.",
+      "published": "",
+      "title_zh": "艺术“Tinder”：蒙特利尔画廊如何利用滑动来连接收藏家和艺术家",
+      "summary_zh": "该工具旨在让购买和委托艺术品变得更容易，同时帮助艺术家接触新的观众。"
+    },
+    {
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "link": "",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "published": "",
+      "title_zh": "不断上升的成本和对停电的担忧：英国保电之战的内幕",
+      "summary_zh": "人们对英国的能源安全和该系统不断增加的成本提出了质疑。"
+    },
+    {
+      "title": "The dogs that survived a house of 'horror' and found loving homes",
+      "link": "",
+      "summary": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
+      "published": "",
+      "title_zh": "这些狗在“恐怖”的房子里幸存下来并找到了充满爱的家",
+      "summary_zh": "从 Tickhill 的一所房子里救出的 83 只狗中，有 10 只在 Bawtry 团聚，一起度过了一个特别的玩耍时光。"
+    },
+    {
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
       "link": "",
       "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
       "published": "",
-      "title_zh": "乌克兰人的舞台导演和防空志愿者的双重生活",
+      "title_zh": "观看：结合基辅前线和芭蕾舞后台的生活",
       "summary_zh": "奥列·托卡 (Oleh Tokar) 日夜忙于后台工作和追捕飞往首都的俄罗斯无人机。"
     },
     {
-      "title": "How science helps to ensure the show goes on for ballet stars",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
       "link": "",
-      "summary": "Leeds Beckett University experts are working with Northern Ballet to protect dancers against injury.",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
       "published": "",
-      "title_zh": "科学如何帮助确保芭蕾舞明星的演出继续进行",
-      "summary_zh": "利兹贝克特大学的专家正在与北方芭蕾舞团合作，保护舞者免受伤害。"
+      "title_zh": "2026 年大放异彩的“安静”印度电影",
+      "summary_zh": "今年，印度电影界看到许多小电影以意想不到的方式赢得了观众的青睐。"
     },
     {
-      "title": "Vikings lead thousands in torchlight procession through Edinburgh",
+      "title": "Can the food we eat boost our mood?",
       "link": "",
-      "summary": "Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a \"river of fire\" through the city.",
+      "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
       "published": "",
-      "title_zh": "维京人带领数千人举行火炬游行穿过爱丁堡",
-      "summary_zh": "爱丁堡的除夕夜以 15,000 名火炬手组成的游行队伍拉开序幕，在整个城市创造一条“火河”。"
+      "title_zh": "我们吃的食物可以改善你的情绪吗？",
+      "summary_zh": "我们的思想和肠道之间有着深厚的联系 - 那么正确的食物会促进您的心理健康吗？"
     },
     {
-      "title": "How this year's hot weather affected the sugar in your tea",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "link": "",
-      "summary": "How hot weather and drought conditions affected sugar beet production at British Sugar in Newark.",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
       "published": "",
-      "title_zh": "今年的炎热天气如何影响茶中的糖分",
-      "summary_zh": "炎热的天气和干旱条件如何影响纽瓦克英国糖业公司的甜菜生产。"
+      "title_zh": "韩国今年将不再收养外国人，这是 70 年来的首次",
+      "summary_zh": "自 20 世纪 50 年代以来，韩国已将约 17 万名儿童和婴儿送往国外收养。"
     },
     {
-      "title": "Corsican crime figure shot dead in French Riviera",
+      "title": "Resident investigated after eight killed in German building collapse",
       "link": "",
-      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
       "published": "",
-      "title_zh": "科西嘉犯罪分子在法国里维埃拉被枪杀",
-      "summary_zh": "约瑟夫·门科尼 (Joseph Menconi) 在戛纳著名的十字大道附近的汽车中遭到伏击。"
+      "title_zh": "德国建筑倒塌造成八人死亡 居民接受调查",
+      "summary_zh": "遇难者中有一名七岁女孩。警方表示，他们正在调查事件发生前大楼内似乎有发光的录像。"
     },
     {
-      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
       "link": "",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
       "published": "",
-      "title_zh": "尽管首映取消，新《沙丘》电影仍将在中国上映",
-      "summary_zh": "据报道，首映式被取消，因为服装设计师表示一套服装的灵感来自流亡的西藏领导人达赖喇嘛。"
+      "title_zh": "巴西门将第欧根尼和他的小儿子在快艇事故中丧生",
+      "summary_zh": "桑托斯队门将第欧根尼·维尼修斯·达席尔瓦和他 11 个月大的儿子是在里约热内卢以东的一场快艇事故中丧生的四人之一。"
     },
     {
-      "title": "Family sentenced for keeping 84 dogs in squalor",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
       "link": "",
-      "summary": "David Parkes, together with his wife and son, kept 84 dogs in poor conditions in Doncaster, UK.",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
       "published": "",
-      "title_zh": "一家人因在肮脏环境中饲养84只狗而被判刑",
-      "summary_zh": "David Parkes 与他的妻子和儿子在英国唐卡斯特饲养了 84 只条件恶劣的狗。"
+      "title_zh": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉",
+      "summary_zh": "亚历山大·王为自己的言论道歉，并表示他的言论被“断章取义”。"
+    },
+    {
+      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "link": "",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "published": "",
+      "title_zh": "一个滑动门的时刻——那么真正的利物浦现在会站起来吗？",
+      "summary_zh": "蒂龙·明斯的红牌帮助利物浦以 5-2 的比分逆转战胜阿斯顿维拉，但人们仍然对他们持续存在的缺陷感到担忧。"
     }
   ]
 }
