@@ -1,6 +1,6 @@
 {
   "date": "20261231",
-  "total": 36,
+  "total": 41,
   "sources": {
     "nbcnews": {
       "status": "ok",
@@ -37,271 +37,304 @@
   },
   "entries": [
     {
-      "title": "Trump's border overhaul exposes alleged immigration abuses as apprehensions plummet",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "link": "",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "published": "",
+      "title_zh": "雪崩掩埋克什米尔村庄 至少31人死亡、数十人失踪",
+      "summary_zh": "克什米尔偏远山谷发生大规模雪崩后，搜救行动仍在继续。"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "published": "",
+      "title_zh": "特朗普签署立法禁止中国汽车进入美国市场",
+      "summary_zh": "这项措施是华盛顿几十年来最大的汽车行业行动之一，是出于对国家安全和就业的担忧而采取的。"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "link": "",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "published": "",
+      "title_zh": "新年停火期间，俄罗斯和乌克兰交换了数百名囚犯",
+      "summary_zh": "乌克兰哈尔科夫市市长表示，在 48 小时休战的第一天，一名青少年在乌克兰城市哈尔科夫被一架俄罗斯无人机炸死。"
+    },
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "published": "",
+      "title_zh": "古巴人在哈瓦那告诉 BBC，他们希望改善生活，但质疑美国的打击是否会有所帮助",
+      "summary_zh": "美国对古巴进行空袭后，岛上的人们担心接下来会发生什么。"
+    },
+    {
+      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+      "link": "",
+      "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit seeks to stop the meeting",
+      "published": "",
+      "title_zh": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+      "summary_zh": "华盛顿人反对对高尔夫球场进行大修，一场诉讼试图阻止会议"
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "published": "",
+      "title_zh": "据报道，特朗普正在权衡美国的重大打击，伊朗警告称其已“上膛”",
+      "summary_zh": "据报道，美国总统在周三的一次会议上讨论恢复重大作战行动，油价上涨逾 6%。"
+    },
+    {
+      "title": "Why has the US banned Chinese cars?",
+      "link": "",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "published": "",
+      "title_zh": "美国为何禁止中国汽车？",
+      "summary_zh": "中国汽车比美国制造的汽车更先进还是国家补贴使它们更便宜？"
+    },
+    {
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "link": "",
+      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "published": "",
+      "title_zh": "你能通过 BBC 体育频道 2026 年的体育竞猜吗？",
+      "summary_zh": "还有什么比在 2026 年测试您对所有体育知识的了解更好的方式迎接 2027 年呢？"
+    },
+    {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "link": "",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "published": "",
+      "title_zh": "演唱会缺席引发致命暴乱后尼日利亚歌手向警方自首",
+      "summary_zh": "尼日利亚在节日期间发生了多起与人群相关的致命事件。"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "published": "",
+      "title_zh": "半岛电视台摄影师在无人机袭击苏丹酒店时丧生",
+      "summary_zh": "半岛电视台称，塔耶布·哈桑在一家酒店的袭击中死亡，有报道称盖达里夫市发生多起爆炸。"
+    },
+    {
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "published": "",
+      "title_zh": "主教称莫桑比克有30多名基督徒被斩首",
+      "summary_zh": "最新的袭击事件引起了世界各国的谴责。"
+    },
+    {
+      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+      "link": "",
+      "summary": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
+      "published": "",
+      "title_zh": "司机在 Facebook 直播中吸食可卡因并喝了伏特加，然后发生车祸",
+      "summary_zh": "在克拉克发布自己不规则驾驶的视频后，社交媒体用户联系了警方。"
+    },
+    {
+      "title": "Farke signs new Leeds deal until 2029",
+      "link": "",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "published": "",
+      "title_zh": "法尔克与利兹联续约至2029年",
+      "summary_zh": "利兹联队主教练丹尼尔·法克与俱乐部签署了一份新协议，将他的任期延长至2029年。"
+    },
+    {
+      "title": "How a looming hard-right wave could threaten Europe’s postwar order",
+      "link": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135",
+      "summary": "",
+      "published": "",
+      "title_zh": "迫在眉睫的极右浪潮如何威胁欧洲战后秩序"
+    },
+    {
+      "title": "Four of Trump’s D.C. construction projects up for vote at unusual New Year’s Eve meeting",
+      "link": "https://www.nbcnews.com/politics/trump-administration/national-capital-planning-commission-east-potomac-park-golf-course-rcna617050",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普的四个华盛顿建设项目将在不寻常的除夕会议上进行投票"
+    },
+    {
+      "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
+      "link": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+      "summary": "",
+      "published": "",
+      "title_zh": "特朗普新铜关税震惊市场，导致价格飙升"
+    },
+    {
+      "title": "A once-in-a-generation youthful wave is washing through Congress",
+      "link": "https://www.nbcnews.com/data-graphics/2027-congress-gets-younger-still-ranks-oldest-us-history-rcna609031",
+      "summary": "",
+      "published": "",
+      "title_zh": "一代人一次的年轻浪潮正在席卷国会"
+    },
+    {
+      "title": "Iran says new U.S. attack would threaten the whole region",
+      "link": "https://www.nbcnews.com/world/middle-east/iran-says-new-us-attack-threaten-whole-region-rcna617211",
+      "summary": "",
+      "published": "",
+      "title_zh": "伊朗称美国新的袭击将威胁整个地区"
+    },
+    {
+      "title": "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged",
+      "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-ceasefire-violation-accusations-prisoner-exchange-rcna617205",
+      "summary": "",
+      "published": "",
+      "title_zh": "俄罗斯和乌克兰因交换战俘而相互指责违反停火"
+    },
+    {
+      "title": "Tech predictions for 2027: More talking, more AI gadgets and more chaos",
+      "link": "https://www.nbcnews.com/tech/tech-news/tech-predictions-2027-talking-ai-gadgets-chaos-rcna616995",
+      "summary": "",
+      "published": "",
+      "title_zh": "2027 年科技预测：更多的对话、更多的人工智能设备和更多的混乱"
+    },
+    {
+      "title": "Midterm surprises, AI backlash and games heard ‘round the world: The 2026-in-review news quiz",
+      "link": "https://www.nbcnews.com/news/news-quiz/midterm-surprises-ai-backlash-games-heard-world-2026-review-news-quiz-rcna616826",
+      "summary": "",
+      "published": "",
+      "title_zh": "期中考试的惊喜、人工智能的强烈反对和世界各地听到的游戏：2026 年回顾新闻测验"
+    },
+    {
+      "title": "Catherine O'Hara, comedy star of 'Home Alone' and 'Schitt's Creek,' dies at 71",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/catherine-ohara-comedy-star-home-alone-schitts-creek-dies-71-rcna256748",
+      "summary": "",
+      "published": "",
+      "title_zh": "《小鬼当家》和《希特溪》的喜剧明星凯瑟琳·奥哈拉去世，享年 71 岁"
+    },
+    {
+      "title": "Cuban residents offer frank assessment of Trump strikes on military in Havana",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普的边境改革暴露了涉嫌滥用移民的行为，担忧情绪大幅下降"
+      "title_zh": "古巴居民对特朗普对哈瓦那军队的袭击做出坦率评价"
     },
     {
-      "title": "Military plane overshoots runway and crashes into buildings in deadly disaster",
+      "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after ‘exotic vacation’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "军用飞机冲出跑道并撞向建筑物，造成致命灾难"
+      "title_zh": "贝森特表示，美国停飞航班，导致与伊斯兰革命卫队有关联的旅客在“异国假期”后滞留"
     },
     {
-      "title": "Iran puts decades of defiance against the US on the table for Cuba",
+      "title": "State Dems move to exempt themselves from new voter-approved public records law",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "伊朗将几十年来对美国的蔑视摆在古巴面前"
+      "title_zh": "州民主党采取行动，使自己免受选民批准的新公共记录法的约束"
     },
     {
-      "title": "Stephen A Smith rejects Michelle Obama's demands for Black men to vote Democrat",
+      "title": "Prominent Cuban opposition leader vanishes after Trump's Havana strikes",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "斯蒂芬·A·史密斯拒绝米歇尔·奥巴马要求黑人投票给民主党的要求"
+      "title_zh": "古巴著名反对派领导人在特朗普哈瓦那袭击后失踪"
     },
     {
-      "title": "NFL reportedly hands down punishment to Packers star who injured Bears RB with leg twist",
+      "title": "NFL fans disgusted and appalled by Pro Bowl snub: 'Hilariously awful'",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "据报道，美国国家橄榄球联盟对因扭伤熊队RB的包装工队球星进行了处罚"
+      "title_zh": "NFL球迷对职业碗的冷落感到厌恶和震惊：“太糟糕了”"
     },
     {
-      "title": "Texas explosion at possible petroleum facility triggers evacuation orders",
+      "title": "JESSE ARM:What a millionaire Costco cashier can teach us about building wealth",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "德克萨斯州可能发生石油设施爆炸，引发疏散命令"
+      "title_zh": "JESSE ARM：百万富翁 Costco 收银员可以教我们如何创造财富"
     },
     {
-      "title": "Chicago mayor fumes after tax-the-rich plan fails and invokes race in budget fight",
+      "title": "Missing mom's son gets her wedding rings, and unexpected answer, 52 years later",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "芝加哥市长对富人征税计划失败并在预算斗争中援引种族问题感到愤怒"
+      "title_zh": "52 年后，失踪妈妈的儿子得到了她的结婚戒指，并得到了意想不到的答复"
     },
     {
-      "title": "JACKSON THOMPSON:Teen pulled from school after trans volleyball saga",
+      "title": "New clues shed light on why sports media seems to prefer Bueckers over Clark",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杰克逊·汤普森：跨性别排球事件后青少年被学校开除"
+      "title_zh": "新线索揭示了为什么体育媒体似乎更喜欢布克斯而不是克拉克"
     },
     {
-      "title": "Democratic senator's Foreign Relations seat sparks warning from CNN political analyst",
+      "title": "Clint Eastwood, Dolly Parton, Michael Caine and other stars who died in 2026",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "民主党参议员的外交关系席位引发 CNN 政治分析师警告"
+      "title_zh": "克林特·伊斯特伍德、多莉·帕顿、迈克尔·凯恩和其他于 2026 年去世的明星"
     },
     {
-      "title": "Chicago mayor sparks outrage from Jewish leaders with budget briefing remarks",
+      "title": "ROBERT MAGINNIS:If Trump strikes Iran again, securing Strait of Hormuz must come first",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "芝加哥市长预算简报言论引发犹太领导人愤怒"
+      "title_zh": "罗伯特·马金尼斯：如果特朗普再次打击伊朗，确保霍尔木兹海峡必须是第一位"
     },
     {
-      "title": "Hochul, Mamdani launch major legal push against ICE: 'Tearing families apart'",
+      "title": "Pharaoh’s real burial chamber uncovered in pyramid after decades-long error",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "Hochul 和 Mamdani 发起针对 ICE 的重大法律行动：“拆散家庭”"
+      "title_zh": "经过数十年的错误，法老的真正墓室在金字塔中被发现"
     },
     {
-      "title": "Rose Parade postponed for 1st time in history as dangerous storm slams millions",
+      "title": "Country music superstar takes down monster buck during intense hunting trip",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "危险风暴袭击数百万人，玫瑰花车游行历史上第一次推迟"
+      "title_zh": "乡村音乐巨星在激烈的狩猎之旅中击倒了怪物巴克"
     },
     {
-      "title": "Cuba protesters descend on NYC streets demanding Trump resign",
+      "title": "Trans athlete Lilly Serrano tops Massachusetts girls' 55m but ranks 632nd among boys",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "古巴抗议者涌上纽约街头要求特朗普辞职"
+      "title_zh": "跨性别运动员莉莉·塞拉诺 (Lilly Serrano) 在马萨诸塞州女子 55 米跑比赛中名列第一，但在男子运动员中排名第 632 位"
     },
     {
-      "title": "Rose Parade is postponed as giant storm drenches California",
-      "link": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
+      "title": "Cuban exile who fled as a teen describes the dangers of life on the island under communism",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "加州暴风雨袭来，玫瑰花车游行被推迟"
+      "title_zh": "青少年时期逃离的古巴流亡者描述了共产主义统治下岛上生活的危险"
     },
     {
-      "title": "No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals",
-      "link": "https://www.nbcnews.com/sports/college-football/no-2-utah-beats-no-6-miami-35-18-reach-cfp-semifinals-rcna617192",
+      "title": "Elizabeth Holmes isn’t done fighting the conviction that put her in prison",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "第二名犹他州队以35-18击败第六名迈阿密队进入CFP半决赛"
+      "title_zh": "伊丽莎白·霍姆斯还没有结束与使她入狱的定罪的斗争"
     },
     {
-      "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
-      "link": "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
+      "title": "Florida uses its pension fund to push back on Ireland's Israel boycotts",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "加利福尼亚州遭遇降雨，一场重大的大气河流风暴将淹没新年前夜"
+      "title_zh": "佛罗里达州利用其养老基金来反击爱尔兰的以色列抵制活动"
     },
     {
-      "title": "Trump signs order banning money transfers to Somalia from the U.S.",
-      "link": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+      "title": "Fox readers couldn't stop buying these products in 2026 — and they're still on sale",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普签署命令，禁止从美国向索马里汇款"
+      "title_zh": "到 2026 年，福克斯读者无法停止购买这些产品，而且它们仍在打折"
     },
     {
-      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-      "link": "https://www.nbcnews.com/world/hungary/man-fatally-shoots-9-year-old-roma-girl-hungary-alleged-racist-threats-rcna617188",
+      "title": "Where inflation hit Americans hardest in 2026 and where prices actually fell",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "匈牙利一名男子因涉嫌种族主义威胁射杀 9 岁罗姆女孩"
+      "title_zh": "2026 年通货膨胀对美国人影响最严重的地区以及物价实际下跌的地区"
     },
     {
-      "title": "Trump sends formal war powers notification on Cuba to Congress",
-      "link": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+      "title": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+      "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普向国会发出关于古巴的正式战争权力通知"
-    },
-    {
-      "title": "New Mexico report faults ‘societal failures’ for not investigating abuse at Epstein’s ranch",
-      "link": "https://www.nbcnews.com/politics/politics-news/new-mexico-report-jeffrey-epstein-ghislaine-maxwell-zorro-ranch-rcna617178",
-      "summary": "",
-      "published": "",
-      "title_zh": "新墨西哥州报告指责“社会失败”，因为没有调查爱泼斯坦牧场的虐待行为"
-    },
-    {
-      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "link": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
-      "summary": "",
-      "published": "",
-      "title_zh": "经过数周的猜测，美国国家安全局确定了易受攻击的加密算法"
-    },
-    {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published": "",
-      "title_zh": "乌克兰与俄罗斯第二次48小时停火生效",
-      "summary_zh": "双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。"
-    },
-    {
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
-      "link": "",
-      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-      "published": "",
-      "title_zh": "乌克兰人希望在新年停火之前得到喘息",
-      "summary_zh": "在为期两天的停火协议生效以纪念新年之前，俄罗斯和乌克兰进行了致命的打击。"
-    },
-    {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "link": "",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "published": "",
-      "title_zh": "澳大利亚超市巨头 Woolworths 称网络攻击造成 6.47 亿美元损失",
-      "summary_zh": "本月早些时候，在黑客侵入其系统后，该零售商关闭了其网站。"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "published": "",
-      "title_zh": "加州玫瑰花车游行因无情风暴首次推迟",
-      "summary_zh": "这是盛大的元旦花车游行137年来首次因天气原因而暂停。"
-    },
-    {
-      "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
-      "link": "",
-      "summary": "The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.",
-      "published": "",
-      "title_zh": "艺术“Tinder”：蒙特利尔画廊如何利用滑动来连接收藏家和艺术家",
-      "summary_zh": "该工具旨在让购买和委托艺术品变得更容易，同时帮助艺术家接触新的观众。"
-    },
-    {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "link": "",
-      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "published": "",
-      "title_zh": "不断上升的成本和对停电的担忧：英国保电之战的内幕",
-      "summary_zh": "人们对英国的能源安全和该系统不断增加的成本提出了质疑。"
-    },
-    {
-      "title": "The dogs that survived a house of 'horror' and found loving homes",
-      "link": "",
-      "summary": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
-      "published": "",
-      "title_zh": "这些狗在“恐怖”的房子里幸存下来并找到了充满爱的家",
-      "summary_zh": "从 Tickhill 的一所房子里救出的 83 只狗中，有 10 只在 Bawtry 团聚，一起度过了一个特别的玩耍时光。"
-    },
-    {
-      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-      "link": "",
-      "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-      "published": "",
-      "title_zh": "观看：结合基辅前线和芭蕾舞后台的生活",
-      "summary_zh": "奥列·托卡 (Oleh Tokar) 日夜忙于后台工作和追捕飞往首都的俄罗斯无人机。"
-    },
-    {
-      "title": "The 'quiet' Indian films that made a mark in 2026",
-      "link": "",
-      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-      "published": "",
-      "title_zh": "2026 年大放异彩的“安静”印度电影",
-      "summary_zh": "今年，印度电影界看到许多小电影以意想不到的方式赢得了观众的青睐。"
-    },
-    {
-      "title": "Can the food we eat boost our mood?",
-      "link": "",
-      "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
-      "published": "",
-      "title_zh": "我们吃的食物可以改善你的情绪吗？",
-      "summary_zh": "我们的思想和肠道之间有着深厚的联系 - 那么正确的食物会促进您的心理健康吗？"
-    },
-    {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "link": "",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "published": "",
-      "title_zh": "韩国今年将不再收养外国人，这是 70 年来的首次",
-      "summary_zh": "自 20 世纪 50 年代以来，韩国已将约 17 万名儿童和婴儿送往国外收养。"
-    },
-    {
-      "title": "Resident investigated after eight killed in German building collapse",
-      "link": "",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "published": "",
-      "title_zh": "德国建筑倒塌造成八人死亡 居民接受调查",
-      "summary_zh": "遇难者中有一名七岁女孩。警方表示，他们正在调查事件发生前大楼内似乎有发光的录像。"
-    },
-    {
-      "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
-      "link": "",
-      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-      "published": "",
-      "title_zh": "巴西门将第欧根尼和他的小儿子在快艇事故中丧生",
-      "summary_zh": "桑托斯队门将第欧根尼·维尼修斯·达席尔瓦和他 11 个月大的儿子是在里约热内卢以东的一场快艇事故中丧生的四人之一。"
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
-      "link": "",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "published": "",
-      "title_zh": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉",
-      "summary_zh": "亚历山大·王为自己的言论道歉，并表示他的言论被“断章取义”。"
-    },
-    {
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-      "link": "",
-      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "published": "",
-      "title_zh": "一个滑动门的时刻——那么真正的利物浦现在会站起来吗？",
-      "summary_zh": "蒂龙·明斯的红牌帮助利物浦以 5-2 的比分逆转战胜阿斯顿维拉，但人们仍然对他们持续存在的缺陷感到担忧。"
+      "title_zh": "维和任务于除夕夜结束，半个世纪后恐怖分子仍然武装"
     }
   ]
 }
