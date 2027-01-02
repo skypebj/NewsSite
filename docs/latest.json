@@ -1,11 +1,7 @@
 {
   "date": "20270102",
-  "total": 55,
+  "total": 35,
   "sources": {
-    "fox": {
-      "status": "ok",
-      "entries": 0
-    },
     "nbcnews": {
       "status": "ok",
       "entries": 0
@@ -18,15 +14,19 @@
       "status": "ok",
       "entries": 0
     },
-    "nytimes": {
-      "status": "ok",
-      "entries": 0
-    },
     "theguardian": {
       "status": "ok",
       "entries": 0
     },
     "apnews": {
+      "status": "ok",
+      "entries": 0
+    },
+    "fox": {
+      "status": "ok",
+      "entries": 0
+    },
+    "nytimes": {
       "status": "ok",
       "entries": 0
     },
@@ -37,331 +37,209 @@
   },
   "entries": [
     {
-      "title": "US-Israel’s latest strikes target Iran’s top leaders and suspected chemical weapon sites",
-      "link": "https://www.example.com/2027/01/01/world/live-news/us-iran-strikes",
+      "title": "Trump says strikes on Iran 'dwarfed' previous operations, downplays widespread retaliation",
+      "link": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
       "summary": "",
       "published": "",
-      "title_zh": "美以最新的袭击目标是伊朗最高领导人和疑似化学武器地点"
+      "title_zh": "特朗普称对伊朗的打击使之前的行动相形见绌，淡化了广泛的报复行动"
     },
     {
-      "title": "U.S. deploys ‘Mother of all Bombs’",
-      "link": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国部署“炸弹之母”"
-    },
-    {
-      "title": "Rep. Ro Khanna says articles of impeachment will be filed on Jan. 3",
-      "link": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
-      "summary": "",
-      "published": "",
-      "title_zh": "众议员罗·卡纳 (Ro Khanna) 表示弹劾条款将于 1 月 3 日提交"
-    },
-    {
-      "title": "Trump alleges that Iran was trying to develop chemical weapons",
-      "link": "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普称伊朗试图研发化学武器"
-    },
-    {
-      "title": "Israel anticipating a retaliatory attack from Iran",
-      "link": "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563",
-      "summary": "",
-      "published": "",
-      "title_zh": "以色列预计伊朗将发动报复性袭击"
-    },
-    {
-      "title": "NBC News’ Matt Bradley on Eisenkot’s decision to launch attacks",
-      "link": "https://www.nbcnews.com/now/video/eisenkot-says-strikes-alongside-u-s-are-focused-on-iran-s-nuclear-and-military-capabilities-276186693776",
-      "summary": "",
-      "published": "",
-      "title_zh": "NBC 新闻的马特·布拉德利 (Matt Bradley) 谈艾森科特发动攻击的决定"
-    },
-    {
-      "title": "U.S. and Israel launch major new attacks on Iran",
-      "link": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
-      "summary": "",
-      "published": "",
-      "title_zh": "美国和以色列对伊朗发动新的重大袭击"
-    },
-    {
-      "title": "NBC News’ Matt Bradley reports from air raid bunker in Tel Aviv",
-      "link": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
-      "summary": "",
-      "published": "",
-      "title_zh": "NBC 新闻的马特·布拉德利 (Matt Bradley) 在特拉维夫的空袭掩体中进行报道"
-    },
-    {
-      "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
-      "link": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
-      "summary": "",
-      "published": "",
-      "title_zh": "特朗普官员称中国和俄罗斯可能正在用无人机帮助古巴"
-    },
-    {
-      "title": "Rose Bowl postponed to Saturday as severe storms batter California",
-      "link": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
-      "summary": "",
-      "published": "",
-      "title_zh": "由于严重风暴袭击加州，玫瑰碗比赛推迟至周六"
-    },
-    {
-      "title": "New state laws in 2027 target AI, transgender athletes and e-bikes",
-      "link": "https://www.nbcnews.com/politics/politics-news/new-state-laws-2027-target-ai-transgender-athletes-e-bikes-rcna616055",
-      "summary": "",
-      "published": "",
-      "title_zh": "2027 年新州法律针对人工智能、变性运动员和电动自行车"
-    },
-    {
-      "title": "2027 elections will test some unanswered questions left over from the midterms",
-      "link": "https://www.nbcnews.com/politics/elections/2027-elections-will-test-unanswered-questions-left-midterms-rcna614922",
-      "summary": "",
-      "published": "",
-      "title_zh": "2027 年选举将考验中期选举留下的一些悬而未决的问题"
-    },
-    {
-      "title": "Inside Russia, war fatigue and soaring prices fuel dread as invasion nears 5th anniversary",
-      "link": "https://www.nbcnews.com/world/russia/russia-ukraine-war-putin-drone-strikes-gas-shortages-peace-rcna616881",
-      "summary": "",
-      "published": "",
-      "title_zh": "在俄罗斯境内，战争疲劳和飞涨的物价加剧了入侵五周年的恐惧"
-    },
-    {
-      "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
-      "link": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413",
-      "summary": "",
-      "published": "",
-      "title_zh": "捷蓝航空航班坠毁在佛罗里达机场后下令地面停止"
-    },
-    {
-      "title": "A growing cyberthreat: Drug cartels hacking federal databases",
-      "link": "https://www.nbcnews.com/politics/immigration/growing-cyberthreat-drug-cartels-hacking-federal-databases-rcna613975",
-      "summary": "",
-      "published": "",
-      "title_zh": "日益严重的网络威胁：贩毒集团入侵联邦数据库"
-    },
-    {
-      "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
-      "link": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
-      "summary": "",
-      "published": "",
-      "title_zh": "今天18岁了？英国禁止向2008年以后出生的人销售香烟"
-    },
-    {
-      "title": "HAPPENING NOW: Trump says 'easier to beat them than to make a deal' as Iran strikes resume",
+      "title": "HAPPENING NOW: Trump vows to continue strikes until US achieves ‘total victory’",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "现在发生的事情：随着伊朗袭击恢复，特朗普表示“击败他们比达成协议更容易”"
+      "title_zh": "现在发生的事情：特朗普发誓要继续罢工，直到美国取得“全面胜利”"
     },
     {
-      "title": "President Trump says US is willing to do ‘whatever it takes’ to defeat Iran",
+      "title": "Reported whereabouts of Iran’s supreme leader emerge as US confirms assassination attempt",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普总统表示美国愿意“不惜一切代价”击败伊朗"
+      "title_zh": "美国确认暗杀企图后，伊朗最高领导人的下落报道浮出水面"
     },
     {
-      "title": "Senior Khamenei adviser killed in ‘surgical targeting’ amid US-Israeli operation",
+      "title": "Trump says Iranian regime has plotted to assassinate him, Vance and members of the first family",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "哈梅内伊高级顾问在美以行动中“外科手术式瞄准”中丧生"
+      "title_zh": "特朗普称伊朗政权密谋暗杀他、万斯和第一家庭成员"
     },
     {
-      "title": "US drops massive ‘Mother of All Bombs’ in Iran strikes, senior official confirms",
+      "title": "Declassified intel report says rogue Iranian regime is refining chemical weapons abroad",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "高级官员证实，美国在伊朗袭击中投下了大规模“炸弹之母”"
+      "title_zh": "解密的情报报告称伊朗流氓政权正在国外精炼化学武器"
     },
     {
-      "title": "Iran plotted to use fentanyl in chemical attack on US, intel report says",
+      "title": "Avalanches kill at least 72 as rescuers battle snow piled up to 14 feet deep",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "英特尔报告称伊朗密谋使用芬太尼对美国进行化学袭击"
+      "title_zh": "救援人员与深达 14 英尺的积雪战斗，雪崩已造成至少 72 人死亡"
     },
     {
-      "title": "ASRA NOMANI:Pro-Cuba groups pivot to Iran minutes after word of new strikes",
+      "title": "Outgoing GOP heavyweight has a suggestion for Texas after devastating losses",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "ASRA NOMANI：在新的袭击消息传出后几分钟，亲古巴团体转向伊朗"
+      "title_zh": "即将离任的共和党重量级人物在遭受毁灭性损失后对德克萨斯州提出了建议"
     },
     {
-      "title": "Dramatic footage shows aftermath of Manhattan box truck explosion that left multiple people injured",
+      "title": "Former TV anchor's ex-wife, accused of hiring hitman, now claims he killed their son",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "戏剧性的镜头显示曼哈顿货车爆炸造成多人受伤的后果"
+      "title_zh": "Former TV anchor's ex-wife, accused of hiring hitman, now claims he killed their son"
     },
     {
-      "title": "JACKSON THOMPSON:Female athletes speak out after volleyball girl's shocking story",
+      "title": "TED JENKIN:Schumer's tax overhaul plan puts your finances on a two-year clock",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "杰克逊·汤普森：女运动员在排球女孩的令人震惊的故事后发声"
+      "title_zh": "TED JENKIN：舒默的税收改革计划将你的财务状况缩短为两年"
     },
     {
-      "title": "Decayed and unusual relic on beach sparks bomb-squad rush and fresh warnings",
+      "title": "Health expert breaks down what really happens when you give up alcohol for a month",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "海滩上腐烂且不寻常的遗迹引发了拆弹小组的紧急行动并发出了新的警告"
+      "title_zh": "Health expert breaks down what really happens when you give up alcohol for a month"
     },
     {
-      "title": "Lifetime ban on cigarette sales officially takes hold in nationwide UK crackdown",
+      "title": "These Amazon Winter Sale deals are 40% off or more – from walking pads to vacuums",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "英国全国范围内的打击行动正式实施终身香烟销售禁令"
+      "title_zh": "这些亚马逊冬季促销优惠包括 40% 或更多折扣——从步行垫到吸尘器"
     },
     {
-      "title": "Declassified intel reveals details of Cuba’s drone arsenal before US strikes",
+      "title": "Bodyguards, skimpy swimsuit and a hush-money payoff: Accuser recalls hotel nightmare",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "解密情报揭示了美国发动袭击之前古巴无人机武器库的详细信息"
+      "title_zh": "保镖、暴露的泳衣和封口费：原告回忆酒店噩梦"
     },
     {
-      "title": "Giants add yet another ex-Vikings QB as injuries pile up for Big Blue",
+      "title": "President Trump says he had an ‘absolute duty to act’ on Iran",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "随着蓝色巨人的伤病不断增加，巨人队又增加了一名前维京人队四分卫"
+      "title_zh": "特朗普总统表示他有“绝对义务对伊朗采取行动”"
     },
     {
-      "title": "Taylor Swift makes surprise ‘Rockin’ Eve’ appearance amid pregnancy rumors",
+      "title": "Bowl game couple's ear massage stunt gets recorded, and fans are not having it",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "泰勒·斯威夫特 (Taylor Swift) 在怀孕传闻中意外现身“摇滚前夜”"
+      "title_zh": "Bowl game couple's ear massage stunt gets recorded, and fans are not having it"
     },
     {
-      "title": "Micah Gifford says ‘I fell short’ after Texas Bowl stomp, then announces portal move",
+      "title": "MICHAEL FREUND:Maryland Gov. Moore rips parents out of federal tuition program",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "米卡·吉福德 (Micah Gifford) 在德克萨斯碗 (Texas Bowl) 比赛中表示“我表现不佳”，然后宣布搬迁门户"
+      "title_zh": "迈克尔·弗罗因德：马里兰州州长摩尔将家长从联邦学费计划中剔除"
     },
     {
-      "title": "Trump hikes Canada auto tariffs to 35%, Carney hits back",
+      "title": "Footage shows aftermath of box truck explosion that left multiple people injured",
       "link": "",
       "summary": "",
       "published": "",
-      "title_zh": "特朗普将加拿大汽车关税提高至35%，卡尼反击"
+      "title_zh": "视频显示货车爆炸造成多人受伤的后果"
     },
     {
-      "title": "WATCH:Doorbell camera catches three women’s hilarious holiday mix-up at Texas home",
-      "link": "",
+      "title": "12 killed by falling debris from intercepted missiles, Saudi Arabia says",
+      "link": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424",
       "summary": "",
       "published": "",
-      "title_zh": "观看：门铃摄像头捕捉到三名女性在德克萨斯州家中搞笑的假期混乱"
+      "title_zh": "沙特阿拉伯称，12人被拦截的导弹碎片坠落身亡"
     },
     {
-      "title": "Mark Wahlberg says decades of brutal workouts left him broken as he chases longevity",
-      "link": "",
+      "title": "Rubio fiercely defends Trump's Iran decisions: 'He will not allow threats to go unaddressed'",
+      "link": "https://www.nbcnews.com/video/rubio-defends-trump-s-decision-to-strike-iran-276193861699",
       "summary": "",
       "published": "",
-      "title_zh": "马克·沃尔伯格表示，数十年的残酷锻炼让他在追求长寿的过程中疲惫不堪"
+      "title_zh": "卢比奥强烈捍卫特朗普的伊朗决定：“他不会允许威胁得到解决”"
     },
     {
-      "title": "Best weekend deals from Amazon's winter sale: Get a $30 Waterpik flosser and $350 off a Dyson vacuum",
-      "link": "",
+      "title": "Trump details 'massive and devastating' strikes on Iran",
+      "link": "https://www.nbcnews.com/video/trump-details-massive-and-devastating-strikes-on-iran-276192837597",
       "summary": "",
       "published": "",
-      "title_zh": "亚马逊冬季特卖周末最佳优惠：获赠 30 美元 Waterpik 牙线器和 350 美元戴森吸尘器"
+      "title_zh": "特朗普详细介绍了对伊朗的“大规模和毁灭性”打击"
     },
     {
-      "title": "Jane Seymour names the secret behind Dick Van Dyke's longevity at 101",
-      "link": "",
+      "title": "Democrats, reluctant to nuke the filibuster in 2027, eye ‘bold action’ in a budget bill",
+      "link": "https://www.nbcnews.com/politics/congress/democrats-agenda-filibuster-congress-2027-2028-elections-rcna612395",
       "summary": "",
       "published": "",
-      "title_zh": "简·西摩 (Jane Seymour) 揭晓迪克·范·戴克 (Dick Van Dyke) 101 岁长寿背后的秘密"
+      "title_zh": "不愿在 2027 年阻止阻挠议事的民主党人关注预算法案中的“大胆行动”"
     },
     {
-      "title": "ASRA NOMANI:Anti-American network’s Cuba fundraisers come with an unusual warning for donors",
-      "link": "",
+      "title": "You don’t have to fix yourself in 2027. Here’s what experts recommend instead.",
+      "link": "https://www.nbcnews.com/health/mental-health/dont-fix-2027-s-experts-recommend-instead-rcna617251",
       "summary": "",
       "published": "",
-      "title_zh": "ASRA NOMANI：反美网络的古巴筹款活动对捐助者发出了不寻常的警告"
+      "title_zh": "2027 年你不必修复自己。以下是专家的建议。"
     },
     {
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "",
-      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "title": "SpaceX, Google and startups push AI data centers into orbit",
+      "link": "https://www.nbcnews.com/science/space/spacex-google-startups-push-ai-data-centers-orbit-rcna616030",
+      "summary": "",
       "published": "",
-      "title_zh": "分析：特朗普重燃伊朗战争并准备与国会战斗",
-      "summary_zh": "安东尼·祖彻写道，就在民主党控制国会的几天前，总统在古巴和伊朗发起了重大军事行动。"
+      "title_zh": "SpaceX、谷歌和初创公司将人工智能数据中心推入轨道"
     },
     {
-      "title": "What we know about US and Israel's latest strikes on Iran",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
       "link": "",
-      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
       "published": "",
-      "title_zh": "我们对美国和以色列最近对伊朗的袭击了解多少",
-      "summary_zh": "美国表示，它向伊朗投下了“炸弹之母”，据报道这是他们最强大的非核弹药。"
+      "title_zh": "杰里米·鲍文：成功的战争都有明确的战略目标——而这场战争却没有",
+      "summary_zh": "美国和以色列重新燃起了对伊朗的战争。但这场冲突的目的是什么？"
     },
     {
-      "title": "We're hearing sirens and seeing flares:  BBC reporter in Jerusalem",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
       "link": "",
-      "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
       "published": "",
-      "title_zh": "我们听到警报声并看到耀斑：BBC 驻耶路撒冷记者",
-      "summary_zh": "伊朗誓言将对美国和以色列的袭击做出回应，以色列各地都听到了空袭警报。"
+      "title_zh": "什么是“炸弹之母”？这种美国武器的威力有多大？",
+      "summary_zh": "美国表示，它使用了一枚被认为是其武库中最强大的非核武器之一的炸弹袭击了伊朗的法尔西岛。"
     },
     {
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
       "link": "",
-      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
       "published": "",
-      "title_zh": "第十号称伯纳姆在特朗普通话中敦促替代伊朗袭击",
-      "summary_zh": "英国广播公司新闻获悉，周五晚上美国的空袭并未使用英国基地。"
+      "title_zh": "美国和以色列对伊朗的新袭击是如何展开的",
+      "summary_zh": "这些袭击在海湾地区引发了新一波的敌对行动，迪拜、卡塔尔、巴林、沙特阿拉伯都听到爆炸声，而以色列、约旦和科威特则表示正在应对导弹威胁。"
     },
     {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
       "link": "",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
       "published": "",
-      "title_zh": "克什米尔村民告诉 BBC，他们为雪崩幸存者挖掘了数天",
-      "summary_zh": "由于移动网络瘫痪、道路被封锁，当地人只能自行寻找幸存者。"
+      "title_zh": "“肘部向上”：卡尼领导下的加拿大如何反击特朗普",
+      "summary_zh": "Lyse Doucet 问道，加拿大能否抵御邻国的压力。"
     },
     {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Premier League: Palace lead Brentford, Arsenal and Liverpool in action",
       "link": "",
-      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "summary": "Follow live text coverage from Saturday's seven Premier League games, as Brighton host Man Utd.",
       "published": "",
-      "title_zh": "古巴称美国袭击的无人机是用于“防御”用途",
-      "summary_zh": "该军事综合体负责人表示，里面容纳了多达 30 架空中无人机和 50 架海军无人机，但这些无人机均不用于进攻用途。"
+      "title_zh": "英超联赛：水晶宫领先布伦特福德、阿森纳和利物浦",
+      "summary_zh": "关注周六布莱顿主场迎战曼联的七场英超比赛的实时文字报道。"
     },
     {
-      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "title": "UK ex-minister Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
       "link": "",
-      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
       "published": "",
-      "title_zh": "随着战争的持续，俄罗斯人对 2027 年有何希望和担忧？",
-      "summary_zh": "BBC 的史蒂夫·罗森伯格与莫斯科民众进行了交谈，了解他们对未来一年的看法。"
+      "title_zh": "英国前大臣米利班德警告说，2027 年世界将“危险”，“无人真正负责”",
+      "summary_zh": "这位前外交大臣表示，“没有警察的世界是一个非常危险的世界”，他指的是美国对古巴的袭击和俄罗斯对乌克兰的入侵。"
     },
     {
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "link": "",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "published": "",
-      "title_zh": "“我们采取的每一步都是胜利”：瑞士滑雪胜地致命火灾一年后",
-      "summary_zh": "当克莱恩·蒙塔纳纪念 41 名遇难者时，那些遭受改变生活的伤者仍在重建他们的生活。"
-    },
-    {
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "link": "",
-      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-      "published": "",
-      "title_zh": "缅甸以 Rain 迎接新年，这是政变以来最盛大的韩国流行音乐表演",
-      "summary_zh": "这场表演引起了争议，因为多年来缅甸政府基本上被回避。"
-    },
-    {
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "link": "",
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "published": "",
@@ -369,76 +247,52 @@
       "summary_zh": "洪水、疏散和龙卷风威胁迫使元旦比赛在其 100 多年的历史上首次推迟。"
     },
     {
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "title": "I kept my new year's resolution all year - here's how I did it",
       "link": "",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
       "published": "",
-      "title_zh": "医务人员和目击者称，以色列袭击导致加沙 20 名巴勒斯坦人死亡",
-      "summary_zh": "自从以色列总理加迪·艾森科特就任誓言结束哈马斯统治以来，几乎每天都会发生袭击事件。"
+      "title_zh": "我一整年都坚持我的新年决心——我是这样做的",
+      "summary_zh": "四位在今年年初设定目标并实现目标的人透露了他们是如何做到的。"
     },
     {
-      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "title": "Smokejumping and other unusual career paths to new US Congress",
       "link": "",
-      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
       "published": "",
-      "title_zh": "克什米尔当地人成为困在降雪中的游客的生命线",
-      "summary_zh": "因大雪而滞留在印控克什米尔的游客表示，他们得到了当地人的善意和支持。"
+      "title_zh": "跳伞和其他不寻常的职业道路进入新一届美国国会",
+      "summary_zh": "将于周日宣誓就职的新成员包括一名消防员、一名音乐家和一名贴纸老板。"
     },
     {
-      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
       "link": "",
-      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
       "published": "",
-      "title_zh": "南非人求助于无人机来帮助解决极高的犯罪率",
-      "summary_zh": "南非是世界上犯罪率最高的国家之一，现在安全公司正飞上天空试图遏制这一现象。"
+      "title_zh": "又一次日食？2027 年值得期待的五个天象亮点",
+      "summary_zh": "引人注目的日食、夏季流星和异常低的满月都是 2027 年的天文亮点。"
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
       "link": "",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
       "published": "",
-      "title_zh": "“古巴人最艰难的一年”——BBC 哈瓦那报道",
-      "summary_zh": "英国广播公司 (BBC) 的威尔·格兰特 (Will Grant) 在古巴哈瓦那街头进行报道，美国发动袭击后，那里的局势依然高度紧张。"
+      "title_zh": "“我是一个梦想家”——法布雷加斯从阿森纳少年成长为令人兴奋的教练",
+      "summary_zh": "法布雷加斯加盟阿森纳时年仅 16 岁，开启了辉煌的球员生涯。现在他是欧洲最好的年轻教练之一。"
     },
     {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
       "link": "",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "published": "",
-      "title_zh": "图片中：世界以盛大的庆祝活动迎接新年",
-      "summary_zh": "世界各地的人们以五彩斑斓的色彩迎接 2027 年 - 查看一些最佳照片。"
+      "title_zh": "观看：英国广播公司 (BBC) 从哈瓦那造船厂内部报道美国袭击目标",
+      "summary_zh": "英国广播公司 (BBC) 记者威尔·格兰特 (Will Grant) 在美国发动袭击几天后看到了被摧毁的古巴军事设施和海军造船厂的内部情况。"
     },
     {
-      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+      "title": "Impressive Brighton up to second after beating Man Utd in thriller",
       "link": "",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "summary": "High-flying Brighton halt Manchester United's recent revival under Mauricio Pochettino with a thrilling win in the Premier League.",
       "published": "",
-      "title_zh": "每周测验：这只小狗把哪个著名的地方称为他的新家？",
-      "summary_zh": "过去7天里，你对世界上发生的事情有多少关注？"
-    },
-    {
-      "title": "Why your hangover might feel especially bad - and food swaps to try today",
-      "link": "",
-      "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
-      "published": "",
-      "title_zh": "为什么你的宿醉感觉特别糟糕 - 今天就尝试一下食物交换",
-      "summary_zh": "酒精宿醉研究小组的安德鲁·斯科利博士建议在熬夜后吃什么。"
-    },
-    {
-      "title": "Nigel Farage marries long-term partner Laure Ferrari",
-      "link": "",
-      "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-      "published": "",
-      "title_zh": "奈杰尔·法拉奇 (Nigel Farage) 与长期伴侣劳尔·法拉利 (Laure Ferrari) 结婚",
-      "summary_zh": "这对夫妇已经恋爱多年，但此前并未宣布订婚。"
-    },
-    {
-      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-      "link": "",
-      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
-      "published": "",
-      "title_zh": "德克萨斯州新年庆祝活动中发生庆祝枪击事件，造成一人死亡、八人受伤",
-      "summary_zh": "德克萨斯州发生的一系列枪击事件包括几名儿童被从天而降的枪弹打伤。"
+      "title_zh": "令人印象深刻的布莱顿在惊悚片中击败曼联后升至第二位",
+      "summary_zh": "雄心勃勃的布莱顿在英超联赛中以一场激动人心的胜利阻止了毛里西奥·波切蒂诺领导下的曼联最近的复兴。"
     }
   ]
 }
